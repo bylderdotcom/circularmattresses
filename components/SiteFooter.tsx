@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { localePath, routes, type Locale } from "@/lib/i18n";
 import type { Dictionary } from "@/content/types";
+import { COMPANY, COMPANY_TEXT } from "@/lib/company";
 
 export function SiteFooter({ locale, dict }: { locale: Locale; dict: Dictionary }) {
   const n = dict.nav;
@@ -26,7 +27,15 @@ export function SiteFooter({ locale, dict }: { locale: Locale; dict: Dictionary 
           ))}
         </ul>
       </div>
-      <div className="container-x border-t border-line py-4 text-xs text-muted">© {new Date().getFullYear()} CircularMattresses.com</div>
+      <div className="container-x border-t border-line py-4 text-xs text-muted">
+        <address className="not-italic">
+          {COMPANY_TEXT[locale].operatedBy} <strong className="font-semibold text-ink">{COMPANY.legalName}</strong>
+          {" · "}{COMPANY.street}, {COMPANY.postalCode} {COMPANY.city}, {COMPANY_TEXT[locale].country}
+          {" · "}{COMPANY_TEXT[locale].kvk} {COMPANY.kvk}
+          {" · "}{COMPANY_TEXT[locale].vat} {COMPANY.vatId}
+        </address>
+        <p className="mt-1">© {new Date().getFullYear()} {COMPANY.legalName}</p>
+      </div>
     </footer>
   );
 }

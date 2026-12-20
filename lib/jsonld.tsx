@@ -1,5 +1,6 @@
 import { SITE_NAME, SITE_URL, absoluteUrl, hreflang, routes, type Locale } from "./i18n";
 import { SPECS } from "./specs";
+import { COMPANY } from "./company";
 import type { Faq } from "@/content/types";
 
 type Thing = Record<string, unknown>;
@@ -23,8 +24,18 @@ export function organizationLd(locale: Locale, description: string): Thing {
     "@type": "Organization",
     "@id": ORG_ID,
     name: SITE_NAME,
+    legalName: COMPANY.legalName,
     url: SITE_URL,
     description,
+    vatID: COMPANY.vatId,
+    identifier: { "@type": "PropertyValue", propertyID: "KvK (Netherlands Chamber of Commerce)", value: COMPANY.kvk },
+    address: {
+      "@type": "PostalAddress",
+      streetAddress: COMPANY.street,
+      postalCode: COMPANY.postalCode,
+      addressLocality: COMPANY.city,
+      addressCountry: COMPANY.countryCode,
+    },
     areaServed: ["EU", "GB", "Worldwide"],
     knowsAbout: [
       "Private label mattresses",
