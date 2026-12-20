@@ -44,11 +44,13 @@
 
 ## Logistics and delivery
 - Ships from the Netherlands (EU); road freight across Europe, full sea-container loads (20 ft / 40 ft / 40 ft HC) via Rotterdam or Antwerp worldwide
-- Delivery terms: Incoterms® 2020, agreed per order and stated in the quotation
+- Delivery terms (Incoterms® 2020): FCA (buyer's own forwarder), DAP (standard within Europe), CIP (overseas)
+- Production lead time: typically about 8 weeks after order confirmation, varies by season
+- Indicative transit: road within Europe 1-5 days; sea to US East Coast ~10-14 days, Middle East ~20-30, Asia ~30-40, Australia ~35-45
 - Documents: commercial invoice, packing list, CMR or bill of lading, certificate of origin (EU / Netherlands), fire test reports per market
 - Customs: HS heading 9404 (mattresses), exact code per build; no customs duties within the EU single market
 - Phased deliveries per destination or date possible within one order (MOQ 2,000 units per order)
-- Lead times, transit times and load plans are confirmed per quotation
+- Confirmed delivery dates and load plans are stated per quotation
 - Page: https://www.circularmattresses.com/logistics/
 
 ## Target buyers

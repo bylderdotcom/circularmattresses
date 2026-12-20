@@ -23,11 +23,11 @@ export const LOGISTICS: Record<Locale, PageCopy> = {
     lead: "Every order is produced in the Netherlands and shipped to your warehouse, distribution centre or project site. Delivery terms, transport mode and documents are agreed per order and fixed in the quotation, so landed cost and responsibilities are clear before production starts.",
     facts: [
       { label: "Ships from", value: "The Netherlands (EU)" },
-      { label: "Delivery terms", value: "Incoterms® 2020, agreed per order" },
+      { label: "Delivery terms", value: "FCA, DAP or CIP (Incoterms® 2020)" },
       { label: "Transport", value: "Road freight (Europe), sea container (worldwide)" },
       { label: "Documents", value: "Commercial invoice, packing list, certificate of origin" },
       { label: "Customs heading", value: "HS 9404 (mattresses); exact code per build" },
-      { label: "Minimum order", value: "2,000 units per order" },
+      { label: "Production lead time", value: "Typically about 8 weeks, varies by season" },
     ],
     sections: [
       {
@@ -42,13 +42,12 @@ export const LOGISTICS: Record<Locale, PageCopy> = {
         id: "incoterms",
         h2: "Delivery terms (Incoterms® 2020)",
         paras: [
-          "The Incoterm in your quotation defines where our responsibility ends and yours begins: who arranges and pays the main transport, insurance, export and import clearance, and duties. Which term fits depends on your destination and whether you work with your own freight forwarder.",
+          "We deliver on three Incoterms® 2020 terms. The term in your quotation defines where our responsibility ends and yours begins: who arranges and pays the main transport, insurance, export and import clearance, and duties.",
         ],
         bullets: [
-          "EXW / FCA: you or your forwarder collect from the Netherlands; you control the main freight.",
-          "FOB / CIF (sea freight): goods are loaded at the Dutch or Belgian port of departure; with CIF the main sea freight and insurance are arranged by the seller.",
-          "DAP: delivered to your named address or port, import clearance and duties for the buyer.",
-          "DDP: delivered with import clearance and duties included, where feasible for the destination.",
+          "FCA (Free Carrier): we export-clear the goods and hand them to your forwarder in the Netherlands. You control the main freight. Suits buyers with their own logistics partner.",
+          "DAP (Delivered at Place): we deliver to your warehouse, distribution centre or site. You handle import clearance, duties and import VAT where applicable. Our standard for deliveries within Europe.",
+          "CIP (Carriage and Insurance Paid): we arrange and insure the main transport to your named destination, for example your port of discharge. You take over from there. Suits overseas buyers.",
         ],
       },
       {
@@ -58,6 +57,20 @@ export const LOGISTICS: Record<Locale, PageCopy> = {
           "Europe: palletised road freight in full or part truckloads, delivered to your warehouse, distribution centre or project site.",
           "Outside Europe: full container loads (20 ft, 40 ft or 40 ft high cube) from Rotterdam or Antwerp to your port of discharge, with onward delivery if agreed.",
           "Load plans per container are calculated per build, size and packing method and shared with the quotation.",
+        ],
+      },
+      {
+        id: "timing",
+        h2: "Lead time and transit time",
+        paras: [
+          "Production lead time is typically about 8 weeks after order confirmation and approval of the specification, and varies by season. The confirmed production date is stated in the order confirmation.",
+          "Transit time is added on top of that: the time the goods are actually in transport. Indicative transit times from the Netherlands, excluding customs clearance and final delivery:",
+        ],
+        bullets: [
+          "Within Europe by road: 1 to 5 days",
+          "US East Coast: about 10 to 14 days by sea; US West Coast: about 25 to 30 days",
+          "Middle East: about 20 to 30 days by sea",
+          "Asia: about 30 to 40 days by sea; Australia: about 35 to 45 days",
         ],
       },
       {
@@ -96,10 +109,10 @@ export const LOGISTICS: Record<Locale, PageCopy> = {
     ],
     faq: [
       { q: "Do you deliver outside the European Union?", a: "Yes. Orders outside Europe are typically shipped as full container loads from Rotterdam or Antwerp. The Incoterm, port of discharge and any onward delivery are agreed in the quotation." },
-      { q: "Which Incoterms do you work with?", a: "Delivery terms follow Incoterms® 2020 and are agreed per order, depending on destination and whether you use your own forwarder. The agreed term is stated in the quotation and the order confirmation." },
+      { q: "Which Incoterms do you work with?", a: "FCA, DAP and CIP (Incoterms® 2020). FCA when you use your own forwarder, DAP for delivery to your address within Europe, CIP for overseas destinations. The agreed term is stated in the quotation and the order confirmation." },
       { q: "Do I pay import duties within the EU?", a: "No. Mattresses produced in the Netherlands move within the EU single market without customs duties. B2B invoices follow the intra-EU VAT rules. Outside the EU, duties depend on the destination country and the HS code." },
       { q: "Can a 2,000-unit order be delivered in phases?", a: "Yes. The minimum order is 2,000 units per order, and deliveries can be split over several destinations or dates as agreed in the order confirmation." },
-      { q: "What are the lead time and transit time?", a: "They depend on build, volume, customisation and destination. Production lead time and the planned delivery dates are confirmed in the quotation." },
+      { q: "What are the lead time and transit time?", a: "Production lead time is typically about 8 weeks after order confirmation and varies by season. Transit time depends on destination: 1 to 5 days by road within Europe, roughly 2 to 6 weeks by sea to other continents. Planned delivery dates are confirmed in the quotation." },
       { q: "Which documents come with a shipment?", a: "A commercial invoice, packing list and transport document (CMR or bill of lading), plus a certificate of origin and test reports where your market requires them." },
     ],
   },
@@ -113,11 +126,11 @@ export const LOGISTICS: Record<Locale, PageCopy> = {
     lead: "Jeder Auftrag wird in den Niederlanden produziert und an Ihr Lager, Distributionszentrum oder Projekt geliefert. Lieferbedingungen, Transportart und Dokumente werden je Auftrag vereinbart und im Angebot festgelegt, damit Einstandskosten und Verantwortlichkeiten vor Produktionsbeginn klar sind.",
     facts: [
       { label: "Versand ab", value: "Niederlande (EU)" },
-      { label: "Lieferbedingungen", value: "Incoterms® 2020, je Auftrag vereinbart" },
+      { label: "Lieferbedingungen", value: "FCA, DAP oder CIP (Incoterms® 2020)" },
       { label: "Transport", value: "Lkw (Europa), Seecontainer (weltweit)" },
       { label: "Dokumente", value: "Handelsrechnung, Packliste, Ursprungszeugnis" },
       { label: "Zolltarif", value: "HS 9404 (Matratzen); genaue Nummer je Ausführung" },
-      { label: "Mindestmenge", value: "2.000 Stück je Auftrag" },
+      { label: "Produktionsvorlauf", value: "In der Regel ca. 8 Wochen, saisonabhängig" },
     ],
     sections: [
       {
@@ -132,13 +145,12 @@ export const LOGISTICS: Record<Locale, PageCopy> = {
         id: "incoterms",
         h2: "Lieferbedingungen (Incoterms® 2020)",
         paras: [
-          "Der Incoterm im Angebot legt fest, wo unsere Verantwortung endet und Ihre beginnt: wer den Haupttransport, die Versicherung, die Aus- und Einfuhrabfertigung und die Zölle organisiert und bezahlt. Welche Klausel passt, hängt vom Bestimmungsort ab und davon, ob Sie mit einem eigenen Spediteur arbeiten.",
+          "Wir liefern zu drei Klauseln der Incoterms® 2020. Die Klausel im Angebot legt fest, wo unsere Verantwortung endet und Ihre beginnt: wer Haupttransport, Versicherung, Aus- und Einfuhrabfertigung und Zölle organisiert und bezahlt.",
         ],
         bullets: [
-          "EXW / FCA: Sie oder Ihr Spediteur holen in den Niederlanden ab; Sie steuern den Hauptlauf.",
-          "FOB / CIF (Seefracht): Verladung im niederländischen oder belgischen Abgangshafen; bei CIF organisiert der Verkäufer Seefracht und Versicherung.",
-          "DAP: Lieferung an Ihre benannte Adresse oder Ihren Hafen; Einfuhrabfertigung und Zölle trägt der Käufer.",
-          "DDP: Lieferung verzollt, inklusive Einfuhrabgaben, sofern für das Zielland umsetzbar.",
+          "FCA (Free Carrier): Wir übernehmen die Ausfuhrabfertigung und übergeben die Ware Ihrem Spediteur in den Niederlanden. Sie steuern den Hauptlauf. Passend für Käufer mit eigenem Logistikpartner.",
+          "DAP (Delivered at Place): Wir liefern an Ihr Lager, Distributionszentrum oder Projekt. Einfuhrabfertigung, Zölle und ggf. Einfuhrumsatzsteuer übernehmen Sie. Unser Standard für Lieferungen innerhalb Europas.",
+          "CIP (Carriage and Insurance Paid): Wir organisieren und versichern den Haupttransport bis zum benannten Bestimmungsort, etwa Ihrem Bestimmungshafen. Ab dort übernehmen Sie. Passend für Käufer in Übersee.",
         ],
       },
       {
@@ -148,6 +160,20 @@ export const LOGISTICS: Record<Locale, PageCopy> = {
           "Europa: palettierte Lkw-Fracht als Komplett- oder Teilladung an Ihr Lager, Distributionszentrum oder Projekt.",
           "Außerhalb Europas: volle Containerladungen (20 ft, 40 ft oder 40 ft High Cube) ab Rotterdam oder Antwerpen bis zu Ihrem Bestimmungshafen, auf Wunsch mit Nachlauf.",
           "Ladepläne je Container werden je Ausführung, Größe und Verpackungsart berechnet und mit dem Angebot geteilt.",
+        ],
+      },
+      {
+        id: "timing",
+        h2: "Lieferzeit und Transitzeit",
+        paras: [
+          "Der Produktionsvorlauf beträgt in der Regel ca. 8 Wochen nach Auftragsbestätigung und Freigabe der Spezifikation und variiert je nach Saison. Der bestätigte Produktionstermin steht in der Auftragsbestätigung.",
+          "Hinzu kommt die Transitzeit, also die Zeit, in der die Ware tatsächlich unterwegs ist. Richtwerte ab den Niederlanden, ohne Zollabfertigung und Zustellung:",
+        ],
+        bullets: [
+          "Innerhalb Europas per Lkw: 1 bis 5 Tage",
+          "US-Ostküste: ca. 10 bis 14 Tage per Seefracht; US-Westküste: ca. 25 bis 30 Tage",
+          "Naher Osten: ca. 20 bis 30 Tage per Seefracht",
+          "Asien: ca. 30 bis 40 Tage per Seefracht; Australien: ca. 35 bis 45 Tage",
         ],
       },
       {
@@ -186,10 +212,10 @@ export const LOGISTICS: Record<Locale, PageCopy> = {
     ],
     faq: [
       { q: "Liefern Sie auch außerhalb der Europäischen Union?", a: "Ja. Aufträge außerhalb Europas werden in der Regel als volle Containerladung ab Rotterdam oder Antwerpen verschifft. Incoterm, Bestimmungshafen und ein eventueller Nachlauf werden im Angebot vereinbart." },
-      { q: "Mit welchen Incoterms arbeiten Sie?", a: "Die Lieferbedingungen folgen den Incoterms® 2020 und werden je Auftrag vereinbart, abhängig vom Zielort und davon, ob Sie einen eigenen Spediteur einsetzen. Die vereinbarte Klausel steht im Angebot und in der Auftragsbestätigung." },
+      { q: "Mit welchen Incoterms arbeiten Sie?", a: "FCA, DAP und CIP (Incoterms® 2020): FCA bei eigenem Spediteur, DAP für die Lieferung an Ihre Adresse innerhalb Europas, CIP für Ziele in Übersee. Die vereinbarte Klausel steht im Angebot und in der Auftragsbestätigung." },
       { q: "Fallen innerhalb der EU Einfuhrzölle an?", a: "Nein. In den Niederlanden gefertigte Matratzen bewegen sich zollfrei im EU-Binnenmarkt. B2B-Rechnungen folgen den innergemeinschaftlichen Umsatzsteuerregeln. Außerhalb der EU hängen Zölle vom Zielland und vom HS-Code ab." },
       { q: "Kann ein Auftrag über 2.000 Stück gestaffelt geliefert werden?", a: "Ja. Die Mindestmenge beträgt 2.000 Stück je Auftrag; Lieferungen können gemäß Auftragsbestätigung auf mehrere Ziele oder Termine aufgeteilt werden." },
-      { q: "Wie lang sind Lieferzeit und Transitzeit?", a: "Das hängt von Ausführung, Menge, Individualisierung und Zielort ab. Produktionsvorlauf und geplante Liefertermine werden im Angebot bestätigt." },
+      { q: "Wie lang sind Lieferzeit und Transitzeit?", a: "Der Produktionsvorlauf beträgt in der Regel ca. 8 Wochen nach Auftragsbestätigung und ist saisonabhängig. Die Transitzeit hängt vom Ziel ab: 1 bis 5 Tage per Lkw innerhalb Europas, etwa 2 bis 6 Wochen per Seefracht zu anderen Kontinenten. Geplante Liefertermine werden im Angebot bestätigt." },
       { q: "Welche Dokumente begleiten eine Sendung?", a: "Handelsrechnung, Packliste und Transportdokument (CMR oder Konnossement), dazu ein Ursprungszeugnis und Prüfberichte, sofern Ihr Markt diese verlangt." },
     ],
   },
@@ -203,11 +229,11 @@ export const LOGISTICS: Record<Locale, PageCopy> = {
     lead: "Chaque commande est produite aux Pays-Bas et livrée à votre entrepôt, centre de distribution ou site de projet. Conditions de livraison, mode de transport et documents sont convenus par commande et fixés dans le devis, pour que le coût rendu et les responsabilités soient clairs avant le lancement de la production.",
     facts: [
       { label: "Expédition depuis", value: "Pays-Bas (UE)" },
-      { label: "Conditions de livraison", value: "Incoterms® 2020, convenus par commande" },
+      { label: "Conditions de livraison", value: "FCA, DAP ou CIP (Incoterms® 2020)" },
       { label: "Transport", value: "Route (Europe), conteneur maritime (monde)" },
       { label: "Documents", value: "Facture commerciale, liste de colisage, certificat d’origine" },
       { label: "Position douanière", value: "SH 9404 (matelas)\u202f; code exact par version" },
-      { label: "Commande minimale", value: "2\u00a0000 unités par commande" },
+      { label: "Délai de production", value: "Environ 8 semaines en général, selon la saison" },
     ],
     sections: [
       {
@@ -222,13 +248,12 @@ export const LOGISTICS: Record<Locale, PageCopy> = {
         id: "incoterms",
         h2: "Conditions de livraison (Incoterms® 2020)",
         paras: [
-          "L’Incoterm du devis définit où s’arrête notre responsabilité et où commence la vôtre\u202f: qui organise et paie le transport principal, l’assurance, les formalités d’export et d’import et les droits. Le bon choix dépend de la destination et du fait que vous travailliez ou non avec votre propre transitaire.",
+          "Nous livrons selon trois règles Incoterms® 2020. Le terme du devis définit où s’arrête notre responsabilité et où commence la vôtre\u202f: qui organise et paie le transport principal, l’assurance, les formalités d’export et d’import et les droits.",
         ],
         bullets: [
-          "EXW / FCA\u202f: vous ou votre transitaire enlevez la marchandise aux Pays-Bas\u202f; vous pilotez le transport principal.",
-          "FOB / CIF (maritime)\u202f: chargement au port de départ néerlandais ou belge\u202f; en CIF, le fret maritime et l’assurance sont organisés par le vendeur.",
-          "DAP\u202f: livraison à l’adresse ou au port convenu, dédouanement import et droits à la charge de l’acheteur.",
-          "DDP\u202f: livraison dédouanée, droits compris, lorsque la destination le permet.",
+          "FCA (Free Carrier)\u202f: nous dédouanons à l’export et remettons la marchandise à votre transitaire aux Pays-Bas. Vous pilotez le transport principal. Adapté aux acheteurs disposant de leur propre partenaire logistique.",
+          "DAP (Delivered at Place)\u202f: nous livrons à votre entrepôt, centre de distribution ou site. Le dédouanement import, les droits et la TVA à l’importation éventuelle sont à votre charge. Notre standard pour les livraisons en Europe.",
+          "CIP (Carriage and Insurance Paid)\u202f: nous organisons et assurons le transport principal jusqu’à la destination convenue, par exemple votre port de déchargement. Vous prenez le relais ensuite. Adapté aux acheteurs hors d’Europe.",
         ],
       },
       {
@@ -238,6 +263,20 @@ export const LOGISTICS: Record<Locale, PageCopy> = {
           "Europe\u202f: transport routier palettisé en camion complet ou en groupage, livré à votre entrepôt, centre de distribution ou site de projet.",
           "Hors d’Europe\u202f: conteneurs complets (20 pieds, 40 pieds ou 40 pieds high cube) depuis Rotterdam ou Anvers jusqu’à votre port de déchargement, avec post-acheminement si convenu.",
           "Les plans de chargement par conteneur sont calculés par version, taille et mode d’emballage, et transmis avec le devis.",
+        ],
+      },
+      {
+        id: "timing",
+        h2: "Délai de production et temps de transit",
+        paras: [
+          "Le délai de production est en général d’environ 8 semaines après confirmation de commande et validation de la spécification, et varie selon la saison. La date de production confirmée figure dans la confirmation de commande.",
+          "S’y ajoute le temps de transit, c’est-à-dire la durée pendant laquelle la marchandise est réellement en transport. Durées indicatives depuis les Pays-Bas, hors dédouanement et livraison finale\u202f:",
+        ],
+        bullets: [
+          "En Europe par la route\u202f: 1 à 5 jours",
+          "Côte est des États-Unis\u202f: environ 10 à 14 jours par mer\u202f; côte ouest\u202f: environ 25 à 30 jours",
+          "Moyen-Orient\u202f: environ 20 à 30 jours par mer",
+          "Asie\u202f: environ 30 à 40 jours par mer\u202f; Australie\u202f: environ 35 à 45 jours",
         ],
       },
       {
@@ -276,10 +315,10 @@ export const LOGISTICS: Record<Locale, PageCopy> = {
     ],
     faq: [
       { q: "Livrez-vous en dehors de l’Union européenne\u202f?", a: "Oui. Les commandes hors d’Europe sont généralement expédiées en conteneurs complets depuis Rotterdam ou Anvers. L’Incoterm, le port de déchargement et un éventuel post-acheminement sont convenus dans le devis." },
-      { q: "Avec quels Incoterms travaillez-vous\u202f?", a: "Les conditions de livraison suivent les Incoterms® 2020 et sont convenues par commande, selon la destination et selon que vous utilisez votre propre transitaire. Le terme retenu figure dans le devis et dans la confirmation de commande." },
+      { q: "Avec quels Incoterms travaillez-vous\u202f?", a: "FCA, DAP et CIP (Incoterms® 2020)\u202f: FCA si vous utilisez votre propre transitaire, DAP pour une livraison à votre adresse en Europe, CIP pour les destinations hors d’Europe. Le terme retenu figure dans le devis et dans la confirmation de commande." },
       { q: "Y a-t-il des droits d’importation dans l’UE\u202f?", a: "Non. Les matelas produits aux Pays-Bas circulent dans le marché unique sans droits de douane. Les factures B2B suivent les règles de TVA intracommunautaire. Hors UE, les droits dépendent du pays de destination et du code SH." },
       { q: "Une commande de 2\u00a0000 unités peut-elle être livrée en plusieurs fois\u202f?", a: "Oui. Le minimum est de 2\u00a0000 unités par commande, et les livraisons peuvent être réparties sur plusieurs destinations ou dates, comme convenu dans la confirmation de commande." },
-      { q: "Quels sont les délais de production et de transport\u202f?", a: "Ils dépendent de la version, du volume, de la personnalisation et de la destination. Le délai de production et les dates de livraison prévues sont confirmés dans le devis." },
+      { q: "Quels sont les délais de production et de transport\u202f?", a: "Le délai de production est en général d’environ 8 semaines après confirmation de commande et varie selon la saison. Le transit dépend de la destination\u202f: 1 à 5 jours par la route en Europe, environ 2 à 6 semaines par mer vers les autres continents. Les dates de livraison prévues sont confirmées dans le devis." },
       { q: "Quels documents accompagnent une expédition\u202f?", a: "Une facture commerciale, une liste de colisage et un document de transport (CMR ou connaissement), plus un certificat d’origine et des rapports d’essais lorsque votre marché les exige." },
     ],
   },
@@ -293,11 +332,11 @@ export const LOGISTICS: Record<Locale, PageCopy> = {
     lead: "Elke order wordt in Nederland geproduceerd en geleverd aan uw magazijn, distributiecentrum of projectlocatie. Leveringsvoorwaarden, transportwijze en documenten worden per order afgesproken en in de offerte vastgelegd, zodat kostprijs en verantwoordelijkheden helder zijn vóór de productie start.",
     facts: [
       { label: "Verzending vanuit", value: "Nederland (EU)" },
-      { label: "Leveringsvoorwaarden", value: "Incoterms® 2020, per order afgesproken" },
+      { label: "Leveringsvoorwaarden", value: "FCA, DAP of CIP (Incoterms® 2020)" },
       { label: "Transport", value: "Wegtransport (Europa), zeecontainer (wereldwijd)" },
       { label: "Documenten", value: "Handelsfactuur, paklijst, certificaat van oorsprong" },
       { label: "Douanepost", value: "GS 9404 (matrassen); exacte code per uitvoering" },
-      { label: "Minimale order", value: "2.000 stuks per order" },
+      { label: "Productiedoorlooptijd", value: "Doorgaans ca. 8 weken, afhankelijk van seizoen" },
     ],
     sections: [
       {
@@ -312,13 +351,12 @@ export const LOGISTICS: Record<Locale, PageCopy> = {
         id: "incoterms",
         h2: "Leveringsvoorwaarden (Incoterms® 2020)",
         paras: [
-          "De Incoterm in uw offerte bepaalt waar onze verantwoordelijkheid ophoudt en die van u begint: wie het hoofdtransport, de verzekering, de export- en importafhandeling en de rechten regelt en betaalt. Welke term past, hangt af van de bestemming en of u met een eigen expediteur werkt.",
+          "Wij leveren op drie Incoterms® 2020. De term in uw offerte bepaalt waar onze verantwoordelijkheid ophoudt en die van u begint: wie het hoofdtransport, de verzekering, de export- en importafhandeling en de rechten regelt en betaalt.",
         ],
         bullets: [
-          "EXW / FCA: u of uw expediteur haalt op in Nederland; u regisseert het hoofdtransport.",
-          "FOB / CIF (zeevracht): belading in de Nederlandse of Belgische vertrekhaven; bij CIF regelt de verkoper zeevracht en verzekering.",
-          "DAP: geleverd op uw opgegeven adres of haven; importafhandeling en rechten voor de koper.",
-          "DDP: geleverd inclusief importafhandeling en rechten, waar dat voor de bestemming haalbaar is.",
+          "FCA (Free Carrier): wij verzorgen de exportaangifte en dragen de goederen in Nederland over aan uw expediteur. U regisseert het hoofdtransport. Geschikt voor kopers met een eigen logistieke partner.",
+          "DAP (Delivered at Place): wij leveren op uw magazijn, distributiecentrum of projectlocatie. Importafhandeling, rechten en eventuele invoer-btw zijn voor u. Onze standaard voor leveringen binnen Europa.",
+          "CIP (Carriage and Insurance Paid): wij regelen en verzekeren het hoofdtransport tot de afgesproken bestemming, bijvoorbeeld uw loshaven. Vanaf daar neemt u het over. Geschikt voor kopers buiten Europa.",
         ],
       },
       {
@@ -328,6 +366,20 @@ export const LOGISTICS: Record<Locale, PageCopy> = {
           "Europa: wegtransport op pallets als volle of deelvracht, geleverd aan uw magazijn, distributiecentrum of projectlocatie.",
           "Buiten Europa: volle containers (20 ft, 40 ft of 40 ft high cube) vanuit Rotterdam of Antwerpen naar uw loshaven, met natransport als dat is afgesproken.",
           "Laadplannen per container worden berekend per uitvoering, maat en verpakkingswijze en met de offerte gedeeld.",
+        ],
+      },
+      {
+        id: "timing",
+        h2: "Levertijd en transittijd",
+        paras: [
+          "De productiedoorlooptijd is doorgaans ca. 8 weken na orderbevestiging en goedkeuring van de specificatie, en verschilt per seizoen. De bevestigde productiedatum staat in de orderbevestiging.",
+          "Daar komt de transittijd bij: de tijd dat de goederen daadwerkelijk onderweg zijn. Indicatieve transittijden vanuit Nederland, exclusief douaneafhandeling en eindlevering:",
+        ],
+        bullets: [
+          "Binnen Europa over de weg: 1 tot 5 dagen",
+          "Oostkust VS: ca. 10 tot 14 dagen over zee; westkust VS: ca. 25 tot 30 dagen",
+          "Midden-Oosten: ca. 20 tot 30 dagen over zee",
+          "Azië: ca. 30 tot 40 dagen over zee; Australië: ca. 35 tot 45 dagen",
         ],
       },
       {
@@ -366,10 +418,10 @@ export const LOGISTICS: Record<Locale, PageCopy> = {
     ],
     faq: [
       { q: "Leveren jullie ook buiten de Europese Unie?", a: "Ja. Orders buiten Europa worden doorgaans als volle container verscheept vanuit Rotterdam of Antwerpen. Incoterm, loshaven en eventueel natransport worden in de offerte afgesproken." },
-      { q: "Met welke Incoterms werken jullie?", a: "De leveringsvoorwaarden volgen de Incoterms® 2020 en worden per order afgesproken, afhankelijk van de bestemming en of u een eigen expediteur gebruikt. De afgesproken term staat in de offerte en de orderbevestiging." },
+      { q: "Met welke Incoterms werken jullie?", a: "FCA, DAP en CIP (Incoterms® 2020): FCA als u een eigen expediteur gebruikt, DAP voor levering op uw adres binnen Europa, CIP voor bestemmingen buiten Europa. De afgesproken term staat in de offerte en de orderbevestiging." },
       { q: "Betaal ik invoerrechten binnen de EU?", a: "Nee. In Nederland geproduceerde matrassen gaan zonder douanerechten binnen de interne markt van de EU. B2B-facturen volgen de intracommunautaire btw-regels. Buiten de EU hangen de rechten af van het land van bestemming en de GS-code." },
       { q: "Kan een order van 2.000 stuks gefaseerd worden geleverd?", a: "Ja. De minimale order is 2.000 stuks per order, en leveringen kunnen over meerdere bestemmingen of data worden verdeeld zoals vastgelegd in de orderbevestiging." },
-      { q: "Wat zijn de levertijd en transittijd?", a: "Die hangen af van uitvoering, volume, maatwerk en bestemming. De productiedoorlooptijd en geplande leverdata worden in de offerte bevestigd." },
+      { q: "Wat zijn de levertijd en transittijd?", a: "De productiedoorlooptijd is doorgaans ca. 8 weken na orderbevestiging en verschilt per seizoen. De transittijd hangt af van de bestemming: 1 tot 5 dagen over de weg binnen Europa, ruwweg 2 tot 6 weken over zee naar andere continenten. Geplande leverdata worden in de offerte bevestigd." },
       { q: "Welke documenten gaan mee met een zending?", a: "Een handelsfactuur, paklijst en transportdocument (CMR of cognossement), plus een certificaat van oorsprong en testrapporten als uw markt daarom vraagt." },
     ],
   },
