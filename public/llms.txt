@@ -42,6 +42,15 @@
 - Digital Product Passport (DPP): required where the delegated act specifies it; each order includes a bill of materials, and higher tiers include structured DPP-ready data
 - A circular construction does not by itself guarantee compliance with requirements not yet published
 
+## Logistics and delivery
+- Ships from the Netherlands (EU); road freight across Europe, full sea-container loads (20 ft / 40 ft / 40 ft HC) via Rotterdam or Antwerp worldwide
+- Delivery terms: Incoterms® 2020, agreed per order and stated in the quotation
+- Documents: commercial invoice, packing list, CMR or bill of lading, certificate of origin (EU / Netherlands), fire test reports per market
+- Customs: HS heading 9404 (mattresses), exact code per build; no customs duties within the EU single market
+- Phased deliveries per destination or date possible within one order (MOQ 2,000 units per order)
+- Lead times, transit times and load plans are confirmed per quotation
+- Page: https://www.circularmattresses.com/logistics/
+
 ## Target buyers
 - Hospitality groups and hotel procurement
 - Retail and bedding brands launching circular lines
@@ -55,6 +64,7 @@
 - [Hospitality & contract supply](https://www.circularmattresses.com/industries/hospitality/)
 - [Retail & bedding brands](https://www.circularmattresses.com/industries/retail-brands/)
 - [EU ESPR & Digital Product Passport guide](https://www.circularmattresses.com/eu-espr-compliance/)
+- [Logistics & worldwide delivery](https://www.circularmattresses.com/logistics/)
 
 ## Languages
 - English: https://www.circularmattresses.com/

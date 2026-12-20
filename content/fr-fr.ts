@@ -1,4 +1,5 @@
 import type { Dictionary } from "./types";
+import { LOGISTICS, LOGISTICS_NAV } from "./logistics";
 
 const fr: Dictionary = {
   nav: {
@@ -9,6 +10,7 @@ const fr: Dictionary = {
     hospitality: "Hôtellerie",
     retail: "Marques de distribution",
     espr: "ESPR & DPP (UE)",
+    logistics: LOGISTICS_NAV["fr-fr"],
     rfq: "Demander un devis",
     menu: "Menu",
     language: "Langue",
@@ -22,7 +24,7 @@ const fr: Dictionary = {
     moqBadge: "MOQ 2 000 unités",
     learnMore: "En savoir plus",
     footerTagline:
-      "Fabrication en marque de distributeur (private label) et OEM de matelas 100 % circulaires en acier et polyester. B2B uniquement, commande minimale 2 000 unités. Fabriqué aux Pays-Bas.",
+      "Fabrication en marque de distributeur (private label) et OEM de matelas circulaires : versions en acier et polyester et une version en latex naturel. B2B uniquement, commande minimale 2 000 unités. Fabriqué aux Pays-Bas.",
     footerDisclaimer:
       "Les spécifications sont indicatives et confirmées pour chaque commande dans la spécification technique et le devis. La conformité aux normes incendie est testée selon la norme définie pour chaque commande.",
     crossSectionTitle: "Anatomie en coupe",
@@ -397,6 +399,7 @@ const fr: Dictionary = {
         { q: "Une construction circulaire garantit-elle la conformité à l'ESPR ?", a: "Aucune construction ne peut garantir la conformité à des exigences qui ne sont pas encore publiées. La construction circulaire est conçue pour s'aligner sur les priorités documentées de l'ESPR : recyclabilité, absence de composites difficiles à séparer et transparence des données matières." },
       ],
     },
+    logistics: LOGISTICS["fr-fr"],
     rfq: {
       metaTitle: "Devis volume — Matelas circulaires en marque blanche (MOQ 2 000)",
       metaDescription:

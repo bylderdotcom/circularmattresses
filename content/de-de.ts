@@ -1,4 +1,5 @@
 import type { Dictionary } from "./types";
+import { LOGISTICS, LOGISTICS_NAV } from "./logistics";
 
 const de: Dictionary = {
   nav: {
@@ -9,6 +10,7 @@ const de: Dictionary = {
     hospitality: "Hotellerie",
     retail: "Handelsmarken",
     espr: "EU-ESPR & DPP",
+    logistics: LOGISTICS_NAV["de-de"],
     rfq: "Angebot anfragen",
     menu: "Menü",
     language: "Sprache",
@@ -22,7 +24,7 @@ const de: Dictionary = {
     moqBadge: "MOQ 2.000 Stück",
     learnMore: "Mehr erfahren",
     footerTagline:
-      "Private-Label- und OEM-Lieferung 100 % zirkulärer Matratzen aus Stahl und Polyester. Ausschließlich B2B, Mindestbestellmenge 2.000 Stück. Hergestellt in den Niederlanden.",
+      "Private-Label- und OEM-Lieferung zirkulärer Matratzen: Ausführungen aus Stahl und Polyester sowie eine Ausführung mit Naturlatex. Ausschließlich B2B, Mindestbestellmenge 2.000 Stück. Hergestellt in den Niederlanden.",
     footerDisclaimer:
       "Die Spezifikationen sind Richtwerte und werden je Auftrag in der technischen Spezifikation und im Angebot bestätigt. Die Brandschutzkonformität wird nach der für den jeweiligen Auftrag festgelegten Norm geprüft.",
     crossSectionTitle: "Aufbau im Querschnitt",
@@ -218,7 +220,7 @@ const de: Dictionary = {
       breadcrumb: "Eigenmarke / Private Label",
       h1: "Private-Label-Programm (MOQ ab 2.000)",
       lead:
-        "Führen Sie ein 100 % zirkuläres Matratzensortiment unter Ihrer eigenen Marke ein, ohne die Konstruktion selbst zu entwickeln. Sie definieren Marke, Markt und Komfort; wir entwickeln und produzieren die zirkuläre Konstruktion.",
+        "Führen Sie ein zirkuläres Matratzensortiment unter Ihrer eigenen Marke ein, ohne die Konstruktion selbst zu entwickeln. Sie definieren Marke, Markt und Komfort; wir entwickeln und produzieren die zirkuläre Konstruktion.",
       facts: [
         { label: "Mindestbestellmenge", value: "2.000 Stück je Auftrag" },
         { label: "Anpassbar", value: "Bezug, Labels, Zonen, Größen, Verpackung" },
@@ -397,6 +399,7 @@ const de: Dictionary = {
         { q: "Garantiert eine zirkuläre Konstruktion die ESPR-Konformität?", a: "Keine Konstruktion kann die Einhaltung von Anforderungen garantieren, die noch nicht veröffentlicht sind. Die zirkuläre Konstruktion ist auf die dokumentierten ESPR-Prioritäten ausgerichtet: Recyclingfähigkeit, Verzicht auf schwer trennbare Verbundmaterialien und transparente Materialdaten." },
       ],
     },
+    logistics: LOGISTICS["de-de"],
     rfq: {
       metaTitle: "Mengenangebot anfragen – zirkuläre Matratzen (MOQ 2.000)",
       metaDescription:

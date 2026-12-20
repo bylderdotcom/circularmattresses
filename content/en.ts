@@ -1,4 +1,5 @@
 import type { Dictionary } from "./types";
+import { LOGISTICS, LOGISTICS_NAV } from "./logistics";
 
 const en: Dictionary = {
   nav: {
@@ -9,6 +10,7 @@ const en: Dictionary = {
     hospitality: "Hospitality",
     retail: "Retail Brands",
     espr: "EU ESPR & DPP",
+    logistics: LOGISTICS_NAV["en"],
     rfq: "Request Quote",
     menu: "Menu",
     language: "Language",
@@ -22,7 +24,7 @@ const en: Dictionary = {
     moqBadge: "MOQ 2,000 units",
     learnMore: "Learn more",
     footerTagline:
-      "Private label and OEM supply of 100% circular steel-and-polyester mattresses. B2B only, minimum order 2,000 units. Made in the Netherlands.",
+      "Private label and OEM supply of circular mattresses: steel-and-polyester builds plus a natural latex build. B2B only, minimum order 2,000 units. Made in the Netherlands.",
     footerDisclaimer:
       "Specifications are indicative and confirmed per order in the technical specification and quotation. Fire-standard compliance is tested against the standard specified for each order.",
     crossSectionTitle: "Cross-section anatomy",
@@ -85,7 +87,7 @@ const en: Dictionary = {
   ],
   pages: {
     home: {
-      metaTitle: "100% Circular Private Label Mattresses — MOQ 2,000 Units | CircularMattresses.com",
+      metaTitle: "Circular Private Label Mattresses — MOQ 2,000 Units | CircularMattresses.com",
       metaDescription:
         "B2B private label & OEM circular mattresses: steel pocket springs + polyester, 0% PU foam, 0% permanent glue, click-unclick bonding. ESPR & DPP-ready. MOQ 2,000 units.",
       breadcrumb: "Home",
@@ -218,7 +220,7 @@ const en: Dictionary = {
       breadcrumb: "Private Label",
       h1: "Private label programme (MOQ 2,000+)",
       lead:
-        "Launch a 100% circular mattress range under your own brand without developing the construction in-house. You define the brand, market and comfort; we engineer and produce the circular build.",
+        "Launch a circular mattress range under your own brand without developing the construction in-house. You define the brand, market and comfort; we engineer and produce the circular build.",
       facts: [
         { label: "Minimum order", value: "2,000 units per order" },
         { label: "Customisable", value: "Ticking, labels, zones, sizes, packaging" },
@@ -397,6 +399,7 @@ const en: Dictionary = {
         { q: "Will a circular construction guarantee ESPR compliance?", a: "No construction can guarantee compliance with requirements that are not yet published. The circular build is designed to align with the documented ESPR priorities: recyclability, absence of hard-to-separate composites and transparent material data." },
       ],
     },
+    logistics: LOGISTICS["en"],
     rfq: {
       metaTitle: "Request a Bulk Quote — Circular Private Label Mattresses (MOQ 2,000)",
       metaDescription:

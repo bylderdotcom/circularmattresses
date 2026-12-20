@@ -10,6 +10,7 @@ export function SiteHeader({ locale, dict }: { locale: Locale; dict: Dictionary 
     { href: routes.privateLabel, label: n.privateLabel },
     { href: routes.hospitality, label: n.hospitality },
     { href: routes.retail, label: n.retail },
+    { href: routes.logistics, label: n.logistics },
     { href: routes.espr, label: n.espr },
   ];
   return (

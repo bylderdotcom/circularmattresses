@@ -20,6 +20,7 @@ const pageKeyMap = {
   hospitality: "hospitality",
   retail: "retail",
   espr: "espr",
+  logistics: "logistics",
   rfq: "rfq",
 } as const satisfies Record<PageKey, string>;
 

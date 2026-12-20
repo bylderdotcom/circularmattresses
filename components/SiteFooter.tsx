@@ -10,6 +10,7 @@ export function SiteFooter({ locale, dict }: { locale: Locale; dict: Dictionary 
     [routes.privateLabel, n.privateLabel],
     [routes.hospitality, n.hospitality],
     [routes.retail, n.retail],
+    [routes.logistics, n.logistics],
     [routes.espr, n.espr],
     [routes.rfq, n.rfq],
   ];

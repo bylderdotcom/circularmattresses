@@ -1,6 +1,6 @@
 import type { Locale } from "./i18n";
 
-export type MediaKey = "heroBedroom" | "ticking" | "layers" | "factory" | "bedroomDetail" | "materials";
+export type MediaKey = "heroBedroom" | "ticking" | "layers" | "factory" | "bedroomDetail" | "materials" | "logistics";
 
 /** AI-generated mood imagery (no third-party brands). `illustration` images get a visible caption so they are never read as photos of actual production. */
 export const MEDIA: Record<MediaKey, { src: string; width: number; height: number; illustration?: boolean }> = {
@@ -10,6 +10,7 @@ export const MEDIA: Record<MediaKey, { src: string; width: number; height: numbe
   factory: { src: "/images/mood/factory.jpg", width: 2200, height: 1228, illustration: true },
   bedroomDetail: { src: "/images/mood/bedroom-detail.jpg", width: 1772, height: 2200 },
   materials: { src: "/images/mood/materials.jpg", width: 2200, height: 1467 },
+  logistics: { src: "/images/mood/logistics.jpg", width: 2200, height: 1467, illustration: true },
 };
 
 export const MEDIA_ALT: Record<Locale, Record<MediaKey, string> & { illustration: string }> = {
@@ -20,6 +21,7 @@ export const MEDIA_ALT: Record<Locale, Record<MediaKey, string> & { illustration
     factory: "Robot arms on a bright mattress assembly line",
     bedroomDetail: "Bed with natural linen bedding next to an oak bedside table",
     materials: "Steel coil springs and polyester fibre: the two material families of the circular build",
+    logistics: "Illustration of film-wrapped mattresses stacked on wooden pallets in a bright warehouse by a loading dock",
     illustration: "Illustration",
   },
   "de-de": {
@@ -29,6 +31,7 @@ export const MEDIA_ALT: Record<Locale, Record<MediaKey, string> & { illustration
     factory: "Roboterarme an einer hellen Matratzen-Montagelinie",
     bedroomDetail: "Bett mit Leinenbettwäsche neben einem Nachttisch aus Eiche",
     materials: "Stahlfedern und Polyesterfaser: die zwei Materialfamilien des zirkulären Aufbaus",
+    logistics: "Illustration: in Folie verpackte Matratzen auf Holzpaletten in einem hellen Lager an einer Laderampe",
     illustration: "Illustration",
   },
   "fr-fr": {
@@ -38,6 +41,7 @@ export const MEDIA_ALT: Record<Locale, Record<MediaKey, string> & { illustration
     factory: "Bras robotisés sur une ligne d’assemblage de matelas lumineuse",
     bedroomDetail: "Lit en linge de lin naturel à côté d’une table de chevet en chêne",
     materials: "Ressorts en acier et fibre polyester : les deux familles de matériaux de la construction circulaire",
+    logistics: "Illustration de matelas filmés empilés sur des palettes en bois dans un entrepôt lumineux, près d’un quai de chargement",
     illustration: "Illustration",
   },
   "nl-nl": {
@@ -47,6 +51,7 @@ export const MEDIA_ALT: Record<Locale, Record<MediaKey, string> & { illustration
     factory: "Robotarmen aan een lichte assemblagelijn voor matrassen",
     bedroomDetail: "Bed met linnen beddengoed naast een eikenhouten nachtkastje",
     materials: "Stalen veren en polyestervezel: de twee materiaalfamilies van de circulaire opbouw",
+    logistics: "Illustratie van in folie verpakte matrassen op houten pallets in een licht magazijn bij een laaddock",
     illustration: "Illustratie",
   },
 };

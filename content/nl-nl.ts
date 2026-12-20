@@ -1,4 +1,5 @@
 import type { Dictionary } from "./types";
+import { LOGISTICS, LOGISTICS_NAV } from "./logistics";
 
 const nl: Dictionary = {
   nav: {
@@ -9,6 +10,7 @@ const nl: Dictionary = {
     hospitality: "Hospitality",
     retail: "Retailmerken",
     espr: "EU ESPR & DPP",
+    logistics: LOGISTICS_NAV["nl-nl"],
     rfq: "Offerte aanvragen",
     menu: "Menu",
     language: "Taal",
@@ -22,7 +24,7 @@ const nl: Dictionary = {
     moqBadge: "MOQ 2.000 stuks",
     learnMore: "Meer informatie",
     footerTagline:
-      "Private label- en OEM-levering van 100% circulaire matrassen van staal en polyester. Uitsluitend B2B, minimale bestelhoeveelheid 2.000 stuks. Geproduceerd in Nederland.",
+      "Private label- en OEM-levering van circulaire matrassen: uitvoeringen in staal en polyester plus een natuurlatex-uitvoering. Uitsluitend B2B, minimale bestelhoeveelheid 2.000 stuks. Geproduceerd in Nederland.",
     footerDisclaimer:
       "Specificaties zijn indicatief en worden per order bevestigd in de technische specificatie en offerte. Brandveiligheid wordt getest volgens de norm die per order is gespecificeerd.",
     crossSectionTitle: "Opbouw in dwarsdoorsnede",
@@ -85,7 +87,7 @@ const nl: Dictionary = {
   ],
   pages: {
     home: {
-      metaTitle: "100% circulaire matrassen, private label | CircularMattresses.com",
+      metaTitle: "Circulaire matrassen, private label | CircularMattresses.com",
       metaDescription:
         "B2B private label & OEM: circulaire matrassen van staal en polyester, 0% PU-schuim, 0% permanente lijm, click-unclick. ESPR- & DPP-ready. MOQ 2.000 stuks.",
       breadcrumb: "Home",
@@ -218,7 +220,7 @@ const nl: Dictionary = {
       breadcrumb: "Private label",
       h1: "Private label-programma (MOQ 2.000+)",
       lead:
-        "Lanceer een 100% circulaire matrassenlijn onder uw eigen merk zonder de constructie zelf te ontwikkelen. U bepaalt merk, markt en comfort; wij engineeren en produceren de circulaire opbouw.",
+        "Lanceer een circulaire matrassenlijn onder uw eigen merk zonder de constructie zelf te ontwikkelen. U bepaalt merk, markt en comfort; wij engineeren en produceren de circulaire opbouw.",
       facts: [
         { label: "Minimale bestelling", value: "2.000 stuks per order" },
         { label: "Aanpasbaar", value: "Tijk, labels, zones, maten, verpakking" },
@@ -397,6 +399,7 @@ const nl: Dictionary = {
         { q: "Garandeert een circulaire constructie ESPR-conformiteit?", a: "Geen enkele constructie kan conformiteit garanderen met eisen die nog niet zijn gepubliceerd. De circulaire opbouw is ontworpen om aan te sluiten bij de vastgelegde ESPR-prioriteiten: recyclebaarheid, afwezigheid van moeilijk scheidbare composieten en transparante materiaaldata." },
       ],
     },
+    logistics: LOGISTICS["nl-nl"],
     rfq: {
       metaTitle: "Volumeofferte aanvragen — circulaire private label (MOQ 2.000)",
       metaDescription:
