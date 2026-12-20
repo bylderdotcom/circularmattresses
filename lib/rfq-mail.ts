@@ -40,6 +40,7 @@ export async function sendRfqMail(rfq: Rfq): Promise<void> {
   await transport.sendMail({
     from: { name: "CircularMattresses.com RFQ", address: process.env.RFQ_FROM || process.env.SMTP_USER! },
     to: process.env.RFQ_TO,
+    ...(process.env.RFQ_CC ? { cc: process.env.RFQ_CC } : {}),
     replyTo: { name: oneLine(rfq.name), address: oneLine(rfq.email) },
     subject,
     text: rows.map(([l, v]) => `${l}: ${v}`).join("\n"),
