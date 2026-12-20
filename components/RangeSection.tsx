@@ -25,6 +25,18 @@ function BuildIcon({ k }: { k: (typeof RANGE_KEYS)[number] }) {
   );
 }
 
+function ProfileFigure({ code }: { code: "X" | "Y" | "I" }) {
+  // Own simple silhouettes: shoulder, waist and hip half-widths.
+  const [sh, wa, hi] = { X: [15, 8, 15], Y: [16, 9, 10], I: [12, 10, 10] }[code];
+  const d = `M${32 - sh} 22 Q32 18 ${32 + sh} 22 L${32 + wa} 42 L${32 + hi} 58 L38 86 L26 86 L${32 - hi} 58 L${32 - wa} 42 Z`;
+  return (
+    <svg viewBox="0 0 64 92" aria-hidden className="h-20 w-14 shrink-0">
+      <circle cx="32" cy="10" r="7" fill="#4f6852" />
+      <path d={d} fill="#4f6852" opacity="0.85" />
+    </svg>
+  );
+}
+
 export function RangeSection({ locale }: { locale: Locale }) {
   const c = RANGE_COPY[locale];
   return (
@@ -58,6 +70,18 @@ export function RangeSection({ locale }: { locale: Locale }) {
             ))}
           </tbody>
         </table>
+      </div>
+      <div className="reveal mt-12 rounded-2xl border border-line bg-paper p-6 md:p-8">
+        <h3 className="heading text-2xl">{c.profilesTitle}</h3>
+        <p className="mt-2 max-w-3xl text-muted">{c.profilesIntro}</p>
+        <ul className="mt-6 grid gap-4 sm:grid-cols-3">
+          {c.profiles.map((p) => (
+            <li key={p.code} className="flex items-center gap-4 rounded-xl bg-white p-4">
+              <ProfileFigure code={p.code} />
+              <div><p className="heading text-xl">{p.code}</p><p className="text-sm text-muted">{p.text}</p></div>
+            </li>
+          ))}
+        </ul>
       </div>
       <p className="mt-3 text-sm text-muted">{c.note}</p>
     </section>
