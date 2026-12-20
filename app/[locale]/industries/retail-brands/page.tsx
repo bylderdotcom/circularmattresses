@@ -19,8 +19,8 @@ export default async function Page({ params }: LocaleParams) {
     <>
       <JsonLd data={[faqLd(p.faq), breadcrumbLd(locale, trail)]} />
       <Breadcrumbs locale={locale} trail={trail} />
-      <PageHero locale={locale} dict={dict} h1={p.h1} lead={p.lead} facts={p.facts} />
-      <Sections sections={p.sections} />
+      <PageHero locale={locale} dict={dict} h1={p.h1} lead={p.lead} facts={p.facts} media="ticking" />
+      <Sections sections={p.sections} locale={locale} media={{ range: "materials" }} />
       <TiersTable dict={dict} />
       <ComparisonTable dict={dict} />
       <FaqList title={dict.common.faqTitle} items={p.faq} />

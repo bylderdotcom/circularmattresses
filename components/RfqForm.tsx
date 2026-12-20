@@ -34,7 +34,7 @@ export function RfqForm({ f, locale }: { f: Dictionary["form"]; locale: string }
   }
 
   if (status === "ok") {
-    return <p role="status" className="rounded-xl border border-moss bg-mint p-6 font-semibold">{f.success}</p>;
+    return <p role="status" className="rounded-[1.75rem] border border-line bg-white p-10 text-lg font-medium">{f.success}</p>;
   }
 
   const req = <span className="text-muted font-normal"> ({f.required})</span>;
@@ -49,7 +49,7 @@ export function RfqForm({ f, locale }: { f: Dictionary["form"]; locale: string }
   );
 
   return (
-    <form onSubmit={onSubmit} className="grid gap-5 rounded-2xl border border-line p-6 sm:grid-cols-2" noValidate={false}>
+    <form onSubmit={onSubmit} className="grid gap-5 rounded-[1.75rem] border border-line bg-white p-6 sm:grid-cols-2 sm:p-10" noValidate={false}>
       <fieldset className="sm:col-span-2">
         <legend className="mb-2 text-sm font-semibold">{f.requestType}</legend>
         <div className="flex flex-wrap gap-4">

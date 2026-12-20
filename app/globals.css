@@ -1,39 +1,63 @@
 @import "tailwindcss";
 
 @theme {
-  --color-ink: #0f1a17;
-  --color-muted: #4b5b56;
-  --color-line: #dbe3df;
-  --color-paper: #f7f9f8;
-  --color-moss: #1f6b4f;
-  --color-moss-dark: #164d39;
-  --color-mint: #e3f1ea;
+  --color-ink: #2a2520;
+  --color-muted: #6e655a;
+  --color-line: #e6ddd0;
+  --color-paper: #f4eee5;
+  --color-cream: #fbf8f3;
+  --color-sand: #e9dfcf;
+  --color-moss: #4f6852;
+  --color-moss-dark: #3d5240;
+  --color-mint: #ece4d6;
   --color-steel: #8a99a6;
-  --font-sans: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-sans: "Inter Variable", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  --font-serif: "Fraunces Variable", ui-serif, Georgia, "Times New Roman", serif;
 }
 
 html { scroll-behavior: smooth; }
-body { color: var(--color-ink); background: #fff; -webkit-font-smoothing: antialiased; }
+body { color: var(--color-ink); background: var(--color-cream); -webkit-font-smoothing: antialiased; font-feature-settings: "ss01", "cv11"; }
+h1, h2, h3 { text-wrap: balance; }
+p { text-wrap: pretty; }
+::selection { background: var(--color-sand); }
 
 @layer components {
-.container-x { margin-inline: auto; max-width: 72rem; padding-inline: 1.25rem; }
+  .container-x { margin-inline: auto; max-width: 76rem; padding-inline: 1.25rem; }
+  @media (min-width: 768px) { .container-x { padding-inline: 2rem; } }
 
-.btn { display: inline-flex; align-items: center; justify-content: center; gap: .5rem; border-radius: .5rem; padding: .75rem 1.25rem; font-weight: 600; font-size: .95rem; transition: background-color .15s, color .15s, border-color .15s; }
-.btn-primary { background: var(--color-moss); color: #fff; }
-.btn-primary:hover { background: var(--color-moss-dark); }
-.btn-secondary { border: 1px solid var(--color-ink); color: var(--color-ink); background: #fff; }
-.btn-secondary:hover { background: var(--color-ink); color: #fff; }
+  .display { font-family: var(--font-serif); font-weight: 420; letter-spacing: -0.02em; line-height: 1.04; font-variation-settings: "SOFT" 50, "opsz" 96; }
+  .heading { font-family: var(--font-serif); font-weight: 430; letter-spacing: -0.015em; line-height: 1.12; font-variation-settings: "SOFT" 50, "opsz" 48; }
+  .eyebrow { font-size: .75rem; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: var(--color-moss); }
 
-.data-table { width: 100%; border-collapse: collapse; font-size: .925rem; }
-.data-table caption { text-align: left; font-size: .85rem; color: var(--color-muted); padding-bottom: .5rem; }
-.data-table th, .data-table td { border-bottom: 1px solid var(--color-line); padding: .75rem .9rem; text-align: left; vertical-align: top; }
-.data-table thead th { background: var(--color-paper); font-weight: 700; }
-.data-table tbody th { font-weight: 600; width: 26%; }
-.data-table .hl { background: var(--color-mint); }
+  .btn { display: inline-flex; align-items: center; justify-content: center; gap: .5rem; border-radius: 999px; padding: .85rem 1.5rem; font-weight: 600; font-size: .95rem; transition: background-color .2s, color .2s, border-color .2s, transform .2s; }
+  .btn:active { transform: translateY(1px); }
+  .btn-primary { background: var(--color-ink); color: var(--color-cream); }
+  .btn-primary:hover { background: var(--color-moss-dark); }
+  .btn-secondary { border: 1px solid color-mix(in srgb, var(--color-ink) 25%, transparent); color: var(--color-ink); background: transparent; }
+  .btn-secondary:hover { border-color: var(--color-ink); background: #fff; }
 
-.field label { display: block; font-weight: 600; font-size: .9rem; margin-bottom: .35rem; }
-.field input, .field select, .field textarea { width: 100%; border: 1px solid #b9c6c0; border-radius: .5rem; padding: .65rem .75rem; font: inherit; background: #fff; }
-.field input:focus, .field select:focus, .field textarea:focus { outline: 2px solid var(--color-moss); outline-offset: 1px; border-color: var(--color-moss); }
-.field .hint { font-size: .8rem; color: var(--color-muted); margin-top: .3rem; }
-.field .err { font-size: .8rem; color: #b42318; margin-top: .3rem; }
+  .data-table { width: 100%; border-collapse: collapse; font-size: .925rem; background: #fff; }
+  .data-table caption { text-align: left; font-size: .85rem; color: var(--color-muted); padding-bottom: .5rem; }
+  .data-table th, .data-table td { border-bottom: 1px solid var(--color-line); padding: 1rem 1.1rem; text-align: left; vertical-align: top; }
+  .data-table tr:last-child th, .data-table tr:last-child td { border-bottom: 0; }
+  .data-table thead th { background: var(--color-paper); font-weight: 600; font-size: .8rem; letter-spacing: .06em; text-transform: uppercase; color: var(--color-muted); }
+  .data-table tbody th { font-weight: 600; width: 26%; }
+  .data-table .hl { background: color-mix(in srgb, var(--color-sand) 45%, #fff); }
+
+  .field label { display: block; font-weight: 600; font-size: .9rem; margin-bottom: .4rem; }
+  .field input, .field select, .field textarea { width: 100%; border: 1px solid var(--color-line); border-radius: .75rem; padding: .75rem .9rem; font: inherit; background: #fff; transition: border-color .2s, box-shadow .2s; }
+  .field input:focus, .field select:focus, .field textarea:focus { outline: none; border-color: var(--color-moss); box-shadow: 0 0 0 4px color-mix(in srgb, var(--color-moss) 15%, transparent); }
+  .field .hint { font-size: .8rem; color: var(--color-muted); margin-top: .35rem; }
+  .field .err { font-size: .8rem; color: #a63a24; margin-top: .35rem; }
 }
+
+/* Motion: gentle and optional. Nothing is hidden for users who prefer reduced motion or browsers without support. */
+@media (prefers-reduced-motion: no-preference) {
+  .rise { animation: rise .9s cubic-bezier(.2,.7,.2,1) both; }
+  .rise-2 { animation-delay: .12s; }
+  .rise-3 { animation-delay: .24s; }
+  @supports (animation-timeline: view()) {
+    .reveal { animation: rise linear both; animation-timeline: view(); animation-range: entry 0% entry 70%; }
+  }
+}
+@keyframes rise { from { opacity: 0; transform: translateY(22px); } to { opacity: 1; transform: none; } }

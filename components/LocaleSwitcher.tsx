@@ -12,7 +12,7 @@ export function LocaleSwitcher({ current, label, compact = false }: { current: L
   if (compact) {
     return (
       <details className="relative">
-        <summary aria-label={label} className="cursor-pointer list-none rounded border border-line px-2 py-1.5 text-xs font-semibold">{short(current)} ▾</summary>
+        <summary aria-label={label} className="cursor-pointer list-none whitespace-nowrap rounded-full border border-line bg-white px-3 py-1.5 text-xs font-semibold">{short(current)} ▾</summary>
         <nav aria-label={label} className="absolute right-0 mt-2 w-40 rounded-xl border border-line bg-white p-2 shadow-lg">
           {locales.map((l) => (
             <a key={l} href={localePath(l, path)} hrefLang={l === "en" ? "en" : l} aria-current={l === current ? "true" : undefined}

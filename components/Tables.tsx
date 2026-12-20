@@ -3,9 +3,9 @@ import type { Dictionary } from "@/content/types";
 export function ComparisonTable({ dict }: { dict: Dictionary }) {
   const c = dict.comparison;
   return (
-    <section aria-labelledby="comparison-h" className="container-x py-8">
-      <h2 id="comparison-h" className="mb-4 text-2xl font-bold tracking-tight">{c.title}</h2>
-      <div className="overflow-x-auto rounded-xl border border-line">
+    <section aria-labelledby="comparison-h" className="container-x py-12 md:py-20">
+      <h2 id="comparison-h" className="heading reveal mb-8 text-3xl sm:text-4xl">{c.title}</h2>
+      <div className="reveal overflow-x-auto rounded-2xl border border-line">
         <table className="data-table min-w-[640px]">
           <caption className="sr-only">{c.caption}</caption>
           <thead>
@@ -33,9 +33,9 @@ export function ComparisonTable({ dict }: { dict: Dictionary }) {
 export function TiersTable({ dict }: { dict: Dictionary }) {
   const t = dict.tiers;
   return (
-    <section aria-labelledby="tiers-h" className="container-x py-8">
-      <h2 id="tiers-h" className="mb-4 text-2xl font-bold tracking-tight">{t.title}</h2>
-      <div className="overflow-x-auto rounded-xl border border-line">
+    <section aria-labelledby="tiers-h" className="container-x py-12 md:py-20">
+      <h2 id="tiers-h" className="heading reveal mb-8 text-3xl sm:text-4xl">{t.title}</h2>
+      <div className="reveal overflow-x-auto rounded-2xl border border-line">
         <table className="data-table min-w-[720px]">
           <caption className="sr-only">{t.caption}</caption>
           <thead>

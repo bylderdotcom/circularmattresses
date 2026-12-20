@@ -14,10 +14,10 @@ export function SiteFooter({ locale, dict }: { locale: Locale; dict: Dictionary 
     [routes.rfq, n.rfq],
   ];
   return (
-    <footer className="mt-12 border-t border-line bg-paper">
-      <div className="container-x grid gap-8 py-10 md:grid-cols-[2fr_1fr]">
+    <footer className="mt-8 border-t border-line bg-paper">
+      <div className="container-x grid gap-10 py-14 md:grid-cols-[2fr_1fr]">
         <div>
-          <p className="font-bold">CircularMattresses.com</p>
+          <p className="heading text-2xl">CircularMattresses.com</p>
           <p className="mt-2 max-w-md text-sm text-muted">{dict.common.footerTagline}</p>
           <p className="mt-4 max-w-md text-xs text-muted">{dict.common.footerDisclaimer}</p>
         </div>

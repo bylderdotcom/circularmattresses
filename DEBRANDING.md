@@ -21,3 +21,6 @@ For every approved image, verify that **no third-party mattress brand** appears 
 
 ## 4. Sign-off
 Each new image needs a two-person check (marketing + compliance) against this list before merge.
+
+## 5. AI-generated mood images (`public/images/mood/`)
+Generated for this site, without third-party brands, logos or text. Images that depict the product construction or production (`layers.jpg`, `factory.jpg`) are marked `illustration: true` in `lib/media.ts` and carry a visible "Illustration" caption, so they are never presented as photos of actual production. Replace them with real photography of your own production when available.

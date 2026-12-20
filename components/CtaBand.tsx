@@ -1,16 +1,20 @@
-import Link from "next/link";
-import { localePath, routes, type Locale } from "@/lib/i18n";
+import Image from "next/image";
+import type { Locale } from "@/lib/i18n";
 import type { Dictionary } from "@/content/types";
+import { MEDIA, MEDIA_ALT } from "@/lib/media";
+import { Ctas } from "./PageHero";
 
 export function CtaBand({ locale, dict }: { locale: Locale; dict: Dictionary }) {
   return (
-    <section aria-labelledby="cta-h" className="container-x py-12">
-      <div className="rounded-2xl bg-ink px-6 py-10 text-white sm:px-10">
-        <h2 id="cta-h" className="text-2xl font-bold sm:text-3xl">{dict.cta.title}</h2>
-        <p className="mt-3 max-w-2xl text-white/80">{dict.cta.body}</p>
-        <div className="mt-6 flex flex-wrap gap-3">
-          <Link href={localePath(locale, routes.rfq)} className="btn bg-white text-ink hover:bg-mint">{dict.common.ctaQuote}</Link>
-          <Link href={`${localePath(locale, routes.rfq)}?type=spec-sheet`} className="btn border border-white/60 text-white hover:bg-white/10">{dict.common.ctaSpecSheet}</Link>
+    <section aria-labelledby="cta-h" className="container-x py-16 md:py-24">
+      <div className="reveal grid overflow-hidden rounded-[2rem] bg-sand md:grid-cols-[1.2fr_0.8fr]">
+        <div className="p-8 sm:p-12 lg:p-16">
+          <h2 id="cta-h" className="heading text-3xl sm:text-4xl lg:text-5xl">{dict.cta.title}</h2>
+          <p className="mt-5 max-w-xl text-lg leading-relaxed text-muted">{dict.cta.body}</p>
+          <div className="mt-8"><Ctas locale={locale} dict={dict} /></div>
+        </div>
+        <div className="relative hidden min-h-72 md:block">
+          <Image src={MEDIA.ticking.src} alt={MEDIA_ALT[locale].ticking} fill sizes="35vw" className="object-cover" />
         </div>
       </div>
     </section>

@@ -19,8 +19,8 @@ export default async function Page({ params }: LocaleParams) {
     <>
       <JsonLd data={[productLd(locale, dict.pages.home.h1, dict.pages.home.metaDescription), offerCatalogLd(locale, dict.tiers.title, TIER_RANGES.map((t, i) => ({ name: dict.tiers.headers[i + 1], description: dict.tiers.rows[0][i + 1], minValue: t.minValue, maxValue: "maxValue" in t ? t.maxValue : undefined }))), faqLd(p.faq), breadcrumbLd(locale, trail)]} />
       <Breadcrumbs locale={locale} trail={trail} />
-      <PageHero locale={locale} dict={dict} h1={p.h1} lead={p.lead} facts={p.facts} />
-      <Sections sections={p.sections} />
+      <PageHero locale={locale} dict={dict} h1={p.h1} lead={p.lead} facts={p.facts} media="factory" />
+      <Sections sections={p.sections} locale={locale} media={{ custom: "ticking" }} />
       <TiersTable dict={dict} />
       <ComparisonTable dict={dict} />
       <FaqList title={dict.common.faqTitle} items={p.faq} />

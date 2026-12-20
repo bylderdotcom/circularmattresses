@@ -1,4 +1,6 @@
 import type { Metadata, Viewport } from "next";
+import "@fontsource-variable/inter";
+import "@fontsource-variable/fraunces/full.css";
 import "../globals.css";
 import { hreflang, locales, SITE_URL } from "@/lib/i18n";
 import { resolveLocale, type LocaleParams } from "@/lib/page";
@@ -13,14 +15,14 @@ export function generateStaticParams() {
 }
 
 export const metadata: Metadata = { metadataBase: new URL(SITE_URL) };
-export const viewport: Viewport = { themeColor: "#1f6b4f", width: "device-width", initialScale: 1 };
+export const viewport: Viewport = { themeColor: "#fbf8f3", width: "device-width", initialScale: 1 };
 
 export default async function LocaleLayout({ children, params }: LocaleParams & { children: React.ReactNode }) {
   const locale = await resolveLocale(params);
   const dict = getDictionary(locale);
   return (
     <html lang={hreflang[locale]}>
-      <body className="font-sans">
+      <body className="font-sans bg-cream">
         <a href="#main" className="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-50 focus:rounded focus:bg-white focus:p-2">
           {dict.common.skipToContent}
         </a>
