@@ -1,26 +1,34 @@
 import type { Locale } from "@/lib/i18n";
 import { RANGE_COPY, RANGE_FACTS, RANGE_KEYS } from "@/lib/range";
+import { ACCENT, INK, SKETCH_FILL, SKETCH_PAPER, SketchFilter } from "./SketchDefs";
 
 /** Three-build range: illustrated cards (own schematic drawings) + semantic comparison table. */
 function BuildIcon({ k }: { k: (typeof RANGE_KEYS)[number] }) {
   const springs = [0, 1, 2, 3, 4, 5].map((i) => 14 + i * 22);
   return (
-    <svg viewBox="0 0 150 92" aria-hidden className="w-full">
-      <rect x="4" y="4" width="142" height="10" rx="5" fill="#e9dfcf" stroke="#4f6852" />
-      {k === "pure" && <><rect x="8" y="17" width="134" height="7" rx="2" fill="#f7f2ea" stroke="#c9b89f" /><rect x="8" y="26" width="134" height="7" rx="2" fill="#f7f2ea" stroke="#c9b89f" /></>}
-      {k === "comfort" && <>
-        <rect x="8" y="17" width="134" height="5" rx="2" fill="#f7f2ea" stroke="#c9b89f" />
-        {[0, 1, 2, 3, 4, 5, 6, 7, 8, 9].map((i) => <ellipse key={i} cx={15 + i * 13.5} cy="28" rx="6" ry="4" fill="#fff" stroke="#8a99a6" />)}
-      </>}
-      {k === "latex" && <rect x="8" y="17" width="134" height="16" rx="3" fill="#f3e3bf" stroke="#c9a35f" />}
-      <line x1="8" y1="37" x2="142" y2="37" stroke="#4f6852" strokeDasharray="3 4" />
-      {springs.map((x) => (
-        <g key={x}>
-          <rect x={x - 6} y="41" width="20" height="36" rx="6" fill="#fff" stroke="#d6d0c6" />
-          <path d={`M${x} 45 L${x + 8} 50 L${x} 55 L${x + 8} 60 L${x} 65 L${x + 8} 70 L${x} 74`} fill="none" stroke="#6e7a84" strokeWidth="1.6" />
-        </g>
-      ))}
-      <rect x="4" y="80" width="142" height="8" rx="4" fill="#e9dfcf" stroke="#4f6852" />
+    <svg viewBox="0 0 150 92" aria-hidden className="w-full rounded-xl" style={{ background: SKETCH_PAPER }}>
+      <SketchFilter id={`bi-${k}`} />
+      <g filter={`url(#bi-${k})`} fill="none" stroke={INK} strokeLinecap="round" strokeLinejoin="round" strokeWidth="1.1">
+        <rect x="4" y="4" width="142" height="10" rx="5" fill={SKETCH_FILL} strokeWidth="1.4" />
+        {[24, 52, 80, 108].map((x) => <path key={x} d={`M${x} 9 q14 -4 28 0`} stroke={ACCENT} strokeWidth="0.9" />)}
+        {k === "pure" && <><rect x="8" y="17" width="134" height="7" rx="2" fill={SKETCH_FILL} /><rect x="8" y="26" width="134" height="7" rx="2" fill={SKETCH_FILL} /></>}
+        {k === "comfort" && <>
+          <rect x="8" y="17" width="134" height="5" rx="2" fill={SKETCH_FILL} />
+          {[0, 1, 2, 3, 4, 5, 6, 7, 8, 9].map((i) => <ellipse key={i} cx={15 + i * 13.5} cy="28" rx="6" ry="4" fill={SKETCH_FILL} />)}
+        </>}
+        {k === "latex" && <>
+          <rect x="8" y="17" width="134" height="16" rx="3" fill={SKETCH_FILL} />
+          {[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10].map((i) => <circle key={i} cx={14 + i * 12.2} cy="25" r="2" stroke={ACCENT} strokeWidth="0.8" />)}
+        </>}
+        <line x1="8" y1="37" x2="142" y2="37" stroke={ACCENT} strokeDasharray="3 4" />
+        {springs.map((x) => (
+          <g key={x}>
+            <rect x={x - 6} y="41" width="20" height="36" rx="6" opacity="0.75" />
+            <path d={`M${x} 45 L${x + 8} 50 L${x} 55 L${x + 8} 60 L${x} 65 L${x + 8} 70 L${x} 74`} strokeWidth="1.3" />
+          </g>
+        ))}
+        <rect x="4" y="80" width="142" height="8" rx="4" fill={SKETCH_FILL} strokeWidth="1.4" />
+      </g>
     </svg>
   );
 }

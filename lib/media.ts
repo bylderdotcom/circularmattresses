@@ -3,14 +3,14 @@ import type { Locale } from "./i18n";
 export type MediaKey = "heroBedroom" | "ticking" | "layers" | "factory" | "bedroomDetail" | "materials" | "logistics";
 
 /** AI-generated mood imagery (no third-party brands). `illustration` images get a visible caption so they are never read as photos of actual production. */
-export const MEDIA: Record<MediaKey, { src: string; width: number; height: number; illustration?: boolean }> = {
+export const MEDIA: Record<MediaKey, { src: string; width: number; height: number; illustration?: boolean; position?: string }> = {
   heroBedroom: { src: "/images/mood/hero-bedroom.jpg", width: 2200, height: 1228 },
   ticking: { src: "/images/mood/ticking.jpg", width: 2200, height: 1467 },
-  layers: { src: "/images/mood/layers.jpg", width: 2200, height: 1467, illustration: true },
-  factory: { src: "/images/mood/factory.jpg", width: 2200, height: 1228, illustration: true },
+  layers: { src: "/images/mood/layers-sketch.jpg", width: 2200, height: 1476, illustration: true },
+  factory: { src: "/images/mood/factory-sketch.jpg", width: 1972, height: 1536, illustration: true },
   bedroomDetail: { src: "/images/mood/bedroom-detail.jpg", width: 1772, height: 2200 },
   materials: { src: "/images/mood/materials.jpg", width: 2200, height: 1467 },
-  logistics: { src: "/images/mood/logistics.jpg", width: 2200, height: 1467, illustration: true },
+  logistics: { src: "/images/mood/logistics-sketch.jpg", width: 2200, height: 1476, illustration: true, position: "62% 50%" },
 };
 
 export const MEDIA_ALT: Record<Locale, Record<MediaKey, string> & { illustration: string }> = {
