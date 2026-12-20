@@ -1,8 +1,8 @@
 /** Shared palette + "hand-drawn" filter so inline SVG diagrams match the ink line-sketch illustrations. */
 export const INK = "#2b2420";
 export const ACCENT = "#a8684a";
-export const SKETCH_PAPER = "#e9e2d5";
-export const SKETCH_FILL = "#f3eee5";
+export const SKETCH_PAPER = "#f4eee5"; // site --color-paper;
+export const SKETCH_FILL = "#fbf8f3"; // site --color-cream;
 
 export function SketchFilter({ id }: { id: string }) {
   return (

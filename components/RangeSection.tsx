@@ -34,13 +34,22 @@ function BuildIcon({ k }: { k: (typeof RANGE_KEYS)[number] }) {
 }
 
 function ProfileFigure({ code }: { code: "X" | "Y" | "I" }) {
-  // Own simple silhouettes: shoulder, waist and hip half-widths.
+  // Own simple silhouettes in the ink line-sketch style: shoulder, waist and hip half-widths.
   const [sh, wa, hi] = { X: [15, 8, 15], Y: [16, 9, 10], I: [12, 10, 10] }[code];
   const d = `M${32 - sh} 22 Q32 18 ${32 + sh} 22 L${32 + wa} 42 L${32 + hi} 58 L38 86 L26 86 L${32 - hi} 58 L${32 - wa} 42 Z`;
   return (
-    <svg viewBox="0 0 64 92" aria-hidden className="h-20 w-14 shrink-0">
-      <circle cx="32" cy="10" r="7" fill="#4f6852" />
-      <path d={d} fill="#4f6852" opacity="0.85" />
+    <svg viewBox="0 0 64 92" aria-hidden className="h-24 w-[4.25rem] shrink-0 rounded-lg" style={{ background: SKETCH_PAPER }}>
+      <SketchFilter id={`pf-${code}`} />
+      <g filter={`url(#pf-${code})`} stroke={INK} strokeLinecap="round" strokeLinejoin="round">
+        <circle cx="32" cy="10" r="6.5" fill={SKETCH_FILL} strokeWidth="1.3" />
+        <path d={d} fill={SKETCH_FILL} strokeWidth="1.3" />
+        <line x1="32" y1="24" x2="32" y2="84" strokeWidth="0.6" opacity="0.45" />
+        {/* width markers at shoulder, waist and hip */}
+        {([[22, sh], [42, wa], [58, hi]] as const).map(([y, w]) => (
+          <line key={y} x1={32 - w - 3} y1={y} x2={32 + w + 3} y2={y} stroke={ACCENT} strokeWidth="1.2" strokeDasharray="2.5 2" />
+        ))}
+        {[0, 1, 2, 3, 4].map((i) => <line key={i} x1={20 + i * 6} y1="89" x2={24 + i * 6} y2="89" strokeWidth="0.7" opacity="0.6" />)}
+      </g>
     </svg>
   );
 }
