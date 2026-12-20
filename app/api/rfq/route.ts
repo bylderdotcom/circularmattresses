@@ -1,5 +1,6 @@
 import { NextResponse } from "next/server";
 import { SPECS } from "@/lib/specs";
+import { mailConfigured, sendRfqMail } from "@/lib/rfq-mail";
 
 const ENUMS = {
   requestType: ["quote", "spec-sheet"],
@@ -10,6 +11,8 @@ const ENUMS = {
 } as const;
 
 const str = (v: unknown, max: number) => (typeof v === "string" ? v.trim().slice(0, max) : "");
+
+export const runtime = "nodejs";
 
 export async function POST(req: Request) {
   let body: Record<string, unknown>;
@@ -51,6 +54,15 @@ export async function POST(req: Request) {
   }
   if (errors.length) return NextResponse.json({ ok: false, errors }, { status: 422 });
 
+  const delivered: string[] = [];
+  if (mailConfigured()) {
+    try {
+      await sendRfqMail(rfq);
+      delivered.push("mail");
+    } catch (err) {
+      console.error("[rfq] mail failed", err instanceof Error ? err.message : err);
+    }
+  }
   const webhook = process.env.RFQ_WEBHOOK_URL;
   if (webhook) {
     const res = await fetch(webhook, {
@@ -58,10 +70,12 @@ export async function POST(req: Request) {
       headers: { "content-type": "application/json" },
       body: JSON.stringify({ type: "rfq", ...rfq }),
     }).catch(() => null);
-    if (!res?.ok) return NextResponse.json({ ok: false, error: "delivery_failed" }, { status: 502 });
-  } else {
-    // No delivery target configured yet: log so submissions are visible in Vercel runtime logs.
-    console.info("[rfq]", JSON.stringify(rfq));
+    if (res?.ok) delivered.push("webhook");
+  }
+  // Always log, so no request is lost even if every delivery channel fails.
+  console.info("[rfq]", JSON.stringify({ ...rfq, delivered }));
+  if ((mailConfigured() || webhook) && delivered.length === 0) {
+    return NextResponse.json({ ok: false, error: "delivery_failed" }, { status: 502 });
   }
   return NextResponse.json({ ok: true });
 }

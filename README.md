@@ -8,7 +8,7 @@ npm install
 npm run dev        # http://localhost:3000
 npm run build && npm start
 ```
-Copy `.env.example` to `.env.local` and set `RFQ_WEBHOOK_URL` to forward RFQs (CRM, Make/Zapier, Slack…). Without it, RFQs are logged to the server log.
+RFQs are e-mailed via SMTP once `SMTP_HOST`, `SMTP_USER`, `SMTP_PASS` and `RFQ_TO` are set (see `.env.example`); Reply-To is the buyer. `RFQ_WEBHOOK_URL` optionally forwards them as JSON too. Every RFQ is also written to the server log.
 
 ## Structure
 ```
