@@ -9,7 +9,7 @@ export function Ctas({ locale, dict }: { locale: Locale; dict: Dictionary }) {
   return (
     <div className="flex flex-wrap gap-3">
       <Link href={localePath(locale, routes.rfq)} className="btn btn-primary">{dict.common.ctaQuote} <span aria-hidden>→</span></Link>
-      <Link href={`${localePath(locale, routes.rfq)}?type=spec-sheet`} className="btn btn-secondary">{dict.common.ctaSpecSheet}</Link>
+      <Link href={localePath(locale, routes.rfq)} className="btn btn-secondary">{dict.common.ctaSpecSheet}</Link>
     </div>
   );
 }
