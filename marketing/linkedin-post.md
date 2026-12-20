@@ -16,7 +16,7 @@ That's why we launched the Loop line for hotel groups, retailers and bedding bra
 
 What they have in common:
 • Made in the Netherlands on a robot-guided assembly line, built the same way every time
-• Layers click together instead of being glued (steel + polyester builds)
+• Layers joined with a reversible click-unclick bond, no permanent glue (steel + polyester builds)
 • 3 body profiles × soft / medium / firm, widths 70–200 cm
 • Zip-off top ticking, washable at 60 °C
 • Supplied unbranded under your label, from 500 units

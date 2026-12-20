@@ -91,7 +91,7 @@ const de: Dictionary = {
     home: {
       metaTitle: "Zirkuläre Private-Label-Matratzen | CircularMattresses.com",
       metaDescription:
-        "B2B-Private-Label- & OEM-Matratzen: Taschenfederkern aus Stahl + Polyester, 0 % PU-Schaum, 0 % Klebstoff, lösbare Verbindung. ESPR- & DPP-fähig. MOQ 500.",
+        "B2B-Private-Label- & OEM-Matratzen: Taschenfederkern aus Stahl + Polyester, 0 % PU-Schaum, 0 % Dauerklebstoff, lösbare Verbindung. ESPR- & DPP-fähig. MOQ 500.",
       breadcrumb: "Startseite",
       h1: "Zirkuläre Private-Label-Matratzen für Großabnehmer",
       lead:
@@ -151,7 +151,7 @@ const de: Dictionary = {
     specifications: {
       metaTitle: "Technische Spezifikationen & Querschnitt – zirkuläre Matratze",
       metaDescription:
-        "Querschnitt und Spezifikationen: Taschenfederkern aus Stahl, Polyesterlagen, lösbare Click-Unclick-Verbindung, 0 % PU-Schaum, 0 % Klebstoff, abnehmbarer Bezug.",
+        "Querschnitt und Spezifikationen: Taschenfederkern aus Stahl, Polyesterlagen, lösbare Click-Unclick-Verbindung, 0 % PU-Schaum, 0 % Dauerklebstoff, abnehmbarer Bezug.",
       breadcrumb: "Spezifikationen",
       h1: "Technische Spezifikationen & Querschnitt",
       lead:
@@ -305,7 +305,7 @@ const de: Dictionary = {
     retail: {
       metaTitle: "Zirkuläre Private-Label-Matratzen für Handels- & Bettenmarken",
       metaDescription:
-        "Zirkuläre Matratzenlinie unter Ihrer Marke: Stahl & Polyester, 0 % PU-Schaum, 0 % Klebstoff, lösbare Verbindung. Private Label ab 500 Stück, ESPR-/DPP-fähig.",
+        "Zirkuläre Matratzenlinie unter Ihrer Marke: Stahl & Polyester, 0 % PU-Schaum, 0 % Dauerklebstoff, lösbare Verbindung. Private Label ab 500 Stück, ESPR-/DPP-fähig.",
       breadcrumb: "Handelsmarken",
       h1: "Handels- & Bettwarenmarken mit zirkulären Linien",
       lead:

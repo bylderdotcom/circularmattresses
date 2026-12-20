@@ -151,7 +151,7 @@ const en: Dictionary = {
     specifications: {
       metaTitle: "Technical Specifications & Cross-Section — Circular Steel & Polyester Mattress",
       metaDescription:
-        "Cross-section and specifications of the circular mattress: steel pocket-spring core, polyester layers, click-unclick reversible bonding, 0% PU foam, 0% glue, removable ticking.",
+        "Cross-section and specifications of the circular mattress: steel pocket-spring core, polyester layers, click-unclick reversible bonding, 0% PU foam, 0% permanent glue, removable ticking.",
       breadcrumb: "Specifications",
       h1: "Technical specifications & cross-section",
       lead:
@@ -305,11 +305,11 @@ const en: Dictionary = {
     retail: {
       metaTitle: "Private Label Circular Mattress Line for Retail & Bedding Brands",
       metaDescription:
-        "Launch a circular mattress line under your own brand: steel & polyester, 0% PU foam, 0% glue, click-unclick bonding. Private label from 500 units, ESPR & DPP-ready data.",
+        "Launch a circular mattress line under your own brand: steel & polyester, 0% PU foam, 0% permanent glue, click-unclick bonding. Private label from 500 units, ESPR & DPP-ready data.",
       breadcrumb: "Retail Brands",
       h1: "Retail & bedding brands launching circular lines",
       lead:
-        "Add a credible circular mattress to your range with a construction that is verifiable by material composition — steel and polyester, no foam, no glue — and a data pack to back your product claims.",
+        "Add a credible circular mattress to your range with a construction that is verifiable by material composition — steel and polyester, no foam, no permanent glue — and a data pack to back your product claims.",
       facts: [
         { label: "Minimum order", value: "500 units" },
         { label: "Brand", value: "Yours only (fully unbranded supply)" },

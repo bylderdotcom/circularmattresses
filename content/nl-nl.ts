@@ -151,7 +151,7 @@ const nl: Dictionary = {
     specifications: {
       metaTitle: "Technische specificaties & dwarsdoorsnede — circulaire matras",
       metaDescription:
-        "Dwarsdoorsnede en specificaties: stalen pocketveringkern, polyester lagen, omkeerbare click-unclick-verbinding, 0% PU-schuim, 0% lijm, afneembare tijk.",
+        "Dwarsdoorsnede en specificaties: stalen pocketveringkern, polyester lagen, omkeerbare click-unclick-verbinding, 0% PU-schuim, 0% permanente lijm, afneembare tijk.",
       breadcrumb: "Specificaties",
       h1: "Technische specificaties & dwarsdoorsnede",
       lead:
@@ -305,7 +305,7 @@ const nl: Dictionary = {
     retail: {
       metaTitle: "Private label circulaire matrassenlijn voor retail & beddenmerken",
       metaDescription:
-        "Circulaire matrassenlijn onder eigen merk: staal & polyester, 0% PU-schuim, 0% lijm, click-unclick. Private label vanaf 500 stuks, ESPR- & DPP-ready data.",
+        "Circulaire matrassenlijn onder eigen merk: staal & polyester, 0% PU-schuim, 0% permanente lijm, click-unclick. Private label vanaf 500 stuks, ESPR- & DPP-ready data.",
       breadcrumb: "Retailmerken",
       h1: "Retail- & beddenmerken die circulaire lijnen lanceren",
       lead:

@@ -23,7 +23,7 @@ export const ABOUT: Record<Locale, PageCopy> = {
     sections: [
       { id: "why", h2: "Why circular mattresses", paras: [
         "Most mattresses end their life as a single block of foam, springs and glue that is hard to take apart. We wanted a mattress that a hotel group or a retail brand can sell with a straight face for years: comfortable, made in the Netherlands, and designed so its materials can be separated again.",
-        "That is why the range is built on steel springs and polyester layers that click together instead of being glued, with a natural latex option for buyers who want it.",
+        "That is why the range is built on steel springs and polyester layers joined with a reversible click-unclick bond instead of permanent glue, with a natural latex option for buyers who want it.",
       ] },
       { id: "how", h2: "How we work", bullets: [
         "You deal with us directly. Two people, one inbox: there is no layer of account managers between you and the people who decide.",
@@ -59,7 +59,7 @@ export const ABOUT: Record<Locale, PageCopy> = {
     sections: [
       { id: "why", h2: "Warum zirkuläre Matratzen", paras: [
         "Die meisten Matratzen enden als ein Block aus Schaum, Federn und Klebstoff, der sich kaum zerlegen lässt. Wir wollten eine Matratze, die eine Hotelgruppe oder Handelsmarke über Jahre mit gutem Gewissen verkaufen kann: komfortabel, in den Niederlanden hergestellt und so konstruiert, dass sich die Materialien wieder trennen lassen.",
-        "Deshalb basiert das Sortiment auf Stahlfedern und Polyesterlagen, die verklickt statt verklebt werden, mit einer Naturlatex-Option für Käufer, die das wünschen.",
+        "Deshalb basiert das Sortiment auf Stahlfedern und Polyesterlagen, die lösbar statt dauerhaft verklebt verbunden werden, mit einer Naturlatex-Option für Käufer, die das wünschen.",
       ] },
       { id: "how", h2: "Wie wir arbeiten", bullets: [
         "Sie sprechen direkt mit uns. Zwei Personen, ein Postfach: keine Ebene von Account-Managern zwischen Ihnen und den Entscheidern.",
@@ -95,7 +95,7 @@ export const ABOUT: Record<Locale, PageCopy> = {
     sections: [
       { id: "why", h2: "Pourquoi des matelas circulaires", paras: [
         "La plupart des matelas finissent comme un bloc de mousse, de ressorts et de colle difficile à démonter. Nous voulions un matelas qu’un groupe hôtelier ou une marque de distribution puisse vendre en toute confiance pendant des années\u202f: confortable, fabriqué aux Pays-Bas et conçu pour que ses matériaux puissent être séparés.",
-        "C’est pourquoi la gamme repose sur des ressorts en acier et des couches de polyester clipsées plutôt que collées, avec une option en latex naturel pour les acheteurs qui le souhaitent.",
+        "C’est pourquoi la gamme repose sur des ressorts en acier et des couches de polyester assemblées de façon réversible plutôt que collées définitivement, avec une option en latex naturel pour les acheteurs qui le souhaitent.",
       ] },
       { id: "how", h2: "Notre façon de travailler", bullets: [
         "Vous traitez directement avec nous. Deux personnes, une seule boîte mail\u202f: aucun intermédiaire entre vous et ceux qui décident.",
@@ -131,7 +131,7 @@ export const ABOUT: Record<Locale, PageCopy> = {
     sections: [
       { id: "why", h2: "Waarom circulaire matrassen", paras: [
         "De meeste matrassen eindigen als één blok schuim, veren en lijm dat nauwelijks uit elkaar te halen is. Wij wilden een matras die een hotelgroep of retailmerk jarenlang met een gerust hart kan verkopen: comfortabel, gemaakt in Nederland en zo ontworpen dat de materialen weer te scheiden zijn.",
-        "Daarom is de range gebouwd op stalen veren en polyesterlagen die aan elkaar klikken in plaats van gelijmd worden, met een natuurlatex-optie voor kopers die dat willen.",
+        "Daarom is de range gebouwd op stalen veren en polyesterlagen die omkeerbaar zijn verbonden in plaats van permanent gelijmd, met een natuurlatex-optie voor kopers die dat willen.",
       ] },
       { id: "how", h2: "Hoe wij werken", bullets: [
         "U schakelt direct met ons. Twee mensen, één inbox: geen laag accountmanagers tussen u en de mensen die beslissen.",

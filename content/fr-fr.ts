@@ -309,7 +309,7 @@ const fr: Dictionary = {
       breadcrumb: "Marques de distribution",
       h1: "Enseignes & marques de literie lançant des lignes circulaires",
       lead:
-        "Ajoutez à votre gamme un matelas circulaire crédible, dont la construction est vérifiable par sa composition matières — acier et polyester, sans mousse, sans colle — et un dossier de données pour étayer vos allégations produit.",
+        "Ajoutez à votre gamme un matelas circulaire crédible, dont la construction est vérifiable par sa composition matières — acier et polyester, sans mousse, sans colle permanente — et un dossier de données pour étayer vos allégations produit.",
       facts: [
         { label: "Commande minimale", value: "500 unités" },
         { label: "Marque", value: "Uniquement la vôtre (fourniture entièrement sans marque)" },
