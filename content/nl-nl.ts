@@ -89,12 +89,12 @@ const nl: Dictionary = {
       metaDescription:
         "B2B private label & OEM: circulaire matrassen van staal en polyester, 0% PU-schuim, 0% permanente lijm, click-unclick. ESPR- & DPP-ready. MOQ 2.000 stuks.",
       breadcrumb: "Home",
-      h1: "100% circulaire private label-matrassen voor volume-inkopers",
+      h1: "Circulaire private label-matrassen voor volume-inkopers",
       lead:
-        "Uitsluitend staal en polyester. Geen PU-schuim, geen permanente lijm. Lagen klikken in elkaar en weer los aan het einde van de levensduur, voor recycling van matras naar matras. Geleverd onder uw merk, vanaf 2.000 stuks.",
+        "Een circulaire range op een gezoneerde stalen pocketveringkern: twee uitvoeringen uitsluitend van staal en polyester, zonder PU-schuim en zonder permanente lijm, plus een uitvoering met natuurlatex. Lagen klikken in elkaar en aan het einde van de levensduur weer los. Geleverd onder uw merk, vanaf 2.000 stuks.",
       facts: [
         { label: "Minimale bestelling", value: "2.000 stuks" },
-        { label: "Materialen", value: "Staal + polyester" },
+        { label: "Materialen", value: "Staal + polyester (latexuitvoering optioneel)" },
         { label: "PU-schuim / permanente lijm", value: "0% / 0%" },
         { label: "Verbinding", value: "Omkeerbaar click-unclick" },
         { label: "Model", value: "Uitsluitend B2B private label / OEM" },
@@ -137,8 +137,8 @@ const nl: Dictionary = {
       ],
       faq: [
         { q: "Wat is de minimale bestelhoeveelheid?", a: "2.000 stuks per order. Wij verkopen geen losse stuks en niet aan consumenten." },
-        { q: "Bevat de matras PU-schuim of lijm?", a: "Nee. De constructie bevat 0% polyurethaanschuim en 0% permanente lijm. De lagen zijn verbonden met omkeerbare click-unclick-verbindingen." },
-        { q: "Van welke materialen is de matras gemaakt?", a: "Stalen pocketveren en polyester comfort-, 3D-brei-, basis- en tijklagen." },
+        { q: "Bevat de matras PU-schuim of lijm?", a: "De twee uitvoeringen van staal en polyester bevatten 0% polyurethaanschuim en 0% permanente lijm; hun lagen zijn verbonden met omkeerbare click-unclick-verbindingen. De latexuitvoering heeft daarnaast een comfortlaag van natuurlatex; de volledige samenstelling staat in het technische specificatieblad." },
+        { q: "Van welke materialen is de matras gemaakt?", a: "Stalen pocketveren en polyester comfort-, 3D-brei-, basis- en tijklagen. De latexuitvoering heeft daarnaast een comfortlaag van natuurlatex." },
         { q: "Kan de matras ons eigen merk dragen?", a: "Ja. Het product wordt ongebrand geleverd en afgewerkt met uw labels, tijk, verpakking en modelnamen." },
         { q: "Is het product voorbereid op de EU ESPR en het Digitaal Productpaspoort?", a: "Het ontwerp anticipeert op de ESPR-prioriteiten: een korte stuklijst, geen permanente verbindingen en scheidbare mono-materiaallagen. Elke order omvat materiaaldata die als input voor een DPP kan dienen. De definitieve ESPR-eisen voor matrassen hangen af van de toekomstige gedelegeerde handeling." },
         { q: "Waar worden de matrassen geproduceerd?", a: "In Nederland, op een geautomatiseerde, robotgestuurde assemblagelijn. Een certificaat van oorsprong is op aanvraag beschikbaar." },

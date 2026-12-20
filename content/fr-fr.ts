@@ -89,12 +89,12 @@ const fr: Dictionary = {
       metaDescription:
         "Matelas circulaires B2B en marque blanche/OEM : ressorts ensachés acier + polyester, 0 % mousse PU, 0 % colle, assemblage réversible. Prêts ESPR/DPP. MOQ 2 000.",
       breadcrumb: "Accueil",
-      h1: "Matelas 100 % circulaires en marque de distributeur pour acheteurs volume",
+      h1: "Matelas circulaires en marque de distributeur pour acheteurs volume",
       lead:
-        "Uniquement de l'acier et du polyester. Sans mousse PU, sans colle permanente. Les couches se clipsent et se déclipsent en fin de vie pour un recyclage de matelas à matelas. Fournis sous votre marque, à partir de 2 000 unités.",
+        "Une gamme circulaire sur une base de ressorts ensachés en acier zonés : deux versions uniquement en acier et polyester, sans mousse PU ni colle permanente, et une version en latex naturel. Les couches se clipsent et se déclipsent en fin de vie. Fournis sous votre marque, à partir de 2 000 unités.",
       facts: [
         { label: "Commande minimale", value: "2 000 unités" },
-        { label: "Matériaux", value: "Acier + polyester" },
+        { label: "Matériaux", value: "Acier + polyester (version latex en option)" },
         { label: "Mousse PU / colle permanente", value: "0 % / 0 %" },
         { label: "Assemblage", value: "Clipsable-déclipsable réversible" },
         { label: "Modèle", value: "Uniquement marque de distributeur / OEM en B2B" },
@@ -137,8 +137,8 @@ const fr: Dictionary = {
       ],
       faq: [
         { q: "Quelle est la quantité minimale de commande ?", a: "2 000 unités par commande. Nous ne vendons ni à l'unité ni aux particuliers." },
-        { q: "Le matelas contient-il de la mousse PU ou de la colle ?", a: "Non. La construction contient 0 % de mousse polyuréthane et 0 % d'adhésif permanent. Les couches sont reliées par des liaisons réversibles clipsables-déclipsables." },
-        { q: "En quels matériaux le matelas est-il fabriqué ?", a: "Ressorts ensachés en acier et couches en polyester : confort, maille 3D, base et coutil." },
+        { q: "Le matelas contient-il de la mousse PU ou de la colle ?", a: "Les deux versions acier et polyester contiennent 0 % de mousse polyuréthane et 0 % d'adhésif permanent ; leurs couches sont reliées par des liaisons réversibles clipsables-déclipsables. La version latex ajoute une couche de confort en latex naturel ; sa composition complète figure dans la fiche technique." },
+        { q: "En quels matériaux le matelas est-il fabriqué ?", a: "Ressorts ensachés en acier et couches en polyester : confort, maille 3D, base et coutil. La version latex ajoute une couche de confort en latex naturel." },
         { q: "Le matelas peut-il porter notre propre marque ?", a: "Oui. Le produit est fourni sans marque et finalisé avec vos étiquettes, votre coutil, votre emballage et vos noms de modèles." },
         { q: "Le produit est-il préparé pour l'ESPR et le passeport numérique des produits ?", a: "La conception anticipe les priorités de l'ESPR : nomenclature courte, aucun assemblage permanent et couches mono-matériau séparables. Chaque commande inclut des données matières pouvant alimenter un DPP. Les exigences ESPR définitives pour les matelas dépendront du futur acte délégué." },
         { q: "Où les matelas sont-ils fabriqués ?", a: "Aux Pays-Bas, sur une ligne d’assemblage automatisée et robotisée. Un certificat d’origine est disponible sur demande." },

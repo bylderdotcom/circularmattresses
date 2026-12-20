@@ -89,12 +89,12 @@ const en: Dictionary = {
       metaDescription:
         "B2B private label & OEM circular mattresses: steel pocket springs + polyester, 0% PU foam, 0% permanent glue, click-unclick bonding. ESPR & DPP-ready. MOQ 2,000 units.",
       breadcrumb: "Home",
-      h1: "100% circular private label mattresses for bulk buyers",
+      h1: "Circular private label mattresses for bulk buyers",
       lead:
-        "Steel and polyester only. No PU foam, no permanent glue. Layers click together and unclick at end of life for mattress-to-mattress recycling. Supplied under your brand, from 2,000 units.",
+        "A circular range on a zoned steel pocket-spring core: two builds in steel and polyester only, with no PU foam and no permanent glue, plus a natural latex build. Layers click together and unclick at end of life. Supplied under your brand, from 2,000 units.",
       facts: [
         { label: "Minimum order", value: "2,000 units" },
-        { label: "Materials", value: "Steel + polyester" },
+        { label: "Materials", value: "Steel + polyester (latex build optional)" },
         { label: "PU foam / permanent glue", value: "0% / 0%" },
         { label: "Bonding", value: "Reversible click-unclick" },
         { label: "Model", value: "B2B private label / OEM only" },
@@ -137,8 +137,8 @@ const en: Dictionary = {
       ],
       faq: [
         { q: "What is the minimum order quantity?", a: "2,000 units per order. We do not sell single units or to consumers." },
-        { q: "Does the mattress contain any PU foam or glue?", a: "No. The construction contains 0% polyurethane foam and 0% permanent adhesive. Layers are joined with reversible click-unclick connections." },
-        { q: "What materials is the mattress made of?", a: "Steel pocket springs and polyester comfort, 3D-knit, base and ticking layers." },
+        { q: "Does the mattress contain any PU foam or glue?", a: "The two steel-and-polyester builds contain 0% polyurethane foam and 0% permanent adhesive; their layers are joined with reversible click-unclick connections. The latex build adds a natural latex comfort layer; its full composition is listed in the technical spec sheet." },
+        { q: "What materials is the mattress made of?", a: "Steel pocket springs with polyester comfort, 3D-knit, base and ticking layers. The latex build adds a natural latex comfort layer." },
         { q: "Can the mattress carry our own brand?", a: "Yes. The product is supplied unbranded and finished with your labels, ticking, packaging and model names." },
         { q: "Is the product prepared for the EU ESPR and Digital Product Passport?", a: "The design anticipates ESPR priorities: a short bill of materials, no permanent bonding and separable mono-material layers. Each order includes material data that can feed a DPP. Final ESPR requirements for mattresses depend on the future delegated act." },
         { q: "Where are the mattresses produced?", a: "In the Netherlands, on an automated, robot-guided assembly line. A certificate of origin is available on request." },

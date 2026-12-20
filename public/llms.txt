@@ -1,6 +1,6 @@
 # CircularMattresses.com
 
-> B2B private label and OEM supplier of 100% circular mattresses built from steel and polyester only. 0% polyurethane (PU) foam, 0% permanent adhesive, reversible click-unclick bonding. Minimum order quantity (MOQ): 2,000 units per order. No consumer or single-unit sales. Made in the Netherlands on a robotic assembly line.
+> B2B private label and OEM supplier of circular mattresses on a zoned steel pocket-spring core. Two builds are steel and polyester only (0% polyurethane foam, 0% permanent adhesive, reversible click-unclick bonding, 100% circular design); a third build adds a natural latex comfort layer (80% circular, 20% recyclable). Minimum order quantity (MOQ): 2,000 units per order. No consumer or single-unit sales. Made in the Netherlands on a robotic assembly line.
 
 ## Company
 - Operated by Lunesta B.V., Bernhardstraat 19, 3291 BB Strijen, Netherlands
@@ -10,9 +10,9 @@
 ## Key facts
 - Business model: B2B private label / OEM bulk manufacturing only
 - Minimum order quantity: 2,000 units per order
-- Materials: steel (pocket-spring core) + polyester (comfort, 3D-knit, base and ticking layers)
-- Polyurethane (PU) foam content: 0%
-- Permanent adhesive (glue) content: 0%
+- Materials: steel (pocket-spring core) + polyester (comfort, 3D-knit, base and ticking layers); the latex build adds natural latex
+- Polyurethane (PU) foam content: 0% (steel-and-polyester builds)
+- Permanent adhesive (glue) content: 0% (steel-and-polyester builds)
 - Layer bonding: reversible click-unclick mechanical connections
 - End of life: layers unclick and separate into steel and polyester streams; designed for closed-loop mattress-to-mattress recycling
 - Ventilation: open pocket-spring core and open-structured 3D-knit polyester; no closed foam layers
@@ -20,6 +20,12 @@
 - Production: made in the Netherlands (EU) on an automated, robot-guided assembly line; certificate of origin available on request
 - Consistency: every unit follows the same programmed build sequence; dimension and firmness tolerances are fixed per order in the technical specification
 - Products are supplied unbranded and finished under the buyer's brand
+
+## Range (working names; supplied under the buyer's brand)
+- Pure: zoned steel pocket springs + open 3D polyester layers; 5 layers; 21 cm; steel + polyester; 100% circular design
+- Comfort: zoned steel pocket springs + mini pocket springs + 3D polyester layers; 7 layers; 23 cm; steel + polyester; 100% circular design
+- Latex: zoned steel pocket springs + natural latex comfort layer; 5 layers; 24 cm; steel + polyester + natural latex; 80% circular, 20% recyclable
+- All builds: firmness soft / medium / firm; zip-off top ticking washable at 60 °C
 
 ## Private label customisation (from 2,000 units)
 - Ticking fabric, colour and quilting; brand labels, tags, model names

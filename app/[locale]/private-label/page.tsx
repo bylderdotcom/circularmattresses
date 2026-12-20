@@ -4,6 +4,7 @@ import { JsonLd, breadcrumbLd, faqLd, productLd, offerCatalogLd, TIER_RANGES } f
 import { PageHero } from "@/components/PageHero";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { Sections } from "@/components/Sections";
+import { RangeSection } from "@/components/RangeSection";
 import { FaqList } from "@/components/FaqList";
 import { CtaBand } from "@/components/CtaBand";
 import { ComparisonTable, TiersTable } from "@/components/Tables";
@@ -21,6 +22,7 @@ export default async function Page({ params }: LocaleParams) {
       <Breadcrumbs locale={locale} trail={trail} />
       <PageHero locale={locale} dict={dict} h1={p.h1} lead={p.lead} facts={p.facts} media="factory" />
       <Sections sections={p.sections} locale={locale} media={{ custom: "ticking" }} />
+      <RangeSection locale={locale} />
       <TiersTable dict={dict} />
       <ComparisonTable dict={dict} />
       <FaqList title={dict.common.faqTitle} items={p.faq} />

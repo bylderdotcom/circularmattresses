@@ -1,0 +1,65 @@
+import type { Locale } from "@/lib/i18n";
+import { RANGE_COPY, RANGE_FACTS, RANGE_KEYS } from "@/lib/range";
+
+/** Three-build range: illustrated cards (own schematic drawings) + semantic comparison table. */
+function BuildIcon({ k }: { k: (typeof RANGE_KEYS)[number] }) {
+  const springs = [0, 1, 2, 3, 4, 5].map((i) => 14 + i * 22);
+  return (
+    <svg viewBox="0 0 150 92" aria-hidden className="w-full">
+      <rect x="4" y="4" width="142" height="10" rx="5" fill="#e9dfcf" stroke="#4f6852" />
+      {k === "pure" && <><rect x="8" y="17" width="134" height="7" rx="2" fill="#f7f2ea" stroke="#c9b89f" /><rect x="8" y="26" width="134" height="7" rx="2" fill="#f7f2ea" stroke="#c9b89f" /></>}
+      {k === "comfort" && <>
+        <rect x="8" y="17" width="134" height="5" rx="2" fill="#f7f2ea" stroke="#c9b89f" />
+        {[0, 1, 2, 3, 4, 5, 6, 7, 8, 9].map((i) => <ellipse key={i} cx={15 + i * 13.5} cy="28" rx="6" ry="4" fill="#fff" stroke="#8a99a6" />)}
+      </>}
+      {k === "latex" && <rect x="8" y="17" width="134" height="16" rx="3" fill="#f3e3bf" stroke="#c9a35f" />}
+      <line x1="8" y1="37" x2="142" y2="37" stroke="#4f6852" strokeDasharray="3 4" />
+      {springs.map((x) => (
+        <g key={x}>
+          <rect x={x - 6} y="41" width="20" height="36" rx="6" fill="#fff" stroke="#d6d0c6" />
+          <path d={`M${x} 45 L${x + 8} 50 L${x} 55 L${x + 8} 60 L${x} 65 L${x + 8} 70 L${x} 74`} fill="none" stroke="#6e7a84" strokeWidth="1.6" />
+        </g>
+      ))}
+      <rect x="4" y="80" width="142" height="8" rx="4" fill="#e9dfcf" stroke="#4f6852" />
+    </svg>
+  );
+}
+
+export function RangeSection({ locale }: { locale: Locale }) {
+  const c = RANGE_COPY[locale];
+  return (
+    <section aria-labelledby="range-h" id="range" className="container-x py-16 md:py-24">
+      <p className="eyebrow reveal">{c.eyebrow}</p>
+      <h2 id="range-h" className="heading reveal mt-3 max-w-3xl text-3xl sm:text-4xl">{c.title}</h2>
+      <p className="reveal mt-5 max-w-3xl text-[1.05rem] leading-relaxed text-muted">{c.intro}</p>
+      <div className="mt-10 grid gap-5 md:grid-cols-3">
+        {RANGE_KEYS.map((k) => (
+          <article key={k} className="reveal flex flex-col rounded-2xl border border-line bg-white p-6">
+            <BuildIcon k={k} />
+            <h3 className="heading mt-6 text-2xl">{c.names[k]}</h3>
+            <p className="mt-1 text-sm text-muted">{c.feel[k]}</p>
+            <dl className="mt-5 grid grid-cols-3 gap-3 border-t border-line pt-4 text-center">
+              <div><dt className="text-[11px] uppercase tracking-wider text-muted">{c.rows[3].label}</dt><dd className="heading mt-1 text-xl">{RANGE_FACTS[k].layers}</dd></div>
+              <div><dt className="text-[11px] uppercase tracking-wider text-muted">{c.rows[4].label}</dt><dd className="heading mt-1 text-xl">{RANGE_FACTS[k].heightCm}<span className="text-sm"> cm</span></dd></div>
+              <div><dt className="text-[11px] uppercase tracking-wider text-muted">{c.rows[7].label}</dt><dd className="heading mt-1 text-xl">{RANGE_FACTS[k].circularPct}%</dd></div>
+            </dl>
+          </article>
+        ))}
+      </div>
+      <div className="reveal mt-10 overflow-x-auto rounded-2xl border border-line">
+        <table className="data-table min-w-[720px]">
+          <caption className="sr-only">{c.caption}</caption>
+          <thead>
+            <tr><th scope="col"></th>{RANGE_KEYS.map((k) => <th key={k} scope="col">{c.names[k]}</th>)}</tr>
+          </thead>
+          <tbody>
+            {c.rows.map((r) => (
+              <tr key={r.label}><th scope="row">{r.label}</th>{r.values.map((v, i) => <td key={i} className={i === 2 && r.values[0] !== v ? "hl" : undefined}>{v}</td>)}</tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+      <p className="mt-3 text-sm text-muted">{c.note}</p>
+    </section>
+  );
+}

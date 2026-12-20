@@ -89,12 +89,12 @@ const de: Dictionary = {
       metaDescription:
         "B2B-Private-Label- & OEM-Matratzen: Taschenfederkern aus Stahl + Polyester, 0 % PU-Schaum, 0 % Klebstoff, lösbare Verbindung. ESPR- & DPP-fähig. MOQ 2.000.",
       breadcrumb: "Startseite",
-      h1: "100 % zirkuläre Private-Label-Matratzen für Großabnehmer",
+      h1: "Zirkuläre Private-Label-Matratzen für Großabnehmer",
       lead:
-        "Nur Stahl und Polyester. Kein PU-Schaum, kein dauerhafter Klebstoff. Die Lagen werden zusammengeklickt und am Lebensende für das Matratze-zu-Matratze-Recycling wieder gelöst. Geliefert unter Ihrer Marke, ab 2.000 Stück.",
+        "Ein zirkuläres Sortiment auf einem zonierten Taschenfederkern aus Stahl: zwei Ausführungen nur aus Stahl und Polyester, ohne PU-Schaum und ohne dauerhaften Klebstoff, dazu eine Ausführung mit Naturlatex. Die Lagen werden zusammengeklickt und am Lebensende wieder gelöst. Geliefert unter Ihrer Marke, ab 2.000 Stück.",
       facts: [
         { label: "Mindestbestellmenge", value: "2.000 Stück" },
-        { label: "Materialien", value: "Stahl + Polyester" },
+        { label: "Materialien", value: "Stahl + Polyester (Latex-Ausführung optional)" },
         { label: "PU-Schaum / dauerhafter Klebstoff", value: "0 % / 0 %" },
         { label: "Verbindung", value: "Lösbare Click-Unclick-Verbindung" },
         { label: "Modell", value: "Ausschließlich B2B-Private-Label / OEM" },
@@ -137,8 +137,8 @@ const de: Dictionary = {
       ],
       faq: [
         { q: "Wie hoch ist die Mindestbestellmenge?", a: "2.000 Stück je Auftrag. Wir verkaufen keine Einzelstücke und nicht an Endverbraucher." },
-        { q: "Enthält die Matratze PU-Schaum oder Klebstoff?", a: "Nein. Die Konstruktion enthält 0 % Polyurethanschaum und 0 % dauerhaften Klebstoff. Die Lagen werden mit lösbaren Click-Unclick-Verbindungen zusammengefügt." },
-        { q: "Aus welchen Materialien besteht die Matratze?", a: "Aus Stahl-Taschenfedern sowie Komfort-, 3D-Gewirke-, Unter- und Bezugslagen aus Polyester." },
+        { q: "Enthält die Matratze PU-Schaum oder Klebstoff?", a: "Die beiden Ausführungen aus Stahl und Polyester enthalten 0 % Polyurethanschaum und 0 % dauerhaften Klebstoff; ihre Lagen sind mit lösbaren Click-Unclick-Verbindungen verbunden. Die Latex-Ausführung hat zusätzlich eine Komfortschicht aus Naturlatex; ihre vollständige Zusammensetzung steht im technischen Datenblatt." },
+        { q: "Aus welchen Materialien besteht die Matratze?", a: "Aus Stahl-Taschenfedern sowie Komfort-, 3D-Gewirke-, Unter- und Bezugslagen aus Polyester. Die Latex-Ausführung hat zusätzlich eine Komfortschicht aus Naturlatex." },
         { q: "Kann die Matratze unsere eigene Marke tragen?", a: "Ja. Das Produkt wird neutral geliefert und mit Ihren Labels, Ihrem Bezug, Ihrer Verpackung und Ihren Modellnamen ausgestattet." },
         { q: "Ist das Produkt auf die EU-ESPR und den Digitalen Produktpass vorbereitet?", a: "Das Design greift die Prioritäten der ESPR auf: kurze Stückliste, keine dauerhaften Verklebungen und trennbare monomaterielle Lagen. Jeder Auftrag umfasst Materialdaten, die in einen DPP einfließen können. Die endgültigen ESPR-Anforderungen an Matratzen hängen vom künftigen delegierten Rechtsakt ab." },
         { q: "Wo werden die Matratzen hergestellt?", a: "In den Niederlanden, auf einer automatisierten, robotergestützten Montagelinie. Ein Ursprungszeugnis ist auf Anfrage erhältlich." },

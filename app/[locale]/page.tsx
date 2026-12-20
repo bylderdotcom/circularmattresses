@@ -7,6 +7,7 @@ import { HomeHero } from "@/components/HomeHero";
 import { Sections } from "@/components/Sections";
 import { ComparisonTable } from "@/components/Tables";
 import { CrossSection } from "@/components/CrossSection";
+import { RangeSection } from "@/components/RangeSection";
 import { FaqList } from "@/components/FaqList";
 import { CtaBand } from "@/components/CtaBand";
 
@@ -21,6 +22,7 @@ export default async function HomePage({ params }: LocaleParams) {
       <JsonLd data={[productLd(locale, p.h1, p.metaDescription), faqLd(p.faq), breadcrumbLd(locale, trailFor(locale, "home"))]} />
       <HomeHero locale={locale} dict={dict} page={p} />
       <Sections sections={p.sections} locale={locale} media={{ architecture: "layers", "private-label": "ticking", production: "factory" }} />
+      <RangeSection locale={locale} />
       <CrossSection dict={dict} />
       <ComparisonTable dict={dict} />
       <section aria-labelledby="industries-h" className="container-x py-16 md:py-24">
