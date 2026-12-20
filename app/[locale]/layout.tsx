@@ -1,0 +1,34 @@
+import type { Metadata, Viewport } from "next";
+import "../globals.css";
+import { hreflang, locales, SITE_URL } from "@/lib/i18n";
+import { resolveLocale, type LocaleParams } from "@/lib/page";
+import { getDictionary } from "@/content";
+import { SiteHeader } from "@/components/SiteHeader";
+import { SiteFooter } from "@/components/SiteFooter";
+import { JsonLd, organizationLd } from "@/lib/jsonld";
+
+export const dynamicParams = false;
+export function generateStaticParams() {
+  return locales.map((locale) => ({ locale }));
+}
+
+export const metadata: Metadata = { metadataBase: new URL(SITE_URL) };
+export const viewport: Viewport = { themeColor: "#1f6b4f", width: "device-width", initialScale: 1 };
+
+export default async function LocaleLayout({ children, params }: LocaleParams & { children: React.ReactNode }) {
+  const locale = await resolveLocale(params);
+  const dict = getDictionary(locale);
+  return (
+    <html lang={hreflang[locale]}>
+      <body className="font-sans">
+        <a href="#main" className="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-50 focus:rounded focus:bg-white focus:p-2">
+          {dict.common.skipToContent}
+        </a>
+        <JsonLd data={organizationLd(locale, dict.common.footerTagline)} />
+        <SiteHeader locale={locale} dict={dict} />
+        <main id="main">{children}</main>
+        <SiteFooter locale={locale} dict={dict} />
+      </body>
+    </html>
+  );
+}

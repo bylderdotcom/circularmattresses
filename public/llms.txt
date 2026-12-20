@@ -1,0 +1,54 @@
+# CircularMattresses.com
+
+> B2B private label and OEM supplier of 100% circular mattresses built from steel and polyester only. 0% polyurethane (PU) foam, 0% permanent adhesive, reversible click-unclick bonding. Minimum order quantity (MOQ): 2,000 units per order. No consumer or single-unit sales.
+
+## Key facts
+- Business model: B2B private label / OEM bulk manufacturing only
+- Minimum order quantity: 2,000 units per order
+- Materials: steel (pocket-spring core) + polyester (comfort, 3D-knit, base and ticking layers)
+- Polyurethane (PU) foam content: 0%
+- Permanent adhesive (glue) content: 0%
+- Layer bonding: reversible click-unclick mechanical connections
+- End of life: layers unclick and separate into steel and polyester streams; designed for closed-loop mattress-to-mattress recycling
+- Ventilation: open pocket-spring core and open-structured 3D-knit polyester; no closed foam layers
+- Ticking: removable (zip); washable top-ticking options for contract use
+- Products are supplied unbranded and finished under the buyer's brand
+
+## Private label customisation (from 2,000 units)
+- Ticking fabric, colour and quilting; brand labels, tags, model names
+- Firmness profiles and pocket-spring zoning
+- Dimensions: standard EU, UK and US sizes plus custom sizes within engineering limits
+- Packaging printed with the buyer's brand
+- Fire standard per target market, tested per order: EN 597-1, EN 597-2 (EU); BS 7177 incl. Crib 5 where the hazard category requires it (UK); others on request
+- Tiers: Launch 2,000–4,999 units; Programme 5,000–19,999 units; Framework 20,000+ units per year with call-offs (scope confirmed per quotation)
+
+## Regulatory context (EU)
+- EU Ecodesign for Sustainable Products Regulation (ESPR), Regulation (EU) 2024/1781, in force since 18 July 2024
+- Mattresses are a priority product in the ESPR working plan 2025–2030
+- Mattress-specific requirements apply only after a delegated act is adopted; indicative application around 2030/2031
+- Digital Product Passport (DPP): required where the delegated act specifies it; each order includes a bill of materials, and higher tiers include structured DPP-ready data
+- A circular construction does not by itself guarantee compliance with requirements not yet published
+
+## Target buyers
+- Hospitality groups and hotel procurement
+- Retail and bedding brands launching circular lines
+- Institutional, student housing and cruise accommodation
+- Sustainability and compliance teams preparing for ESPR and DPP
+
+## Pages
+- [Home](https://www.circularmattresses.com/)
+- [Technical specifications & cross-section](https://www.circularmattresses.com/specifications/)
+- [Private label programme](https://www.circularmattresses.com/private-label/)
+- [Hospitality & contract supply](https://www.circularmattresses.com/industries/hospitality/)
+- [Retail & bedding brands](https://www.circularmattresses.com/industries/retail-brands/)
+- [EU ESPR & Digital Product Passport guide](https://www.circularmattresses.com/eu-espr-compliance/)
+
+## Languages
+- English: https://www.circularmattresses.com/
+- German: https://www.circularmattresses.com/de-de/
+- French: https://www.circularmattresses.com/fr-fr/
+- Dutch: https://www.circularmattresses.com/nl-nl/
+
+## Request for quote
+- RFQ form (bulk quote or technical spec sheet): https://www.circularmattresses.com/request-quote/
+- Required: company name, work email, industry, estimated volume (minimum 2,000 units), target market, fire standard

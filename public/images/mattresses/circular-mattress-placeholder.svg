@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Unbranded circular mattress (placeholder illustration)">
+  <rect width="800" height="600" fill="#f7f9f8"/>
+  <!-- top surface -->
+  <polygon points="140,250 520,170 700,260 320,350" fill="#e3f1ea" stroke="#1f6b4f" stroke-width="3"/>
+  <!-- quilting lines -->
+  <g stroke="#9cc3b1" stroke-width="2" fill="none">
+    <line x1="203" y1="265" x2="583" y2="185"/><line x1="263" y1="280" x2="643" y2="200"/>
+    <line x1="230" y1="230" x2="410" y2="320"/><line x1="350" y1="205" x2="530" y2="295"/><line x1="440" y1="187" x2="620" y2="277"/>
+  </g>
+  <!-- front face with layers -->
+  <polygon points="140,250 320,350 320,440 140,340" fill="#cfe3d9" stroke="#1f6b4f" stroke-width="3"/>
+  <polygon points="320,350 700,260 700,350 320,440" fill="#ffffff" stroke="#1f6b4f" stroke-width="3"/>
+  <line x1="320" y1="372" x2="700" y2="282" stroke="#7aa894" stroke-width="2"/>
+  <line x1="320" y1="420" x2="700" y2="330" stroke="#7aa894" stroke-width="2"/>
+  <!-- zipper hint -->
+  <line x1="320" y1="360" x2="700" y2="270" stroke="#0f1a17" stroke-width="2" stroke-dasharray="3 5"/>
+  <!-- springs peek -->
+  <g stroke="#5f6f7c" stroke-width="2" fill="none">
+    <path d="M360 395 l10 -6 l-10 -6 l10 -6"/><path d="M440 376 l10 -6 l-10 -6 l10 -6"/><path d="M520 357 l10 -6 l-10 -6 l10 -6"/><path d="M600 338 l10 -6 l-10 -6 l10 -6"/>
+  </g>
+  <text x="400" y="540" text-anchor="middle" font-family="system-ui, sans-serif" font-size="18" fill="#4b5b56">Placeholder — replace with owned or licensed, unbranded photography</text>
+</svg>
