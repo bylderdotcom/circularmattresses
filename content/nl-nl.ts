@@ -22,7 +22,7 @@ const nl: Dictionary = {
     moqBadge: "MOQ 2.000 stuks",
     learnMore: "Meer informatie",
     footerTagline:
-      "Private label- en OEM-levering van 100% circulaire matrassen van staal en polyester. Uitsluitend B2B, minimale bestelhoeveelheid 2.000 stuks.",
+      "Private label- en OEM-levering van 100% circulaire matrassen van staal en polyester. Uitsluitend B2B, minimale bestelhoeveelheid 2.000 stuks. Geproduceerd in Nederland.",
     footerDisclaimer:
       "Specificaties zijn indicatief en worden per order bevestigd in de technische specificatie en offerte. Brandveiligheid wordt getest volgens de norm die per order is gespecificeerd.",
     crossSectionTitle: "Opbouw in dwarsdoorsnede",
@@ -54,6 +54,7 @@ const nl: Dictionary = {
       ["Luchtdoorstroming", "Open veringkern en 3D-gebreid polyester maken doorventilatie mogelijk", "Gesloten schuimstructuren beperken de luchtuitwisseling"],
       ["Hygiëne / onderhoud", "Afneembare tijk; opties met wasbare toptijk", "Vaak vaste hoezen"],
       ["Materiaaldata voor DPP", "Korte stuklijst, mono-materiaallagen", "Complexe samenstellingen uit meerdere materialen"],
+      ["Productie", "Robotgestuurde assemblage in Nederland (EU)", "Verschilt per fabrikant en land van herkomst"],
     ],
   },
   tiers: {
@@ -98,6 +99,7 @@ const nl: Dictionary = {
         { label: "Verbinding", value: "Omkeerbaar click-unclick" },
         { label: "Model", value: "Uitsluitend B2B private label / OEM" },
         { label: "Regelgevingsfocus", value: "EU ESPR & Digitaal Productpaspoort" },
+        { label: "Productie", value: "Nederland (EU), robotgestuurde assemblage" },
       ],
       sections: [
         {
@@ -120,6 +122,18 @@ const nl: Dictionary = {
             "Technische specificatie en materiaaldata per order geleverd",
           ],
         },
+        {
+          id: "production",
+          h2: "Geproduceerd in Nederland op een robotgestuurde assemblagelijn",
+          paras: [
+            "Elke matras wordt in Nederland geproduceerd op een geautomatiseerde, robotgestuurde assemblagelijn. Elke eenheid doorloopt dezelfde geprogrammeerde opbouwvolgorde, zodat alle stuks van een order volgens dezelfde specificatie worden geassembleerd.",
+          ],
+          bullets: [
+            "Herhaalbare opbouw: identieke laagvolgorde en klikverbindingen bij elke matras",
+            "Constante maatvoering en hardheid binnen de toleranties uit uw technische specificatie",
+            "Productie in de EU: certificaat van oorsprong op aanvraag en een korte aanvoerroute naar Europese markten",
+          ],
+        },
       ],
       faq: [
         { q: "Wat is de minimale bestelhoeveelheid?", a: "2.000 stuks per order. Wij verkopen geen losse stuks en niet aan consumenten." },
@@ -127,6 +141,7 @@ const nl: Dictionary = {
         { q: "Van welke materialen is de matras gemaakt?", a: "Stalen pocketveren en polyester comfort-, 3D-brei-, basis- en tijklagen." },
         { q: "Kan de matras ons eigen merk dragen?", a: "Ja. Het product wordt ongebrand geleverd en afgewerkt met uw labels, tijk, verpakking en modelnamen." },
         { q: "Is het product voorbereid op de EU ESPR en het Digitaal Productpaspoort?", a: "Het ontwerp anticipeert op de ESPR-prioriteiten: een korte stuklijst, geen permanente verbindingen en scheidbare mono-materiaallagen. Elke order omvat materiaaldata die als input voor een DPP kan dienen. De definitieve ESPR-eisen voor matrassen hangen af van de toekomstige gedelegeerde handeling." },
+        { q: "Waar worden de matrassen geproduceerd?", a: "In Nederland, op een geautomatiseerde, robotgestuurde assemblagelijn. Een certificaat van oorsprong is op aanvraag beschikbaar." },
       ],
     },
     specifications: {
@@ -144,6 +159,7 @@ const nl: Dictionary = {
         { label: "Permanente lijm", value: "0%" },
         { label: "Verbinding van de lagen", value: "Omkeerbaar click-unclick" },
         { label: "Brandveiligheidsnormen (per order)", value: "EN 597-1/-2, BS 7177, andere op aanvraag" },
+        { label: "Productie", value: "Nederland, robotgestuurde assemblage" },
       ],
       sections: [
         {
@@ -174,6 +190,16 @@ const nl: Dictionary = {
             "De open veringkern laat lucht door de matras stromen",
             "3D-gebreide polyester lagen hebben een open structuur, in tegenstelling tot gesloten schuim",
             "Afneembare tijk met rits; opties met wasbare toptijk voor projectgebruik",
+          ],
+        },
+        {
+          id: "production",
+          h2: "Productie & consistentie",
+          bullets: [
+            "Geproduceerd in Nederland (EU)",
+            "Geautomatiseerde, robotgestuurde assemblagelijn",
+            "Dezelfde geprogrammeerde opbouwvolgorde voor elke matras in een order",
+            "Toleranties voor maatvoering en hardheid worden per order vastgelegd in de technische specificatie",
           ],
         },
       ],
@@ -229,6 +255,7 @@ const nl: Dictionary = {
         { q: "Zien onze klanten uw merk?", a: "Nee. Het product wordt volledig ongebrand geleverd en uitsluitend met uw merk afgewerkt." },
         { q: "Zijn de modelnamen en ontwerpen van ons?", a: "Uw merkuitingen, namen en tijkontwerpen blijven van u. De onderliggende circulaire constructie wordt geleverd onder de leveringsovereenkomst." },
         { q: "Kunnen we samples bestellen voordat we ons committeren?", a: "Ja. Prototypes in uw configuratie maken deel uit van het programma, vóór de serieproductie." },
+        { q: "Mag op onze verpakking ‘Made in the Netherlands’ staan?", a: "De matrassen worden in Nederland geproduceerd; per order is een certificaat van oorsprong beschikbaar. Controleer vóór het drukken de regels voor oorsprongsmarkering in uw afzetmarkten." },
       ],
     },
     hospitality: {
@@ -284,6 +311,7 @@ const nl: Dictionary = {
         { label: "Merk", value: "Uitsluitend het uwe (volledig ongebrande levering)" },
         { label: "Onderbouwing claims", value: "Stuklijst per model" },
         { label: "Assortiment", value: "Van één model tot lijnen met meerdere modellen" },
+        { label: "Herkomst", value: "Geproduceerd in Nederland" },
       ],
       sections: [
         {

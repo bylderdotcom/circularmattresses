@@ -22,7 +22,7 @@ const de: Dictionary = {
     moqBadge: "MOQ 2.000 Stück",
     learnMore: "Mehr erfahren",
     footerTagline:
-      "Private-Label- und OEM-Lieferung 100 % zirkulärer Matratzen aus Stahl und Polyester. Ausschließlich B2B, Mindestbestellmenge 2.000 Stück.",
+      "Private-Label- und OEM-Lieferung 100 % zirkulärer Matratzen aus Stahl und Polyester. Ausschließlich B2B, Mindestbestellmenge 2.000 Stück. Hergestellt in den Niederlanden.",
     footerDisclaimer:
       "Die Spezifikationen sind Richtwerte und werden je Auftrag in der technischen Spezifikation und im Angebot bestätigt. Die Brandschutzkonformität wird nach der für den jeweiligen Auftrag festgelegten Norm geprüft.",
     crossSectionTitle: "Aufbau im Querschnitt",
@@ -54,6 +54,7 @@ const de: Dictionary = {
       ["Luftzirkulation", "Offener Federkern und 3D-Gewirke aus Polyester ermöglichen Durchlüftung", "Geschlossene Schaumstrukturen begrenzen den Luftaustausch"],
       ["Hygiene / Service", "Abnehmbarer Bezug; waschbare Oberbezug-Optionen", "Oft fest angebrachte Bezüge"],
       ["Materialdaten für den DPP", "Kurze Stückliste, monomaterielle Lagen", "Komplexe Zusammensetzungen aus mehreren Materialien"],
+      ["Produktion", "Robotergestützte Montage in den Niederlanden (EU)", "Je nach Hersteller und Herkunftsland unterschiedlich"],
     ],
   },
   tiers: {
@@ -98,6 +99,7 @@ const de: Dictionary = {
         { label: "Verbindung", value: "Lösbare Click-Unclick-Verbindung" },
         { label: "Modell", value: "Ausschließlich B2B-Private-Label / OEM" },
         { label: "Regulatorischer Fokus", value: "EU-ESPR & Digitaler Produktpass" },
+        { label: "Produktion", value: "Niederlande (EU), robotergestützte Montage" },
       ],
       sections: [
         {
@@ -120,6 +122,18 @@ const de: Dictionary = {
             "Technische Spezifikation und Materialdaten je Auftrag",
           ],
         },
+        {
+          id: "production",
+          h2: "Hergestellt in den Niederlanden auf einer robotergestützten Montagelinie",
+          paras: [
+            "Jede Matratze wird in den Niederlanden auf einer automatisierten, robotergestützten Montagelinie gefertigt. Jede Einheit durchläuft dieselbe programmierte Aufbaufolge – so wird jede Einheit eines Auftrags nach derselben Spezifikation montiert.",
+          ],
+          bullets: [
+            "Wiederholbarer Aufbau: identische Lagenfolge und Click-Verbindungen bei jeder Einheit",
+            "Gleichbleibende Abmessungen und Festigkeit innerhalb der Toleranzen Ihrer technischen Spezifikation",
+            "Produktion in der EU: Ursprungszeugnis auf Anfrage und kurze Lieferwege zu europäischen Märkten",
+          ],
+        },
       ],
       faq: [
         { q: "Wie hoch ist die Mindestbestellmenge?", a: "2.000 Stück je Auftrag. Wir verkaufen keine Einzelstücke und nicht an Endverbraucher." },
@@ -127,6 +141,7 @@ const de: Dictionary = {
         { q: "Aus welchen Materialien besteht die Matratze?", a: "Aus Stahl-Taschenfedern sowie Komfort-, 3D-Gewirke-, Unter- und Bezugslagen aus Polyester." },
         { q: "Kann die Matratze unsere eigene Marke tragen?", a: "Ja. Das Produkt wird neutral geliefert und mit Ihren Labels, Ihrem Bezug, Ihrer Verpackung und Ihren Modellnamen ausgestattet." },
         { q: "Ist das Produkt auf die EU-ESPR und den Digitalen Produktpass vorbereitet?", a: "Das Design greift die Prioritäten der ESPR auf: kurze Stückliste, keine dauerhaften Verklebungen und trennbare monomaterielle Lagen. Jeder Auftrag umfasst Materialdaten, die in einen DPP einfließen können. Die endgültigen ESPR-Anforderungen an Matratzen hängen vom künftigen delegierten Rechtsakt ab." },
+        { q: "Wo werden die Matratzen hergestellt?", a: "In den Niederlanden, auf einer automatisierten, robotergestützten Montagelinie. Ein Ursprungszeugnis ist auf Anfrage erhältlich." },
       ],
     },
     specifications: {
@@ -144,6 +159,7 @@ const de: Dictionary = {
         { label: "Dauerhafter Klebstoff", value: "0 %" },
         { label: "Verbindung der Lagen", value: "Lösbare Click-Unclick-Verbindung" },
         { label: "Brandschutznormen (je Auftrag)", value: "EN 597-1/-2, BS 7177, weitere auf Anfrage" },
+        { label: "Produktion", value: "Niederlande, robotergestützte Montage" },
       ],
       sections: [
         {
@@ -174,6 +190,16 @@ const de: Dictionary = {
             "Der offene Federkern lässt Luft durch die Matratze zirkulieren",
             "3D-Gewirke aus Polyester sind offen strukturiert, anders als geschlossener Schaum",
             "Abnehmbarer Bezug mit Reißverschluss; waschbare Oberbezug-Optionen für den Objektbereich",
+          ],
+        },
+        {
+          id: "production",
+          h2: "Produktion & Konsistenz",
+          bullets: [
+            "Hergestellt in den Niederlanden (EU)",
+            "Automatisierte, robotergestützte Montagelinie",
+            "Dieselbe programmierte Aufbaufolge für jede Einheit eines Auftrags",
+            "Toleranzen für Abmessungen und Festigkeit werden je Auftrag in der technischen Spezifikation festgelegt",
           ],
         },
       ],
@@ -229,6 +255,7 @@ const de: Dictionary = {
         { q: "Sehen unsere Kunden Ihre Marke?", a: "Nein. Das Produkt wird vollständig neutral geliefert und ausschließlich mit Ihrer Marke ausgestattet." },
         { q: "Gehören uns die Modellnamen und Designs?", a: "Ihre Markenelemente, Namen und Bezugsdesigns bleiben Ihr Eigentum. Die zugrunde liegende zirkuläre Konstruktion wird im Rahmen des Liefervertrags bereitgestellt." },
         { q: "Können wir vor einer verbindlichen Bestellung Muster anfordern?", a: "Ja. Prototypmuster in Ihrer Konfiguration sind vor der Serienproduktion Teil des Programms." },
+        { q: "Darf auf unserer Verpackung „Hergestellt in den Niederlanden“ stehen?", a: "Die Matratzen werden in den Niederlanden hergestellt; ein Ursprungszeugnis ist je Auftrag erhältlich. Prüfen Sie vor dem Druck die Vorschriften zur Ursprungskennzeichnung Ihrer Absatzmärkte." },
       ],
     },
     hospitality: {
@@ -284,6 +311,7 @@ const de: Dictionary = {
         { label: "Marke", value: "Ausschließlich Ihre (vollständig neutrale Lieferung)" },
         { label: "Belege für Aussagen", value: "Stückliste je Modell" },
         { label: "Sortiment", value: "Vom Einzelmodell bis zur Linie mit mehreren Modellen" },
+        { label: "Herkunft", value: "Hergestellt in den Niederlanden" },
       ],
       sections: [
         {

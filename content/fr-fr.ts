@@ -22,7 +22,7 @@ const fr: Dictionary = {
     moqBadge: "MOQ 2 000 unités",
     learnMore: "En savoir plus",
     footerTagline:
-      "Fabrication en marque de distributeur (private label) et OEM de matelas 100 % circulaires en acier et polyester. B2B uniquement, commande minimale 2 000 unités.",
+      "Fabrication en marque de distributeur (private label) et OEM de matelas 100 % circulaires en acier et polyester. B2B uniquement, commande minimale 2 000 unités. Fabriqué aux Pays-Bas.",
     footerDisclaimer:
       "Les spécifications sont indicatives et confirmées pour chaque commande dans la spécification technique et le devis. La conformité aux normes incendie est testée selon la norme définie pour chaque commande.",
     crossSectionTitle: "Anatomie en coupe",
@@ -54,6 +54,7 @@ const fr: Dictionary = {
       ["Circulation de l'air", "Le noyau à ressorts ouvert et la maille 3D polyester permettent une ventilation traversante", "Les structures en mousse fermée limitent les échanges d'air"],
       ["Hygiène / entretien", "Coutil amovible ; options de coutil supérieur lavable", "Housses souvent fixes"],
       ["Données matières pour le DPP", "Nomenclature courte, couches mono-matériau", "Compositions complexes, multi-matériaux"],
+      ["Production", "Assemblage robotisé aux Pays-Bas (UE)", "Variable selon le fabricant et le pays d’origine"],
     ],
   },
   tiers: {
@@ -98,6 +99,7 @@ const fr: Dictionary = {
         { label: "Assemblage", value: "Clipsable-déclipsable réversible" },
         { label: "Modèle", value: "Uniquement marque de distributeur / OEM en B2B" },
         { label: "Cadre réglementaire", value: "ESPR et passeport numérique des produits (UE)" },
+        { label: "Production", value: "Pays-Bas (UE), assemblage robotisé" },
       ],
       sections: [
         {
@@ -120,6 +122,18 @@ const fr: Dictionary = {
             "Spécification technique et données matières fournies pour chaque commande",
           ],
         },
+        {
+          id: "production",
+          h2: "Fabriqué aux Pays-Bas sur une ligne d’assemblage robotisée",
+          paras: [
+            "Chaque matelas est fabriqué aux Pays-Bas sur une ligne d’assemblage automatisée et robotisée. Chaque unité suit la même séquence de montage programmée : toutes les unités d’une commande sont assemblées selon la même spécification.",
+          ],
+          bullets: [
+            "Montage reproductible : même séquence de couches et mêmes liaisons clipsables sur chaque unité",
+            "Dimensions et fermeté constantes, dans les tolérances de votre spécification technique",
+            "Production dans l’UE : certificat d’origine sur demande et circuit d’approvisionnement court vers les marchés européens",
+          ],
+        },
       ],
       faq: [
         { q: "Quelle est la quantité minimale de commande ?", a: "2 000 unités par commande. Nous ne vendons ni à l'unité ni aux particuliers." },
@@ -127,6 +141,7 @@ const fr: Dictionary = {
         { q: "En quels matériaux le matelas est-il fabriqué ?", a: "Ressorts ensachés en acier et couches en polyester : confort, maille 3D, base et coutil." },
         { q: "Le matelas peut-il porter notre propre marque ?", a: "Oui. Le produit est fourni sans marque et finalisé avec vos étiquettes, votre coutil, votre emballage et vos noms de modèles." },
         { q: "Le produit est-il préparé pour l'ESPR et le passeport numérique des produits ?", a: "La conception anticipe les priorités de l'ESPR : nomenclature courte, aucun assemblage permanent et couches mono-matériau séparables. Chaque commande inclut des données matières pouvant alimenter un DPP. Les exigences ESPR définitives pour les matelas dépendront du futur acte délégué." },
+        { q: "Où les matelas sont-ils fabriqués ?", a: "Aux Pays-Bas, sur une ligne d’assemblage automatisée et robotisée. Un certificat d’origine est disponible sur demande." },
       ],
     },
     specifications: {
@@ -144,6 +159,7 @@ const fr: Dictionary = {
         { label: "Adhésif permanent", value: "0 %" },
         { label: "Liaison des couches", value: "Clipsable-déclipsable réversible" },
         { label: "Normes incendie (par commande)", value: "EN 597-1/-2, BS 7177, autres sur demande" },
+        { label: "Production", value: "Pays-Bas, assemblage robotisé" },
       ],
       sections: [
         {
@@ -174,6 +190,16 @@ const fr: Dictionary = {
             "Le noyau à ressorts ouvert laisse l'air circuler à travers le matelas",
             "Les couches en maille 3D polyester ont une structure ouverte, contrairement à la mousse fermée",
             "Coutil amovible zippé ; options de coutil supérieur lavable pour l'usage contract",
+          ],
+        },
+        {
+          id: "production",
+          h2: "Production & constance",
+          bullets: [
+            "Fabriqué aux Pays-Bas (UE)",
+            "Ligne d’assemblage automatisée et robotisée",
+            "Même séquence de montage programmée pour chaque unité d’une commande",
+            "Les tolérances de dimensions et de fermeté sont fixées par commande dans la spécification technique",
           ],
         },
       ],
@@ -229,6 +255,7 @@ const fr: Dictionary = {
         { q: "Nos clients verront-ils votre marque ?", a: "Non. Le produit est fourni entièrement sans marque et finalisé uniquement avec votre marque." },
         { q: "Sommes-nous propriétaires des noms de modèles et des designs ?", a: "Vos actifs de marque, noms et designs de coutil restent les vôtres. La construction circulaire sous-jacente est fournie dans le cadre du contrat d'approvisionnement." },
         { q: "Pouvons-nous commander des échantillons avant de nous engager ?", a: "Oui. Des prototypes dans votre configuration font partie du programme avant la production en série." },
+        { q: "Notre emballage peut-il indiquer « Fabriqué aux Pays-Bas » ?", a: "Les matelas sont fabriqués aux Pays-Bas ; un certificat d’origine est disponible pour chaque commande. Vérifiez les règles de marquage d’origine de vos marchés avant impression." },
       ],
     },
     hospitality: {
@@ -284,6 +311,7 @@ const fr: Dictionary = {
         { label: "Marque", value: "Uniquement la vôtre (fourniture entièrement sans marque)" },
         { label: "Justification des allégations", value: "Nomenclature par modèle" },
         { label: "Gamme", value: "D'un modèle unique à des lignes multi-modèles" },
+        { label: "Origine", value: "Fabriqué aux Pays-Bas" },
       ],
       sections: [
         {

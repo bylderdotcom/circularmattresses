@@ -22,7 +22,7 @@ const en: Dictionary = {
     moqBadge: "MOQ 2,000 units",
     learnMore: "Learn more",
     footerTagline:
-      "Private label and OEM supply of 100% circular steel-and-polyester mattresses. B2B only, minimum order 2,000 units.",
+      "Private label and OEM supply of 100% circular steel-and-polyester mattresses. B2B only, minimum order 2,000 units. Made in the Netherlands.",
     footerDisclaimer:
       "Specifications are indicative and confirmed per order in the technical specification and quotation. Fire-standard compliance is tested against the standard specified for each order.",
     crossSectionTitle: "Cross-section anatomy",
@@ -54,6 +54,7 @@ const en: Dictionary = {
       ["Airflow", "Open spring core and 3D-knit polyester allow through-ventilation", "Closed foam structures limit air exchange"],
       ["Hygiene / service", "Removable ticking; washable top-ticking options", "Often fixed covers"],
       ["Material data for DPP", "Short bill of materials, mono-material layers", "Complex, multi-material compositions"],
+      ["Production", "Robotic assembly in the Netherlands (EU)", "Varies by manufacturer and country of origin"],
     ],
   },
   tiers: {
@@ -98,6 +99,7 @@ const en: Dictionary = {
         { label: "Bonding", value: "Reversible click-unclick" },
         { label: "Model", value: "B2B private label / OEM only" },
         { label: "Regulatory focus", value: "EU ESPR & Digital Product Passport" },
+        { label: "Production", value: "Netherlands (EU), robotic assembly" },
       ],
       sections: [
         {
@@ -120,6 +122,18 @@ const en: Dictionary = {
             "Technical specification and material data supplied per order",
           ],
         },
+        {
+          id: "production",
+          h2: "Made in the Netherlands on a robotic assembly line",
+          paras: [
+            "Every mattress is produced in the Netherlands on an automated, robot-guided assembly line. Each unit follows the same programmed build sequence, so every unit in an order is assembled to the same specification.",
+          ],
+          bullets: [
+            "Repeatable build: identical layer sequence and click connections on every unit",
+            "Consistent dimensions and firmness within the tolerances stated in your technical specification",
+            "EU production: certificate of origin on request and a short supply route to European markets",
+          ],
+        },
       ],
       faq: [
         { q: "What is the minimum order quantity?", a: "2,000 units per order. We do not sell single units or to consumers." },
@@ -127,6 +141,7 @@ const en: Dictionary = {
         { q: "What materials is the mattress made of?", a: "Steel pocket springs and polyester comfort, 3D-knit, base and ticking layers." },
         { q: "Can the mattress carry our own brand?", a: "Yes. The product is supplied unbranded and finished with your labels, ticking, packaging and model names." },
         { q: "Is the product prepared for the EU ESPR and Digital Product Passport?", a: "The design anticipates ESPR priorities: a short bill of materials, no permanent bonding and separable mono-material layers. Each order includes material data that can feed a DPP. Final ESPR requirements for mattresses depend on the future delegated act." },
+        { q: "Where are the mattresses produced?", a: "In the Netherlands, on an automated, robot-guided assembly line. A certificate of origin is available on request." },
       ],
     },
     specifications: {
@@ -144,6 +159,7 @@ const en: Dictionary = {
         { label: "Permanent adhesive", value: "0%" },
         { label: "Layer connection", value: "Reversible click-unclick" },
         { label: "Fire standards (per order)", value: "EN 597-1/-2, BS 7177, others on request" },
+        { label: "Production", value: "Netherlands, robotic assembly" },
       ],
       sections: [
         {
@@ -174,6 +190,16 @@ const en: Dictionary = {
             "Open spring core allows air to move through the mattress",
             "3D-knit polyester layers are open-structured, unlike closed foam",
             "Removable zip-off ticking; washable top-ticking options for contract use",
+          ],
+        },
+        {
+          id: "production",
+          h2: "Production & consistency",
+          bullets: [
+            "Produced in the Netherlands (EU)",
+            "Automated, robot-guided assembly line",
+            "Same programmed build sequence for every unit in an order",
+            "Tolerances for dimensions and firmness are fixed per order in the technical specification",
           ],
         },
       ],
@@ -229,6 +255,7 @@ const en: Dictionary = {
         { q: "Will our customers see your brand?", a: "No. The product is supplied fully unbranded and finished with your brand only." },
         { q: "Do we own the model names and designs?", a: "Your brand assets, names and ticking designs remain yours. The underlying circular construction is supplied under the supply agreement." },
         { q: "Can we order samples before committing?", a: "Yes. Prototype samples in your configuration are part of the programme before bulk production." },
+        { q: "Can our packaging state “Made in the Netherlands”?", a: "The mattresses are manufactured in the Netherlands, and a certificate of origin is available per order. Check the origin-marking rules of your sales markets before printing." },
       ],
     },
     hospitality: {
@@ -284,6 +311,7 @@ const en: Dictionary = {
         { label: "Brand", value: "Yours only (fully unbranded supply)" },
         { label: "Claim support", value: "Bill of materials per model" },
         { label: "Range", value: "Single model to multi-model lines" },
+        { label: "Origin", value: "Made in the Netherlands" },
       ],
       sections: [
         {

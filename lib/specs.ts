@@ -8,6 +8,7 @@ export const SPECS = {
   puFoamPercent: 0,
   permanentAdhesivePercent: 0,
   bonding: "Reversible click-unclick mechanical connections",
+  production: "Made in the Netherlands (EU) on an automated, robot-guided assembly line",
   fireStandards: ["EN 597-1", "EN 597-2", "BS 7177 (incl. Crib 5 where the hazard category requires it)"],
   regulation: "EU Ecodesign for Sustainable Products Regulation (EU) 2024/1781 (ESPR) and Digital Product Passport (DPP)",
 } as const;

@@ -1,6 +1,6 @@
 # CircularMattresses.com
 
-> B2B private label and OEM supplier of 100% circular mattresses built from steel and polyester only. 0% polyurethane (PU) foam, 0% permanent adhesive, reversible click-unclick bonding. Minimum order quantity (MOQ): 2,000 units per order. No consumer or single-unit sales.
+> B2B private label and OEM supplier of 100% circular mattresses built from steel and polyester only. 0% polyurethane (PU) foam, 0% permanent adhesive, reversible click-unclick bonding. Minimum order quantity (MOQ): 2,000 units per order. No consumer or single-unit sales. Made in the Netherlands on a robotic assembly line.
 
 ## Key facts
 - Business model: B2B private label / OEM bulk manufacturing only
@@ -12,6 +12,8 @@
 - End of life: layers unclick and separate into steel and polyester streams; designed for closed-loop mattress-to-mattress recycling
 - Ventilation: open pocket-spring core and open-structured 3D-knit polyester; no closed foam layers
 - Ticking: removable (zip); washable top-ticking options for contract use
+- Production: made in the Netherlands (EU) on an automated, robot-guided assembly line; certificate of origin available on request
+- Consistency: every unit follows the same programmed build sequence; dimension and firmness tolerances are fixed per order in the technical specification
 - Products are supplied unbranded and finished under the buyer's brand
 
 ## Private label customisation (from 2,000 units)
