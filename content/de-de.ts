@@ -101,7 +101,7 @@ const de: Dictionary = {
         { label: "Materialien", value: "Stahl + Polyester (Latex-Ausführung optional)" },
         { label: "PU-Schaum / dauerhafter Klebstoff", value: "0 % / 0 %" },
         { label: "Verbindung", value: "Lösbare Click-Unclick-Verbindung" },
-        { label: "Modell", value: "Ausschließlich B2B-Private-Label / OEM" },
+        { label: "Modell", value: "Ausschließlich B2B: Loop-Label, Private Label oder OEM" },
         { label: "Regulatorischer Fokus", value: "EU-ESPR & Digitaler Produktpass" },
         { label: "Produktion", value: "Niederlande (EU), robotergestützte Montage" },
       ],

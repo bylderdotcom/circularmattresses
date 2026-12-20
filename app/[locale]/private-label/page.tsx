@@ -7,6 +7,7 @@ import { Sections } from "@/components/Sections";
 import { RangeSection } from "@/components/RangeSection";
 import { FaqList } from "@/components/FaqList";
 import { CtaBand } from "@/components/CtaBand";
+import { CapacityRunway } from "@/components/CapacityRunway";
 import { ComparisonTable, TiersTable } from "@/components/Tables";
 
 export const generateMetadata = metadataFor("privateLabel");
@@ -25,6 +26,7 @@ export default async function Page({ params }: LocaleParams) {
       <RangeSection locale={locale} />
       <TiersTable dict={dict} />
       <ComparisonTable dict={dict} />
+      <CapacityRunway locale={locale} />
       <FaqList title={dict.common.faqTitle} items={p.faq} />
       <CtaBand locale={locale} dict={dict} />
     </>

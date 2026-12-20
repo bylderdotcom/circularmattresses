@@ -101,7 +101,7 @@ const fr: Dictionary = {
         { label: "Matériaux", value: "Acier + polyester (version latex en option)" },
         { label: "Mousse PU / colle permanente", value: "0 % / 0 %" },
         { label: "Assemblage", value: "Clipsable-déclipsable réversible" },
-        { label: "Modèle", value: "Uniquement marque de distributeur / OEM en B2B" },
+        { label: "Modèle", value: "B2B uniquement : marque Loop, marque de distributeur ou OEM" },
         { label: "Cadre réglementaire", value: "ESPR et passeport numérique des produits (UE)" },
         { label: "Production", value: "Pays-Bas (UE), assemblage robotisé" },
       ],

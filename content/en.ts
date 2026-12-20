@@ -101,7 +101,7 @@ const en: Dictionary = {
         { label: "Materials", value: "Steel + polyester (latex build optional)" },
         { label: "PU foam / permanent glue", value: "0% / 0%" },
         { label: "Bonding", value: "Reversible click-unclick" },
-        { label: "Model", value: "B2B private label / OEM only" },
+        { label: "Model", value: "B2B only: Loop label, private label or OEM" },
         { label: "Regulatory focus", value: "EU ESPR & Digital Product Passport" },
         { label: "Production", value: "Netherlands (EU), robotic assembly" },
       ],

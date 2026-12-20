@@ -101,7 +101,7 @@ const nl: Dictionary = {
         { label: "Materialen", value: "Staal + polyester (latexuitvoering optioneel)" },
         { label: "PU-schuim / permanente lijm", value: "0% / 0%" },
         { label: "Verbinding", value: "Omkeerbaar click-unclick" },
-        { label: "Model", value: "Uitsluitend B2B private label / OEM" },
+        { label: "Model", value: "Uitsluitend B2B: Loop-label, private label of OEM" },
         { label: "Regelgevingsfocus", value: "EU ESPR & Digitaal Productpaspoort" },
         { label: "Productie", value: "Nederland (EU), robotgestuurde assemblage" },
       ],
