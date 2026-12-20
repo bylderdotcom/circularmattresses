@@ -1,3 +1,4 @@
+import { LogoMark, Wordmark } from "./Logo";
 import Link from "next/link";
 import { localePath, routes, type Locale } from "@/lib/i18n";
 import type { Dictionary } from "@/content/types";
@@ -51,7 +52,7 @@ export function SiteFooter({ locale, dict }: { locale: Locale; dict: Dictionary 
       </section>
       <div className="container-x grid gap-10 py-14 md:grid-cols-[1.4fr_1fr_1fr]">
         <div>
-          <p className="heading text-2xl">CircularMattresses.com</p>
+          <p className="flex items-center gap-3"><LogoMark id="logo-f" size={44} /><Wordmark className="text-[1.75rem] leading-none" /></p>
           <p className="mt-2 max-w-md text-sm text-muted">{dict.common.footerTagline}</p>
           <p className="mt-4 max-w-md text-xs text-muted">{dict.common.footerDisclaimer}</p>
         </div>

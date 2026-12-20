@@ -1,3 +1,4 @@
+import { LogoMark, Wordmark } from "./Logo";
 import Link from "next/link";
 import { localePath, routes, type Locale } from "@/lib/i18n";
 import type { Dictionary } from "@/content/types";
@@ -16,12 +17,9 @@ export function SiteHeader({ locale, dict }: { locale: Locale; dict: Dictionary 
   return (
     <header className="sticky top-0 z-30 border-b border-line/70 bg-cream/85 backdrop-blur-md">
       <div className="container-x flex h-16 items-center justify-between gap-3">
-        <Link href={localePath(locale, routes.home)} className="flex items-center gap-2.5 text-[1.05rem] font-semibold tracking-tight">
-          <svg width="26" height="26" viewBox="0 0 26 26" aria-hidden>
-            <circle cx="13" cy="13" r="11" fill="none" stroke="#4f6852" strokeWidth="3" strokeDasharray="52 10" />
-            <circle cx="13" cy="13" r="4" fill="#4f6852" />
-          </svg>
-          <span>CircularMattresses<span className="text-moss">.com</span></span>
+        <Link href={localePath(locale, routes.home)} aria-label="Circular Mattresses – home" className="flex min-w-0 items-center gap-2 text-ink sm:gap-2.5">
+          <LogoMark id="logo-h" size={30} />
+          <Wordmark className="hidden whitespace-nowrap text-[0.95rem] leading-none min-[360px]:inline min-[380px]:text-[1.12rem] sm:text-[1.3rem]" />
         </Link>
         <nav aria-label="Main" className="hidden items-center gap-4 whitespace-nowrap text-sm font-medium xl:flex">
           {links.map((l) => (
