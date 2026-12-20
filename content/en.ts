@@ -212,7 +212,7 @@ const en: Dictionary = {
         { q: "How is firmness configured?", a: "Through spring gauge, spring zoning and the polyester comfort build. Firmness profiles are agreed per model and sampled before bulk production." },
         { q: "Which fire standards can be met?", a: "The build is specified and tested per order against the required standard, e.g. EN 597-1 and EN 597-2 (EU), BS 7177 including Crib 5 where the hazard category requires it (UK). Other standards on request." },
         { q: "Is the ticking removable and washable?", a: "The ticking is removable via zip. Washable top-ticking options are available for hospitality and institutional use." },
-        { q: "Do you provide a technical specification sheet?", a: "Yes. Request it via the RFQ form; it lists layer build, materials, dimensions and test standards for your configuration." },
+        { q: "Do you provide a technical specification sheet?", a: "Yes. Request it by email at hello@circularmattresses.com; it lists layer build, materials, dimensions and test standards for your configuration." },
       ],
     },
     privateLabel: {

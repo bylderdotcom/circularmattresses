@@ -212,7 +212,7 @@ const nl: Dictionary = {
         { q: "Hoe wordt de stevigheid geconfigureerd?", a: "Via draaddikte van de veren, zonering van de veren en de opbouw van het polyester comfort. Stevigheidsprofielen worden per model afgestemd en vóór de serieproductie gesampled." },
         { q: "Aan welke brandveiligheidsnormen kan worden voldaan?", a: "De opbouw wordt per order gespecificeerd en getest volgens de vereiste norm, bijv. EN 597-1 en EN 597-2 (EU), BS 7177 inclusief Crib 5 waar de risicocategorie dit vereist (VK). Andere normen op aanvraag." },
         { q: "Is de tijk afneembaar en wasbaar?", a: "De tijk is afneembaar via een rits. Opties met wasbare toptijk zijn beschikbaar voor hospitality en institutioneel gebruik." },
-        { q: "Levert u een technisch specificatieblad?", a: "Ja. Vraag het aan via het offerteformulier; het vermeldt de laagopbouw, materialen, afmetingen en testnormen voor uw configuratie." },
+        { q: "Levert u een technisch specificatieblad?", a: "Ja. Vraag het aan per e-mail via hello@circularmattresses.com; het vermeldt de laagopbouw, materialen, afmetingen en testnormen voor uw configuratie." },
       ],
     },
     privateLabel: {

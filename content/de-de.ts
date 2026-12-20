@@ -212,7 +212,7 @@ const de: Dictionary = {
         { q: "Wie wird die Festigkeit konfiguriert?", a: "Über Drahtstärke der Federn, Federzonierung und den Aufbau der Polyester-Komfortschicht. Festigkeitsprofile werden je Modell vereinbart und vor der Serienproduktion bemustert." },
         { q: "Welche Brandschutznormen können erfüllt werden?", a: "Die Konstruktion wird je Auftrag nach der geforderten Norm spezifiziert und geprüft, z. B. EN 597-1 und EN 597-2 (EU), BS 7177 einschließlich Crib 5, sofern die Gefährdungskategorie dies erfordert (UK). Weitere Normen auf Anfrage." },
         { q: "Ist der Bezug abnehmbar und waschbar?", a: "Der Bezug ist per Reißverschluss abnehmbar. Waschbare Oberbezug-Optionen sind für Hotellerie und institutionelle Nutzung erhältlich." },
-        { q: "Stellen Sie ein technisches Datenblatt bereit?", a: "Ja. Fordern Sie es über das Anfrageformular an; es enthält Lagenaufbau, Materialien, Abmessungen und Prüfnormen für Ihre Konfiguration." },
+        { q: "Stellen Sie ein technisches Datenblatt bereit?", a: "Ja. Fordern Sie es per E-Mail an hello@circularmattresses.com an; es enthält Lagenaufbau, Materialien, Abmessungen und Prüfnormen für Ihre Konfiguration." },
       ],
     },
     privateLabel: {

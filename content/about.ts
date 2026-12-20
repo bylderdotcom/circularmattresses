@@ -41,7 +41,7 @@ export const ABOUT: Record<Locale, PageCopy> = {
     faq: [
       { q: "Who is behind CircularMattresses.com?", a: "Lunesta B.V., a Dutch private company (KvK 98367250) based in Strijen, run by two brothers from the bedding trade." },
       { q: "Do you produce the mattresses yourselves?", a: "The mattresses are produced in the Netherlands on an automated, robot-guided assembly line. We manage specification, private label, quotation and logistics as your single point of contact." },
-      { q: "How can I reach you?", a: "By email at hello@circularmattresses.com, via WhatsApp on +31 6 3911 6037, or through the request-for-quote form." },
+      { q: "How can I reach you?", a: "By email at hello@circularmattresses.com, via WhatsApp on +31 6 3911 6037." },
     ],
   },
   "de-de": {
@@ -77,7 +77,7 @@ export const ABOUT: Record<Locale, PageCopy> = {
     faq: [
       { q: "Wer steht hinter CircularMattresses.com?", a: "Die Lunesta B.V., eine niederländische Gesellschaft (KvK 98367250) mit Sitz in Strijen, geführt von zwei Brüdern aus der Bettenbranche." },
       { q: "Produzieren Sie die Matratzen selbst?", a: "Die Matratzen werden in den Niederlanden auf einer automatisierten, robotergeführten Montagelinie produziert. Wir verantworten Spezifikation, Private Label, Angebot und Logistik als Ihr zentraler Ansprechpartner." },
-      { q: "Wie erreiche ich Sie?", a: "Per E-Mail an hello@circularmattresses.com, per WhatsApp unter +31 6 3911 6037 oder über das Anfrageformular." },
+      { q: "Wie erreiche ich Sie?", a: "Per E-Mail an hello@circularmattresses.com, per WhatsApp unter +31 6 3911 6037." },
     ],
   },
   "fr-fr": {
@@ -113,7 +113,7 @@ export const ABOUT: Record<Locale, PageCopy> = {
     faq: [
       { q: "Qui est derrière CircularMattresses.com\u202f?", a: "Lunesta B.V., société néerlandaise (KvK 98367250) basée à Strijen, dirigée par deux frères issus de la literie." },
       { q: "Fabriquez-vous les matelas vous-mêmes\u202f?", a: "Les matelas sont produits aux Pays-Bas sur une ligne d’assemblage automatisée et guidée par robot. Nous gérons la spécification, la marque propre, le devis et la logistique en tant qu’interlocuteur unique." },
-      { q: "Comment vous joindre\u202f?", a: "Par e-mail à hello@circularmattresses.com, par WhatsApp au +31 6 3911 6037 ou via le formulaire de demande de devis." },
+      { q: "Comment vous joindre\u202f?", a: "Par e-mail à hello@circularmattresses.com, par WhatsApp au +31 6 3911 6037." },
     ],
   },
   "nl-nl": {
@@ -149,7 +149,7 @@ export const ABOUT: Record<Locale, PageCopy> = {
     faq: [
       { q: "Wie zit er achter CircularMattresses.com?", a: "Lunesta B.V., een Nederlandse besloten vennootschap (KvK 98367250) in Strijen, gerund door twee broers uit de beddenbranche." },
       { q: "Produceren jullie de matrassen zelf?", a: "De matrassen worden in Nederland geproduceerd op een geautomatiseerde, robotgestuurde assemblagelijn. Wij verzorgen specificatie, private label, offerte en logistiek als uw vaste aanspreekpunt." },
-      { q: "Hoe bereik ik jullie?", a: "Per e-mail via hello@circularmattresses.com, via WhatsApp op +31 6 3911 6037 of via het offerteformulier." },
+      { q: "Hoe bereik ik jullie?", a: "Per e-mail via hello@circularmattresses.com, via WhatsApp op +31 6 3911 6037." },
     ],
   },
 };

@@ -212,7 +212,7 @@ const fr: Dictionary = {
         { q: "Comment la fermeté est-elle configurée ?", a: "Par le calibre des ressorts, le zonage des ressorts et la composition du confort polyester. Les profils de fermeté sont convenus par modèle et échantillonnés avant la production en série." },
         { q: "Quelles normes incendie peuvent être respectées ?", a: "La construction est spécifiée et testée pour chaque commande selon la norme requise, p. ex. EN 597-1 et EN 597-2 (UE), BS 7177 y compris Crib 5 lorsque la catégorie de risque l'exige (Royaume-Uni). Autres normes sur demande." },
         { q: "Le coutil est-il amovible et lavable ?", a: "Le coutil est amovible grâce à une fermeture à glissière. Des options de coutil supérieur lavable sont disponibles pour l'hôtellerie et les usages institutionnels." },
-        { q: "Fournissez-vous une fiche de spécification technique ?", a: "Oui. Demandez-la via le formulaire de demande de devis ; elle détaille la composition des couches, les matériaux, les dimensions et les normes d'essai de votre configuration." },
+        { q: "Fournissez-vous une fiche de spécification technique ?", a: "Oui. Demandez-la par e-mail à hello@circularmattresses.com ; elle détaille la composition des couches, les matériaux, les dimensions et les normes d'essai de votre configuration." },
       ],
     },
     privateLabel: {
