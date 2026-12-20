@@ -3,7 +3,7 @@
  * Change a value here → update public/llms.txt as well.
  */
 export const SPECS = {
-  moq: 2000,
+  moq: 500,
   materials: ["Steel (pocket springs)", "Polyester (comfort, 3D-knit and ticking layers)"],
   puFoamPercent: 0,
   permanentAdhesivePercent: 0,
@@ -14,8 +14,8 @@ export const SPECS = {
 } as const;
 
 export const MOQ_FORMATTED: Record<string, string> = {
-  en: "2,000",
-  "de-de": "2.000",
-  "fr-fr": "2 000",
-  "nl-nl": "2.000",
+  en: "500",
+  "de-de": "500",
+  "fr-fr": "500",
+  "nl-nl": "500",
 };

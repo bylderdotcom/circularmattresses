@@ -21,7 +21,7 @@ app/[locale]/industries/hospitality/page.tsx  /industries/hospitality/
 app/[locale]/industries/retail-brands/page.tsx
 app/[locale]/eu-espr-compliance/page.tsx
 app/[locale]/request-quote/page.tsx           RFQ form (static page, client form)
-app/api/rfq/route.ts         server validation (MOQ ≥ 2,000, enums, honeypot) → webhook
+app/api/rfq/route.ts         server validation (MOQ ≥ 500, enums, honeypot) → webhook
 app/sitemap.ts, robots.ts    sitemap with hreflang alternates
 content/{en,de-de,fr-fr,nl-nl}.ts   all copy, typed by content/types.ts
 lib/i18n.ts                  locales, paths, hreflang/canonical helpers

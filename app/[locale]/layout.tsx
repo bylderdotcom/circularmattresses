@@ -5,6 +5,7 @@ import "../globals.css";
 import { hreflang, locales, SITE_URL } from "@/lib/i18n";
 import { resolveLocale, type LocaleParams } from "@/lib/page";
 import { getDictionary } from "@/content";
+import { TrustBar } from "@/components/TrustBar";
 import { SiteHeader } from "@/components/SiteHeader";
 import { SiteFooter } from "@/components/SiteFooter";
 import { JsonLd, organizationLd } from "@/lib/jsonld";
@@ -34,6 +35,7 @@ export default async function LocaleLayout({ children, params }: LocaleParams & 
           {dict.common.skipToContent}
         </a>
         <JsonLd data={organizationLd(locale, dict.common.footerTagline)} />
+        <TrustBar locale={locale} />
         <SiteHeader locale={locale} dict={dict} />
         <main id="main">{children}</main>
         <SiteFooter locale={locale} dict={dict} />

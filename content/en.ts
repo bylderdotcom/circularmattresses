@@ -23,10 +23,10 @@ const en: Dictionary = {
     faqTitle: "Buyer & compliance FAQ",
     ctaQuote: "Request bulk quote",
     ctaSpecSheet: "Technical spec sheet",
-    moqBadge: "MOQ 2,000 units",
+    moqBadge: "MOQ 500 units",
     learnMore: "Learn more",
     footerTagline:
-      "Private label and OEM supply of circular mattresses: steel-and-polyester builds plus a natural latex build. B2B only, minimum order 2,000 units. Made in the Netherlands.",
+      "Private label and OEM supply of circular mattresses: steel-and-polyester builds plus a natural latex build. B2B only, minimum order 500 units. Made in the Netherlands.",
     footerDisclaimer:
       "Specifications are indicative and confirmed per order in the technical specification and quotation. Fire-standard compliance is tested against the standard specified for each order.",
     crossSectionTitle: "Cross-section anatomy",
@@ -66,7 +66,7 @@ const en: Dictionary = {
     caption: "Private label programme tiers by order volume",
     headers: ["", "Launch", "Programme", "Framework"],
     rows: [
-      ["Volume", "2,000–4,999 units", "5,000–19,999 units", "20,000+ units / year (call-offs)"],
+      ["Volume", "500–4,999 units", "5,000–19,999 units", "20,000+ units / year (call-offs)"],
       ["Brand labels, tags & packaging print", "Included", "Included", "Included"],
       ["Ticking fabric", "Curated range, your colour & label", "Custom fabric selection", "Fully custom / co-developed"],
       ["Firmness & zoning", "Standard comfort profiles", "Custom zoning per model", "Multi-model range engineering"],
@@ -78,7 +78,7 @@ const en: Dictionary = {
   },
   cta: {
     title: "Ready to specify your circular private label range?",
-    body: "Send your volume, target market and fire standard. We respond with a technical specification and bulk quotation. Minimum order 2,000 units.",
+    body: "Send your volume, target market and fire standard. We respond with a technical specification and bulk quotation. Minimum order 500 units.",
   },
   industriesTitle: "Who we supply",
   industryCards: [
@@ -89,15 +89,15 @@ const en: Dictionary = {
   ],
   pages: {
     home: {
-      metaTitle: "Circular Private Label Mattresses — MOQ 2,000 Units | CircularMattresses.com",
+      metaTitle: "Circular Private Label Mattresses — MOQ 500 Units | CircularMattresses.com",
       metaDescription:
-        "B2B private label & OEM circular mattresses: steel pocket springs + polyester, 0% PU foam, 0% permanent glue, click-unclick bonding. ESPR & DPP-ready. MOQ 2,000 units.",
+        "B2B private label & OEM circular mattresses: steel pocket springs + polyester, 0% PU foam, 0% permanent glue, click-unclick bonding. ESPR & DPP-ready. MOQ 500 units.",
       breadcrumb: "Home",
       h1: "Circular private label mattresses for bulk buyers",
       lead:
-        "A circular range on a zoned steel pocket-spring core: two builds in steel and polyester only, with no PU foam and no permanent glue, plus a natural latex build. Layers click together and unclick at end of life. Supplied under your brand, from 2,000 units.",
+        "A circular range on a zoned steel pocket-spring core: two builds in steel and polyester only, with no PU foam and no permanent glue, plus a natural latex build. Layers click together and unclick at end of life. Supplied under your brand, from 500 units.",
       facts: [
-        { label: "Minimum order", value: "2,000 units" },
+        { label: "Minimum order", value: "500 units" },
         { label: "Materials", value: "Steel + polyester (latex build optional)" },
         { label: "PU foam / permanent glue", value: "0% / 0%" },
         { label: "Bonding", value: "Reversible click-unclick" },
@@ -122,7 +122,7 @@ const en: Dictionary = {
           ],
           bullets: [
             "Private label and OEM only — no consumer sales",
-            "Minimum order quantity 2,000 units per order",
+            "Minimum order quantity 500 units per order",
             "Technical specification and material data supplied per order",
           ],
         },
@@ -140,7 +140,7 @@ const en: Dictionary = {
         },
       ],
       faq: [
-        { q: "What is the minimum order quantity?", a: "2,000 units per order. We do not sell single units or to consumers." },
+        { q: "What is the minimum order quantity?", a: "500 units per order. We do not sell single units or to consumers." },
         { q: "Does the mattress contain any PU foam or glue?", a: "The two steel-and-polyester builds contain 0% polyurethane foam and 0% permanent adhesive; their layers are joined with reversible click-unclick connections. The latex build adds a natural latex comfort layer; its full composition is listed in the technical spec sheet." },
         { q: "What materials is the mattress made of?", a: "Steel pocket springs with polyester comfort, 3D-knit, base and ticking layers. The latex build adds a natural latex comfort layer." },
         { q: "Can the mattress carry our own brand?", a: "Yes. The product is supplied unbranded and finished with your labels, ticking, packaging and model names." },
@@ -216,15 +216,15 @@ const en: Dictionary = {
       ],
     },
     privateLabel: {
-      metaTitle: "Private Label Circular Mattresses — OEM Programme, MOQ 2,000 Units",
+      metaTitle: "Private Label Circular Mattresses — OEM Programme, MOQ 500 Units",
       metaDescription:
-        "How our private label mattress programme works: custom ticking, labels, firmness zones, sizes, packaging and fire standards on a circular steel & polyester build. MOQ 2,000.",
+        "How our private label mattress programme works: custom ticking, labels, firmness zones, sizes, packaging and fire standards on a circular steel & polyester build. MOQ 500.",
       breadcrumb: "Private Label",
-      h1: "Private label programme (MOQ 2,000+)",
+      h1: "Private label programme (MOQ 500+)",
       lead:
         "Launch a circular mattress range under your own brand without developing the construction in-house. You define the brand, market and comfort; we engineer and produce the circular build.",
       facts: [
-        { label: "Minimum order", value: "2,000 units per order" },
+        { label: "Minimum order", value: "500 units per order" },
         { label: "Customisable", value: "Ticking, labels, zones, sizes, packaging" },
         { label: "Fire standard", value: "Per target market" },
         { label: "Data supplied", value: "Bill of materials & recycling instructions" },
@@ -255,7 +255,7 @@ const en: Dictionary = {
         },
       ],
       faq: [
-        { q: "Can the 2,000-unit MOQ be split across sizes?", a: "Yes, an order can combine sizes within one construction. Split rules are confirmed in the quotation." },
+        { q: "Can the 500-unit MOQ be split across sizes?", a: "Yes, an order can combine sizes within one construction. Split rules are confirmed in the quotation." },
         { q: "Will our customers see your brand?", a: "No. The product is supplied fully unbranded and finished with your brand only." },
         { q: "Do we own the model names and designs?", a: "Your brand assets, names and ticking designs remain yours. The underlying circular construction is supplied under the supply agreement." },
         { q: "Can we order samples before committing?", a: "Yes. Prototype samples in your configuration are part of the programme before bulk production." },
@@ -265,13 +265,13 @@ const en: Dictionary = {
     hospitality: {
       metaTitle: "Circular Hotel Mattresses — Hospitality & Contract Bulk Supply",
       metaDescription:
-        "Bulk circular mattresses for hotel groups and contract buyers: steel & polyester, 0% PU foam, removable washable ticking, contract fire standards, MOQ 2,000 units.",
+        "Bulk circular mattresses for hotel groups and contract buyers: steel & polyester, 0% PU foam, removable washable ticking, contract fire standards, MOQ 500 units.",
       breadcrumb: "Hospitality",
       h1: "Hospitality & contract bulk supply",
       lead:
         "Circular mattresses for hotel groups, serviced apartments and contract fit-outs: serviceable in use, separable at end of life, and specified to contract fire standards.",
       facts: [
-        { label: "Minimum order", value: "2,000 units" },
+        { label: "Minimum order", value: "500 units" },
         { label: "Contract fire standards", value: "EN 597-1/-2, BS 7177 (per order)" },
         { label: "Ticking", value: "Removable; washable top-ticking options" },
         { label: "End of life", value: "Unclick → steel + polyester streams" },
@@ -296,7 +296,7 @@ const en: Dictionary = {
         },
       ],
       faq: [
-        { q: "Can you supply in phases for a renovation programme?", a: "Yes. Framework orders support scheduled call-offs; the 2,000-unit minimum applies per order or framework, as agreed in the quotation." },
+        { q: "Can you supply in phases for a renovation programme?", a: "Yes. Framework orders support scheduled call-offs; the 500-unit minimum applies per order or framework, as agreed in the quotation." },
         { q: "Which fire standard applies to hotels?", a: "It depends on the country. In the UK, BS 7177 with the hazard category set by the venue; in the EU commonly EN 597-1/-2 plus national rules. We test to the standard you specify." },
         { q: "Is the mattress compatible with our existing bed bases?", a: "Dimensions and heights are configured per order to fit your bases and toppers." },
         { q: "What happens to mattresses at end of life?", a: "They are designed to be unclicked and separated into steel and polyester. End-of-life take-back logistics can be discussed per contract." },
@@ -305,13 +305,13 @@ const en: Dictionary = {
     retail: {
       metaTitle: "Private Label Circular Mattress Line for Retail & Bedding Brands",
       metaDescription:
-        "Launch a circular mattress line under your own brand: steel & polyester, 0% PU foam, 0% glue, click-unclick bonding. Private label from 2,000 units, ESPR & DPP-ready data.",
+        "Launch a circular mattress line under your own brand: steel & polyester, 0% PU foam, 0% glue, click-unclick bonding. Private label from 500 units, ESPR & DPP-ready data.",
       breadcrumb: "Retail Brands",
       h1: "Retail & bedding brands launching circular lines",
       lead:
         "Add a credible circular mattress to your range with a construction that is verifiable by material composition — steel and polyester, no foam, no glue — and a data pack to back your product claims.",
       facts: [
-        { label: "Minimum order", value: "2,000 units" },
+        { label: "Minimum order", value: "500 units" },
         { label: "Brand", value: "Yours only (fully unbranded supply)" },
         { label: "Claim support", value: "Bill of materials per model" },
         { label: "Range", value: "Single model to multi-model lines" },
@@ -336,7 +336,7 @@ const en: Dictionary = {
         },
       ],
       faq: [
-        { q: "Can we sell the mattress online direct-to-consumer under our brand?", a: "Yes, your brand can sell to consumers. We supply you in bulk only (B2B, from 2,000 units)." },
+        { q: "Can we sell the mattress online direct-to-consumer under our brand?", a: "Yes, your brand can sell to consumers. We supply you in bulk only (B2B, from 500 units)." },
         { q: "Can the mattress be roll-packed for e-commerce?", a: "Packaging format depends on the final build and is confirmed in the technical specification." },
         { q: "What documentation do we receive for marketing claims?", a: "A bill of materials per model and, per tier, recycling instructions and structured data suitable for a Digital Product Passport." },
         { q: "Can we create several comfort levels?", a: "Yes. Firmness tiers are created through spring zoning and the polyester comfort layer build." },
@@ -404,21 +404,21 @@ const en: Dictionary = {
     logistics: LOGISTICS["en"],
     about: ABOUT["en"],
     rfq: {
-      metaTitle: "Request a Bulk Quote — Circular Private Label Mattresses (MOQ 2,000)",
+      metaTitle: "Request a Bulk Quote — Circular Private Label Mattresses (MOQ 500)",
       metaDescription:
-        "Request a bulk quotation or technical specification sheet for circular private label mattresses. B2B only, minimum order 2,000 units.",
+        "Request a bulk quotation or technical specification sheet for circular private label mattresses. B2B only, minimum order 500 units.",
       breadcrumb: "Request Quote",
       h1: "Request a bulk quote or technical spec sheet",
       lead:
-        "Tell us your volume, target market and fire standard. We reply with a technical specification and quotation. B2B only — minimum order 2,000 units.",
+        "Tell us your volume, target market and fire standard. We reply with a technical specification and quotation. B2B only — minimum order 500 units.",
       facts: [
-        { label: "Minimum order", value: "2,000 units" },
+        { label: "Minimum order", value: "500 units" },
         { label: "Who can apply", value: "Businesses only" },
         { label: "You receive", value: "Spec sheet + quotation" },
       ],
       sections: [],
       faq: [
-        { q: "Can we order fewer than 2,000 units?", a: "No. The minimum order quantity is 2,000 units per order." },
+        { q: "Can we order fewer than 500 units?", a: "No. The minimum order quantity is 500 units per order." },
         { q: "What information speeds up the quote?", a: "Volume per size, target market(s), required fire standard, comfort profile and packaging preference." },
       ],
     },
@@ -444,8 +444,8 @@ const en: Dictionary = {
       { value: "other", label: "Other" },
     ],
     volume: "Estimated order volume (units)",
-    volumeHint: "Minimum order quantity: 2,000 units.",
-    volumeError: "Minimum order quantity is 2,000 units.",
+    volumeHint: "Minimum order quantity: 500 units.",
+    volumeError: "Minimum order quantity is 500 units.",
     market: "Target market",
     markets: [
       { value: "eu", label: "European Union" },

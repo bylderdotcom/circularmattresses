@@ -23,10 +23,10 @@ const fr: Dictionary = {
     faqTitle: "FAQ achats & conformité",
     ctaQuote: "Demander un devis volume",
     ctaSpecSheet: "Fiche technique",
-    moqBadge: "MOQ 2 000 unités",
+    moqBadge: "MOQ 500 unités",
     learnMore: "En savoir plus",
     footerTagline:
-      "Fabrication en marque de distributeur (private label) et OEM de matelas circulaires : versions en acier et polyester et une version en latex naturel. B2B uniquement, commande minimale 2 000 unités. Fabriqué aux Pays-Bas.",
+      "Fabrication en marque de distributeur (private label) et OEM de matelas circulaires : versions en acier et polyester et une version en latex naturel. B2B uniquement, commande minimale 500 unités. Fabriqué aux Pays-Bas.",
     footerDisclaimer:
       "Les spécifications sont indicatives et confirmées pour chaque commande dans la spécification technique et le devis. La conformité aux normes incendie est testée selon la norme définie pour chaque commande.",
     crossSectionTitle: "Anatomie en coupe",
@@ -66,7 +66,7 @@ const fr: Dictionary = {
     caption: "Niveaux du programme marque de distributeur selon le volume de commande",
     headers: ["", "Lancement", "Programme", "Accord-cadre"],
     rows: [
-      ["Volume", "2 000–4 999 unités", "5 000–19 999 unités", "20 000+ unités / an (commandes échelonnées)"],
+      ["Volume", "500–4 999 unités", "5 000–19 999 unités", "20 000+ unités / an (commandes échelonnées)"],
       ["Étiquettes de marque, étiquettes volantes & impression des emballages", "Inclus", "Inclus", "Inclus"],
       ["Tissu de coutil", "Gamme sélectionnée, votre coloris & votre étiquette", "Sélection de tissu sur mesure", "Entièrement sur mesure / co-développé"],
       ["Fermeté & zonage", "Profils de confort standard", "Zonage sur mesure par modèle", "Ingénierie de gamme multi-modèles"],
@@ -78,7 +78,7 @@ const fr: Dictionary = {
   },
   cta: {
     title: "Prêt à spécifier votre gamme circulaire en marque de distributeur ?",
-    body: "Indiquez votre volume, votre marché cible et votre norme incendie. Nous répondons avec une spécification technique et un devis volume. Commande minimale 2 000 unités.",
+    body: "Indiquez votre volume, votre marché cible et votre norme incendie. Nous répondons avec une spécification technique et un devis volume. Commande minimale 500 unités.",
   },
   industriesTitle: "Nos clients",
   industryCards: [
@@ -89,15 +89,15 @@ const fr: Dictionary = {
   ],
   pages: {
     home: {
-      metaTitle: "Matelas 100 % circulaires en marque blanche — MOQ 2 000 unités",
+      metaTitle: "Matelas 100 % circulaires en marque blanche — MOQ 500 unités",
       metaDescription:
-        "Matelas circulaires B2B en marque blanche/OEM : ressorts ensachés acier + polyester, 0 % mousse PU, 0 % colle, assemblage réversible. Prêts ESPR/DPP. MOQ 2 000.",
+        "Matelas circulaires B2B en marque blanche/OEM : ressorts ensachés acier + polyester, 0 % mousse PU, 0 % colle, assemblage réversible. Prêts ESPR/DPP. MOQ 500.",
       breadcrumb: "Accueil",
       h1: "Matelas circulaires en marque de distributeur pour acheteurs volume",
       lead:
-        "Une gamme circulaire sur une base de ressorts ensachés en acier zonés : deux versions uniquement en acier et polyester, sans mousse PU ni colle permanente, et une version en latex naturel. Les couches se clipsent et se déclipsent en fin de vie. Fournis sous votre marque, à partir de 2 000 unités.",
+        "Une gamme circulaire sur une base de ressorts ensachés en acier zonés : deux versions uniquement en acier et polyester, sans mousse PU ni colle permanente, et une version en latex naturel. Les couches se clipsent et se déclipsent en fin de vie. Fournis sous votre marque, à partir de 500 unités.",
       facts: [
-        { label: "Commande minimale", value: "2 000 unités" },
+        { label: "Commande minimale", value: "500 unités" },
         { label: "Matériaux", value: "Acier + polyester (version latex en option)" },
         { label: "Mousse PU / colle permanente", value: "0 % / 0 %" },
         { label: "Assemblage", value: "Clipsable-déclipsable réversible" },
@@ -122,7 +122,7 @@ const fr: Dictionary = {
           ],
           bullets: [
             "Uniquement marque de distributeur et OEM — aucune vente aux particuliers",
-            "Quantité minimale de commande (MOQ) : 2 000 unités par commande",
+            "Quantité minimale de commande (MOQ) : 500 unités par commande",
             "Spécification technique et données matières fournies pour chaque commande",
           ],
         },
@@ -140,7 +140,7 @@ const fr: Dictionary = {
         },
       ],
       faq: [
-        { q: "Quelle est la quantité minimale de commande ?", a: "2 000 unités par commande. Nous ne vendons ni à l'unité ni aux particuliers." },
+        { q: "Quelle est la quantité minimale de commande ?", a: "500 unités par commande. Nous ne vendons ni à l'unité ni aux particuliers." },
         { q: "Le matelas contient-il de la mousse PU ou de la colle ?", a: "Les deux versions acier et polyester contiennent 0 % de mousse polyuréthane et 0 % d'adhésif permanent ; leurs couches sont reliées par des liaisons réversibles clipsables-déclipsables. La version latex ajoute une couche de confort en latex naturel ; sa composition complète figure dans la fiche technique." },
         { q: "En quels matériaux le matelas est-il fabriqué ?", a: "Ressorts ensachés en acier et couches en polyester : confort, maille 3D, base et coutil. La version latex ajoute une couche de confort en latex naturel." },
         { q: "Le matelas peut-il porter notre propre marque ?", a: "Oui. Le produit est fourni sans marque et finalisé avec vos étiquettes, votre coutil, votre emballage et vos noms de modèles." },
@@ -216,15 +216,15 @@ const fr: Dictionary = {
       ],
     },
     privateLabel: {
-      metaTitle: "Matelas circulaires en marque blanche — Programme OEM, MOQ 2 000",
+      metaTitle: "Matelas circulaires en marque blanche — Programme OEM, MOQ 500",
       metaDescription:
-        "Programme marque de distributeur : coutil, étiquettes, zones de fermeté, tailles, emballage et norme incendie sur mesure, base acier & polyester. MOQ 2 000.",
+        "Programme marque de distributeur : coutil, étiquettes, zones de fermeté, tailles, emballage et norme incendie sur mesure, base acier & polyester. MOQ 500.",
       breadcrumb: "Marque de distributeur",
-      h1: "Programme marque de distributeur (MOQ 2 000+)",
+      h1: "Programme marque de distributeur (MOQ 500+)",
       lead:
         "Lancez une gamme de matelas 100 % circulaires sous votre propre marque sans développer la construction en interne. Vous définissez la marque, le marché et le confort ; nous concevons et produisons la construction circulaire.",
       facts: [
-        { label: "Commande minimale", value: "2 000 unités par commande" },
+        { label: "Commande minimale", value: "500 unités par commande" },
         { label: "Personnalisable", value: "Coutil, étiquettes, zones, tailles, emballage" },
         { label: "Norme incendie", value: "Selon le marché cible" },
         { label: "Données fournies", value: "Nomenclature & instructions de recyclage" },
@@ -255,7 +255,7 @@ const fr: Dictionary = {
         },
       ],
       faq: [
-        { q: "La MOQ de 2 000 unités peut-elle être répartie entre plusieurs tailles ?", a: "Oui, une commande peut combiner plusieurs tailles d'une même construction. Les règles de répartition sont confirmées dans le devis." },
+        { q: "La MOQ de 500 unités peut-elle être répartie entre plusieurs tailles ?", a: "Oui, une commande peut combiner plusieurs tailles d'une même construction. Les règles de répartition sont confirmées dans le devis." },
         { q: "Nos clients verront-ils votre marque ?", a: "Non. Le produit est fourni entièrement sans marque et finalisé uniquement avec votre marque." },
         { q: "Sommes-nous propriétaires des noms de modèles et des designs ?", a: "Vos actifs de marque, noms et designs de coutil restent les vôtres. La construction circulaire sous-jacente est fournie dans le cadre du contrat d'approvisionnement." },
         { q: "Pouvons-nous commander des échantillons avant de nous engager ?", a: "Oui. Des prototypes dans votre configuration font partie du programme avant la production en série." },
@@ -265,13 +265,13 @@ const fr: Dictionary = {
     hospitality: {
       metaTitle: "Matelas circulaires pour hôtels — Fourniture en volume contract",
       metaDescription:
-        "Matelas circulaires pour groupes hôteliers et acheteurs contract : acier & polyester, 0 % mousse PU, coutil amovible lavable, normes incendie. MOQ 2 000.",
+        "Matelas circulaires pour groupes hôteliers et acheteurs contract : acier & polyester, 0 % mousse PU, coutil amovible lavable, normes incendie. MOQ 500.",
       breadcrumb: "Hôtellerie",
       h1: "Fourniture en volume pour l'hôtellerie & le contract",
       lead:
         "Matelas circulaires pour groupes hôteliers, résidences hôtelières et aménagements contract : entretenables à l'usage, séparables en fin de vie et spécifiés selon les normes incendie contract.",
       facts: [
-        { label: "Commande minimale", value: "2 000 unités" },
+        { label: "Commande minimale", value: "500 unités" },
         { label: "Normes incendie contract", value: "EN 597-1/-2, BS 7177 (par commande)" },
         { label: "Coutil", value: "Amovible ; options de coutil supérieur lavable" },
         { label: "Fin de vie", value: "Déclipsage → flux acier + polyester" },
@@ -296,7 +296,7 @@ const fr: Dictionary = {
         },
       ],
       faq: [
-        { q: "Pouvez-vous livrer par phases dans le cadre d'un programme de rénovation ?", a: "Oui. Les commandes-cadres permettent des commandes échelonnées planifiées ; le minimum de 2 000 unités s'applique par commande ou par accord-cadre, selon ce qui est convenu dans le devis." },
+        { q: "Pouvez-vous livrer par phases dans le cadre d'un programme de rénovation ?", a: "Oui. Les commandes-cadres permettent des commandes échelonnées planifiées ; le minimum de 500 unités s'applique par commande ou par accord-cadre, selon ce qui est convenu dans le devis." },
         { q: "Quelle norme incendie s'applique aux hôtels ?", a: "Cela dépend du pays. Au Royaume-Uni, BS 7177 avec la catégorie de risque définie par l'établissement ; dans l'UE, généralement EN 597-1/-2 ainsi que les règles nationales. Nous testons selon la norme que vous spécifiez." },
         { q: "Le matelas est-il compatible avec nos sommiers existants ?", a: "Les dimensions et hauteurs sont configurées pour chaque commande afin de s'adapter à vos sommiers et surmatelas." },
         { q: "Que deviennent les matelas en fin de vie ?", a: "Ils sont conçus pour être déclipsés et séparés en acier et polyester. La logistique de reprise en fin de vie peut être discutée contrat par contrat." },
@@ -305,13 +305,13 @@ const fr: Dictionary = {
     retail: {
       metaTitle: "Ligne de matelas circulaires en marque blanche pour enseignes",
       metaDescription:
-        "Votre ligne de matelas circulaires sous votre marque : acier & polyester, 0 % mousse PU, 0 % colle, assemblage réversible. Dès 2 000 unités, données ESPR/DPP.",
+        "Votre ligne de matelas circulaires sous votre marque : acier & polyester, 0 % mousse PU, 0 % colle, assemblage réversible. Dès 500 unités, données ESPR/DPP.",
       breadcrumb: "Marques de distribution",
       h1: "Enseignes & marques de literie lançant des lignes circulaires",
       lead:
         "Ajoutez à votre gamme un matelas circulaire crédible, dont la construction est vérifiable par sa composition matières — acier et polyester, sans mousse, sans colle — et un dossier de données pour étayer vos allégations produit.",
       facts: [
-        { label: "Commande minimale", value: "2 000 unités" },
+        { label: "Commande minimale", value: "500 unités" },
         { label: "Marque", value: "Uniquement la vôtre (fourniture entièrement sans marque)" },
         { label: "Justification des allégations", value: "Nomenclature par modèle" },
         { label: "Gamme", value: "D'un modèle unique à des lignes multi-modèles" },
@@ -336,7 +336,7 @@ const fr: Dictionary = {
         },
       ],
       faq: [
-        { q: "Pouvons-nous vendre le matelas en ligne directement aux consommateurs sous notre marque ?", a: "Oui, votre marque peut vendre aux consommateurs. Nous vous livrons uniquement en volume (B2B, à partir de 2 000 unités)." },
+        { q: "Pouvons-nous vendre le matelas en ligne directement aux consommateurs sous notre marque ?", a: "Oui, votre marque peut vendre aux consommateurs. Nous vous livrons uniquement en volume (B2B, à partir de 500 unités)." },
         { q: "Le matelas peut-il être livré roulé pour l'e-commerce ?", a: "Le format d'emballage dépend de la construction finale et est confirmé dans la spécification technique." },
         { q: "Quelle documentation recevons-nous pour nos allégations marketing ?", a: "Une nomenclature par modèle et, selon le niveau, des instructions de recyclage et des données structurées adaptées à un passeport numérique des produits." },
         { q: "Pouvons-nous créer plusieurs niveaux de confort ?", a: "Oui. Les niveaux de fermeté sont obtenus par le zonage des ressorts et la composition de la couche de confort polyester." },
@@ -404,21 +404,21 @@ const fr: Dictionary = {
     logistics: LOGISTICS["fr-fr"],
     about: ABOUT["fr-fr"],
     rfq: {
-      metaTitle: "Devis volume — Matelas circulaires en marque blanche (MOQ 2 000)",
+      metaTitle: "Devis volume — Matelas circulaires en marque blanche (MOQ 500)",
       metaDescription:
-        "Demandez un devis volume ou une fiche technique pour des matelas circulaires en marque de distributeur. B2B uniquement, commande minimale 2 000 unités.",
+        "Demandez un devis volume ou une fiche technique pour des matelas circulaires en marque de distributeur. B2B uniquement, commande minimale 500 unités.",
       breadcrumb: "Demander un devis",
       h1: "Demander un devis volume ou une fiche technique",
       lead:
-        "Indiquez votre volume, votre marché cible et votre norme incendie. Nous répondons avec une spécification technique et un devis. B2B uniquement — commande minimale 2 000 unités.",
+        "Indiquez votre volume, votre marché cible et votre norme incendie. Nous répondons avec une spécification technique et un devis. B2B uniquement — commande minimale 500 unités.",
       facts: [
-        { label: "Commande minimale", value: "2 000 unités" },
+        { label: "Commande minimale", value: "500 unités" },
         { label: "Qui peut demander", value: "Entreprises uniquement" },
         { label: "Vous recevez", value: "Fiche technique + devis" },
       ],
       sections: [],
       faq: [
-        { q: "Pouvons-nous commander moins de 2 000 unités ?", a: "Non. La quantité minimale de commande est de 2 000 unités par commande." },
+        { q: "Pouvons-nous commander moins de 500 unités ?", a: "Non. La quantité minimale de commande est de 500 unités par commande." },
         { q: "Quelles informations accélèrent le devis ?", a: "Volume par taille, marché(s) cible(s), norme incendie requise, profil de confort et préférence d'emballage." },
       ],
     },
@@ -444,8 +444,8 @@ const fr: Dictionary = {
       { value: "other", label: "Autre" },
     ],
     volume: "Volume de commande estimé (unités)",
-    volumeHint: "Quantité minimale de commande : 2 000 unités.",
-    volumeError: "La quantité minimale de commande est de 2 000 unités.",
+    volumeHint: "Quantité minimale de commande : 500 unités.",
+    volumeError: "La quantité minimale de commande est de 500 unités.",
     market: "Marché cible",
     markets: [
       { value: "eu", label: "Union européenne" },

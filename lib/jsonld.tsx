@@ -148,7 +148,7 @@ export function breadcrumbLd(locale: Locale, trail: { name: string; path: string
 
 /** Private label tiers expressed as data for the OfferCatalog. Keep aligned with the tiers table copy. */
 export const TIER_RANGES = [
-  { key: "launch", minValue: 2000, maxValue: 4999 },
+  { key: "launch", minValue: 500, maxValue: 4999 },
   { key: "programme", minValue: 5000, maxValue: 19999 },
   { key: "framework", minValue: 20000 },
 ] as const;

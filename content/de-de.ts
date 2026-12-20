@@ -23,10 +23,10 @@ const de: Dictionary = {
     faqTitle: "FAQ zu Einkauf & Compliance",
     ctaQuote: "Mengenangebot anfragen",
     ctaSpecSheet: "Technisches Datenblatt",
-    moqBadge: "MOQ 2.000 Stück",
+    moqBadge: "MOQ 500 Stück",
     learnMore: "Mehr erfahren",
     footerTagline:
-      "Private-Label- und OEM-Lieferung zirkulärer Matratzen: Ausführungen aus Stahl und Polyester sowie eine Ausführung mit Naturlatex. Ausschließlich B2B, Mindestbestellmenge 2.000 Stück. Hergestellt in den Niederlanden.",
+      "Private-Label- und OEM-Lieferung zirkulärer Matratzen: Ausführungen aus Stahl und Polyester sowie eine Ausführung mit Naturlatex. Ausschließlich B2B, Mindestbestellmenge 500 Stück. Hergestellt in den Niederlanden.",
     footerDisclaimer:
       "Die Spezifikationen sind Richtwerte und werden je Auftrag in der technischen Spezifikation und im Angebot bestätigt. Die Brandschutzkonformität wird nach der für den jeweiligen Auftrag festgelegten Norm geprüft.",
     crossSectionTitle: "Aufbau im Querschnitt",
@@ -66,7 +66,7 @@ const de: Dictionary = {
     caption: "Stufen des Private-Label-Programms nach Bestellvolumen",
     headers: ["", "Launch", "Programm", "Rahmenvertrag"],
     rows: [
-      ["Volumen", "2.000–4.999 Stück", "5.000–19.999 Stück", "20.000+ Stück / Jahr (Abrufe)"],
+      ["Volumen", "500–4.999 Stück", "5.000–19.999 Stück", "20.000+ Stück / Jahr (Abrufe)"],
       ["Markenlabels, Etiketten & Verpackungsdruck", "Inklusive", "Inklusive", "Inklusive"],
       ["Bezugsstoff", "Kuratierte Auswahl, Ihre Farbe & Ihr Label", "Individuelle Stoffauswahl", "Vollständig individuell / gemeinsam entwickelt"],
       ["Festigkeit & Zonierung", "Standard-Komfortprofile", "Individuelle Zonierung je Modell", "Entwicklung von Sortimenten mit mehreren Modellen"],
@@ -78,7 +78,7 @@ const de: Dictionary = {
   },
   cta: {
     title: "Bereit, Ihr zirkuläres Private-Label-Sortiment zu spezifizieren?",
-    body: "Nennen Sie uns Volumen, Zielmarkt und Brandschutznorm. Sie erhalten eine technische Spezifikation und ein Mengenangebot. Mindestbestellmenge 2.000 Stück.",
+    body: "Nennen Sie uns Volumen, Zielmarkt und Brandschutznorm. Sie erhalten eine technische Spezifikation und ein Mengenangebot. Mindestbestellmenge 500 Stück.",
   },
   industriesTitle: "Wen wir beliefern",
   industryCards: [
@@ -91,13 +91,13 @@ const de: Dictionary = {
     home: {
       metaTitle: "Zirkuläre Private-Label-Matratzen | CircularMattresses.com",
       metaDescription:
-        "B2B-Private-Label- & OEM-Matratzen: Taschenfederkern aus Stahl + Polyester, 0 % PU-Schaum, 0 % Klebstoff, lösbare Verbindung. ESPR- & DPP-fähig. MOQ 2.000.",
+        "B2B-Private-Label- & OEM-Matratzen: Taschenfederkern aus Stahl + Polyester, 0 % PU-Schaum, 0 % Klebstoff, lösbare Verbindung. ESPR- & DPP-fähig. MOQ 500.",
       breadcrumb: "Startseite",
       h1: "Zirkuläre Private-Label-Matratzen für Großabnehmer",
       lead:
-        "Ein zirkuläres Sortiment auf einem zonierten Taschenfederkern aus Stahl: zwei Ausführungen nur aus Stahl und Polyester, ohne PU-Schaum und ohne dauerhaften Klebstoff, dazu eine Ausführung mit Naturlatex. Die Lagen werden zusammengeklickt und am Lebensende wieder gelöst. Geliefert unter Ihrer Marke, ab 2.000 Stück.",
+        "Ein zirkuläres Sortiment auf einem zonierten Taschenfederkern aus Stahl: zwei Ausführungen nur aus Stahl und Polyester, ohne PU-Schaum und ohne dauerhaften Klebstoff, dazu eine Ausführung mit Naturlatex. Die Lagen werden zusammengeklickt und am Lebensende wieder gelöst. Geliefert unter Ihrer Marke, ab 500 Stück.",
       facts: [
-        { label: "Mindestbestellmenge", value: "2.000 Stück" },
+        { label: "Mindestbestellmenge", value: "500 Stück" },
         { label: "Materialien", value: "Stahl + Polyester (Latex-Ausführung optional)" },
         { label: "PU-Schaum / dauerhafter Klebstoff", value: "0 % / 0 %" },
         { label: "Verbindung", value: "Lösbare Click-Unclick-Verbindung" },
@@ -122,7 +122,7 @@ const de: Dictionary = {
           ],
           bullets: [
             "Ausschließlich Private Label und OEM – kein Verkauf an Endverbraucher",
-            "Mindestbestellmenge 2.000 Stück je Auftrag",
+            "Mindestbestellmenge 500 Stück je Auftrag",
             "Technische Spezifikation und Materialdaten je Auftrag",
           ],
         },
@@ -140,7 +140,7 @@ const de: Dictionary = {
         },
       ],
       faq: [
-        { q: "Wie hoch ist die Mindestbestellmenge?", a: "2.000 Stück je Auftrag. Wir verkaufen keine Einzelstücke und nicht an Endverbraucher." },
+        { q: "Wie hoch ist die Mindestbestellmenge?", a: "500 Stück je Auftrag. Wir verkaufen keine Einzelstücke und nicht an Endverbraucher." },
         { q: "Enthält die Matratze PU-Schaum oder Klebstoff?", a: "Die beiden Ausführungen aus Stahl und Polyester enthalten 0 % Polyurethanschaum und 0 % dauerhaften Klebstoff; ihre Lagen sind mit lösbaren Click-Unclick-Verbindungen verbunden. Die Latex-Ausführung hat zusätzlich eine Komfortschicht aus Naturlatex; ihre vollständige Zusammensetzung steht im technischen Datenblatt." },
         { q: "Aus welchen Materialien besteht die Matratze?", a: "Aus Stahl-Taschenfedern sowie Komfort-, 3D-Gewirke-, Unter- und Bezugslagen aus Polyester. Die Latex-Ausführung hat zusätzlich eine Komfortschicht aus Naturlatex." },
         { q: "Kann die Matratze unsere eigene Marke tragen?", a: "Ja. Das Produkt wird neutral geliefert und mit Ihren Labels, Ihrem Bezug, Ihrer Verpackung und Ihren Modellnamen ausgestattet." },
@@ -216,15 +216,15 @@ const de: Dictionary = {
       ],
     },
     privateLabel: {
-      metaTitle: "Zirkuläre Private-Label-Matratzen – OEM, MOQ 2.000 Stück",
+      metaTitle: "Zirkuläre Private-Label-Matratzen – OEM, MOQ 500 Stück",
       metaDescription:
-        "Unser Private-Label-Programm: Bezug, Labels, Festigkeitszonen, Größen, Verpackung und Brandschutznorm auf zirkulärer Basis aus Stahl & Polyester. MOQ 2.000.",
+        "Unser Private-Label-Programm: Bezug, Labels, Festigkeitszonen, Größen, Verpackung und Brandschutznorm auf zirkulärer Basis aus Stahl & Polyester. MOQ 500.",
       breadcrumb: "Eigenmarke / Private Label",
-      h1: "Private-Label-Programm (MOQ ab 2.000)",
+      h1: "Private-Label-Programm (MOQ ab 500)",
       lead:
         "Führen Sie ein zirkuläres Matratzensortiment unter Ihrer eigenen Marke ein, ohne die Konstruktion selbst zu entwickeln. Sie definieren Marke, Markt und Komfort; wir entwickeln und produzieren die zirkuläre Konstruktion.",
       facts: [
-        { label: "Mindestbestellmenge", value: "2.000 Stück je Auftrag" },
+        { label: "Mindestbestellmenge", value: "500 Stück je Auftrag" },
         { label: "Anpassbar", value: "Bezug, Labels, Zonen, Größen, Verpackung" },
         { label: "Brandschutznorm", value: "Je Zielmarkt" },
         { label: "Gelieferte Daten", value: "Stückliste & Recyclinganleitung" },
@@ -255,7 +255,7 @@ const de: Dictionary = {
         },
       ],
       faq: [
-        { q: "Kann die MOQ von 2.000 Stück auf mehrere Größen aufgeteilt werden?", a: "Ja, ein Auftrag kann mehrere Größen innerhalb einer Konstruktion kombinieren. Die Aufteilungsregeln werden im Angebot bestätigt." },
+        { q: "Kann die MOQ von 500 Stück auf mehrere Größen aufgeteilt werden?", a: "Ja, ein Auftrag kann mehrere Größen innerhalb einer Konstruktion kombinieren. Die Aufteilungsregeln werden im Angebot bestätigt." },
         { q: "Sehen unsere Kunden Ihre Marke?", a: "Nein. Das Produkt wird vollständig neutral geliefert und ausschließlich mit Ihrer Marke ausgestattet." },
         { q: "Gehören uns die Modellnamen und Designs?", a: "Ihre Markenelemente, Namen und Bezugsdesigns bleiben Ihr Eigentum. Die zugrunde liegende zirkuläre Konstruktion wird im Rahmen des Liefervertrags bereitgestellt." },
         { q: "Können wir vor einer verbindlichen Bestellung Muster anfordern?", a: "Ja. Prototypmuster in Ihrer Konfiguration sind vor der Serienproduktion Teil des Programms." },
@@ -265,13 +265,13 @@ const de: Dictionary = {
     hospitality: {
       metaTitle: "Zirkuläre Hotelmatratzen – Mengenlieferung für Hotellerie",
       metaDescription:
-        "Zirkuläre Matratzen für Hotelgruppen und Objekteinkauf: Stahl & Polyester, 0 % PU-Schaum, abnehmbarer waschbarer Bezug, Brandschutznormen, MOQ 2.000 Stück.",
+        "Zirkuläre Matratzen für Hotelgruppen und Objekteinkauf: Stahl & Polyester, 0 % PU-Schaum, abnehmbarer waschbarer Bezug, Brandschutznormen, MOQ 500 Stück.",
       breadcrumb: "Hotellerie",
       h1: "Mengenlieferung für Hotellerie & Objektgeschäft",
       lead:
         "Zirkuläre Matratzen für Hotelgruppen, Serviced Apartments und Objekteinrichtungen: servicefreundlich im Gebrauch, trennbar am Lebensende und nach den Brandschutznormen für den Objektbereich spezifiziert.",
       facts: [
-        { label: "Mindestbestellmenge", value: "2.000 Stück" },
+        { label: "Mindestbestellmenge", value: "500 Stück" },
         { label: "Brandschutznormen Objektbereich", value: "EN 597-1/-2, BS 7177 (je Auftrag)" },
         { label: "Bezug", value: "Abnehmbar; waschbare Oberbezug-Optionen" },
         { label: "Lebensende", value: "Lösen → Stoffströme Stahl + Polyester" },
@@ -296,7 +296,7 @@ const de: Dictionary = {
         },
       ],
       faq: [
-        { q: "Können Sie für ein Renovierungsprogramm in Phasen liefern?", a: "Ja. Rahmenaufträge ermöglichen terminierte Abrufe; die Mindestmenge von 2.000 Stück gilt je Auftrag oder Rahmenvertrag, wie im Angebot vereinbart." },
+        { q: "Können Sie für ein Renovierungsprogramm in Phasen liefern?", a: "Ja. Rahmenaufträge ermöglichen terminierte Abrufe; die Mindestmenge von 500 Stück gilt je Auftrag oder Rahmenvertrag, wie im Angebot vereinbart." },
         { q: "Welche Brandschutznorm gilt für Hotels?", a: "Das hängt vom Land ab. Im Vereinigten Königreich BS 7177 mit der vom Betrieb festgelegten Gefährdungskategorie; in der EU üblicherweise EN 597-1/-2 zuzüglich nationaler Vorschriften. Wir prüfen nach der von Ihnen vorgegebenen Norm." },
         { q: "Ist die Matratze mit unseren vorhandenen Bettunterbauten kompatibel?", a: "Abmessungen und Höhen werden je Auftrag passend zu Ihren Unterbauten und Toppern konfiguriert." },
         { q: "Was geschieht mit den Matratzen am Lebensende?", a: "Sie sind darauf ausgelegt, gelöst und in Stahl und Polyester getrennt zu werden. Die Rücknahmelogistik am Lebensende kann je Vertrag besprochen werden." },
@@ -305,13 +305,13 @@ const de: Dictionary = {
     retail: {
       metaTitle: "Zirkuläre Private-Label-Matratzen für Handels- & Bettenmarken",
       metaDescription:
-        "Zirkuläre Matratzenlinie unter Ihrer Marke: Stahl & Polyester, 0 % PU-Schaum, 0 % Klebstoff, lösbare Verbindung. Private Label ab 2.000 Stück, ESPR-/DPP-fähig.",
+        "Zirkuläre Matratzenlinie unter Ihrer Marke: Stahl & Polyester, 0 % PU-Schaum, 0 % Klebstoff, lösbare Verbindung. Private Label ab 500 Stück, ESPR-/DPP-fähig.",
       breadcrumb: "Handelsmarken",
       h1: "Handels- & Bettwarenmarken mit zirkulären Linien",
       lead:
         "Ergänzen Sie Ihr Sortiment um eine glaubwürdige zirkuläre Matratze – mit einer Konstruktion, die anhand ihrer Materialzusammensetzung überprüfbar ist (Stahl und Polyester, kein Schaum, kein Klebstoff), und einem Datenpaket, das Ihre Produktaussagen belegt.",
       facts: [
-        { label: "Mindestbestellmenge", value: "2.000 Stück" },
+        { label: "Mindestbestellmenge", value: "500 Stück" },
         { label: "Marke", value: "Ausschließlich Ihre (vollständig neutrale Lieferung)" },
         { label: "Belege für Aussagen", value: "Stückliste je Modell" },
         { label: "Sortiment", value: "Vom Einzelmodell bis zur Linie mit mehreren Modellen" },
@@ -336,7 +336,7 @@ const de: Dictionary = {
         },
       ],
       faq: [
-        { q: "Können wir die Matratze unter unserer Marke online direkt an Endverbraucher verkaufen?", a: "Ja, Ihre Marke kann an Endverbraucher verkaufen. Wir beliefern Sie ausschließlich in großen Mengen (B2B, ab 2.000 Stück)." },
+        { q: "Können wir die Matratze unter unserer Marke online direkt an Endverbraucher verkaufen?", a: "Ja, Ihre Marke kann an Endverbraucher verkaufen. Wir beliefern Sie ausschließlich in großen Mengen (B2B, ab 500 Stück)." },
         { q: "Kann die Matratze für den E-Commerce rollverpackt werden?", a: "Das Verpackungsformat hängt von der endgültigen Konstruktion ab und wird in der technischen Spezifikation bestätigt." },
         { q: "Welche Dokumentation erhalten wir für Marketingaussagen?", a: "Eine Stückliste je Modell sowie, je nach Stufe, Recyclinganleitungen und strukturierte Daten, die sich für einen Digitalen Produktpass eignen." },
         { q: "Können wir mehrere Komfortstufen anbieten?", a: "Ja. Festigkeitsstufen entstehen über die Federzonierung und den Aufbau der Polyester-Komfortschicht." },
@@ -404,21 +404,21 @@ const de: Dictionary = {
     logistics: LOGISTICS["de-de"],
     about: ABOUT["de-de"],
     rfq: {
-      metaTitle: "Mengenangebot anfragen – zirkuläre Matratzen (MOQ 2.000)",
+      metaTitle: "Mengenangebot anfragen – zirkuläre Matratzen (MOQ 500)",
       metaDescription:
-        "Fordern Sie ein Mengenangebot oder ein technisches Datenblatt für zirkuläre Private-Label-Matratzen an. Ausschließlich B2B, Mindestbestellmenge 2.000 Stück.",
+        "Fordern Sie ein Mengenangebot oder ein technisches Datenblatt für zirkuläre Private-Label-Matratzen an. Ausschließlich B2B, Mindestbestellmenge 500 Stück.",
       breadcrumb: "Angebot anfragen",
       h1: "Mengenangebot oder technisches Datenblatt anfragen",
       lead:
-        "Nennen Sie uns Volumen, Zielmarkt und Brandschutznorm. Sie erhalten eine technische Spezifikation und ein Angebot. Ausschließlich B2B – Mindestbestellmenge 2.000 Stück.",
+        "Nennen Sie uns Volumen, Zielmarkt und Brandschutznorm. Sie erhalten eine technische Spezifikation und ein Angebot. Ausschließlich B2B – Mindestbestellmenge 500 Stück.",
       facts: [
-        { label: "Mindestbestellmenge", value: "2.000 Stück" },
+        { label: "Mindestbestellmenge", value: "500 Stück" },
         { label: "Anfrageberechtigt", value: "Ausschließlich Unternehmen" },
         { label: "Sie erhalten", value: "Datenblatt + Angebot" },
       ],
       sections: [],
       faq: [
-        { q: "Können wir weniger als 2.000 Stück bestellen?", a: "Nein. Die Mindestbestellmenge (MOQ) beträgt 2.000 Stück je Auftrag." },
+        { q: "Können wir weniger als 500 Stück bestellen?", a: "Nein. Die Mindestbestellmenge (MOQ) beträgt 500 Stück je Auftrag." },
         { q: "Welche Angaben beschleunigen das Angebot?", a: "Volumen je Größe, Zielmarkt bzw. Zielmärkte, geforderte Brandschutznorm, Komfortprofil und gewünschte Verpackung." },
       ],
     },
@@ -444,8 +444,8 @@ const de: Dictionary = {
       { value: "other", label: "Sonstige" },
     ],
     volume: "Geschätztes Bestellvolumen (Stück)",
-    volumeHint: "Mindestbestellmenge: 2.000 Stück.",
-    volumeError: "Die Mindestbestellmenge beträgt 2.000 Stück.",
+    volumeHint: "Mindestbestellmenge: 500 Stück.",
+    volumeError: "Die Mindestbestellmenge beträgt 500 Stück.",
     market: "Zielmarkt",
     markets: [
       { value: "eu", label: "Europäische Union" },

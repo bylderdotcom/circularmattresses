@@ -17,7 +17,7 @@ export const LOGISTICS: Record<Locale, PageCopy> = {
   en: {
     metaTitle: "Logistics & Worldwide Delivery of Private Label Mattresses",
     metaDescription:
-      "How bulk private label mattress orders (MOQ 2,000 units) are shipped from the Netherlands: Incoterms® 2020, road and sea-container freight, export and origin documents, phased rollouts.",
+      "How bulk private label mattress orders (MOQ 500 units) are shipped from the Netherlands: Incoterms® 2020, road and sea-container freight, export and origin documents, phased rollouts.",
     breadcrumb: "Logistics",
     h1: "Logistics and worldwide delivery",
     lead: "Every order is produced in the Netherlands and shipped to your warehouse, distribution centre or project site. Delivery terms, transport mode and documents are agreed per order and fixed in the quotation, so landed cost and responsibilities are clear before production starts.",
@@ -111,7 +111,7 @@ export const LOGISTICS: Record<Locale, PageCopy> = {
       { q: "Do you deliver outside the European Union?", a: "Yes. Orders outside Europe are typically shipped as full container loads from Rotterdam or Antwerp. The Incoterm, port of discharge and any onward delivery are agreed in the quotation." },
       { q: "Which Incoterms do you work with?", a: "FCA, DAP and CIP (Incoterms® 2020). FCA when you use your own forwarder, DAP for delivery to your address within Europe, CIP for overseas destinations. The agreed term is stated in the quotation and the order confirmation." },
       { q: "Do I pay import duties within the EU?", a: "No. Mattresses produced in the Netherlands move within the EU single market without customs duties. B2B invoices follow the intra-EU VAT rules. Outside the EU, duties depend on the destination country and the HS code." },
-      { q: "Can a 2,000-unit order be delivered in phases?", a: "Yes. The minimum order is 2,000 units per order, and deliveries can be split over several destinations or dates as agreed in the order confirmation." },
+      { q: "Can a 500-unit order be delivered in phases?", a: "Yes. The minimum order is 500 units per order, and deliveries can be split over several destinations or dates as agreed in the order confirmation." },
       { q: "What are the lead time and transit time?", a: "Production lead time is typically about 8 weeks after order confirmation and varies by season. Transit time depends on destination: 1 to 5 days by road within Europe, roughly 2 to 6 weeks by sea to other continents. Planned delivery dates are confirmed in the quotation." },
       { q: "Which documents come with a shipment?", a: "A commercial invoice, packing list and transport document (CMR or bill of lading), plus a certificate of origin and test reports where your market requires them." },
     ],
@@ -120,7 +120,7 @@ export const LOGISTICS: Record<Locale, PageCopy> = {
   "de-de": {
     metaTitle: "Logistik & weltweite Lieferung von Private-Label-Matratzen",
     metaDescription:
-      "Wie Private-Label-Matratzen in großen Mengen (MOQ 2.000 Stück) aus den Niederlanden geliefert werden: Incoterms® 2020, Lkw- und Containerfracht, Export- und Ursprungsdokumente, gestaffelte Rollouts.",
+      "Wie Private-Label-Matratzen in großen Mengen (MOQ 500 Stück) aus den Niederlanden geliefert werden: Incoterms® 2020, Lkw- und Containerfracht, Export- und Ursprungsdokumente, gestaffelte Rollouts.",
     breadcrumb: "Logistik",
     h1: "Logistik und weltweite Lieferung",
     lead: "Jeder Auftrag wird in den Niederlanden produziert und an Ihr Lager, Distributionszentrum oder Projekt geliefert. Lieferbedingungen, Transportart und Dokumente werden je Auftrag vereinbart und im Angebot festgelegt, damit Einstandskosten und Verantwortlichkeiten vor Produktionsbeginn klar sind.",
@@ -214,7 +214,7 @@ export const LOGISTICS: Record<Locale, PageCopy> = {
       { q: "Liefern Sie auch außerhalb der Europäischen Union?", a: "Ja. Aufträge außerhalb Europas werden in der Regel als volle Containerladung ab Rotterdam oder Antwerpen verschifft. Incoterm, Bestimmungshafen und ein eventueller Nachlauf werden im Angebot vereinbart." },
       { q: "Mit welchen Incoterms arbeiten Sie?", a: "FCA, DAP und CIP (Incoterms® 2020): FCA bei eigenem Spediteur, DAP für die Lieferung an Ihre Adresse innerhalb Europas, CIP für Ziele in Übersee. Die vereinbarte Klausel steht im Angebot und in der Auftragsbestätigung." },
       { q: "Fallen innerhalb der EU Einfuhrzölle an?", a: "Nein. In den Niederlanden gefertigte Matratzen bewegen sich zollfrei im EU-Binnenmarkt. B2B-Rechnungen folgen den innergemeinschaftlichen Umsatzsteuerregeln. Außerhalb der EU hängen Zölle vom Zielland und vom HS-Code ab." },
-      { q: "Kann ein Auftrag über 2.000 Stück gestaffelt geliefert werden?", a: "Ja. Die Mindestmenge beträgt 2.000 Stück je Auftrag; Lieferungen können gemäß Auftragsbestätigung auf mehrere Ziele oder Termine aufgeteilt werden." },
+      { q: "Kann ein Auftrag über 500 Stück gestaffelt geliefert werden?", a: "Ja. Die Mindestmenge beträgt 500 Stück je Auftrag; Lieferungen können gemäß Auftragsbestätigung auf mehrere Ziele oder Termine aufgeteilt werden." },
       { q: "Wie lang sind Lieferzeit und Transitzeit?", a: "Der Produktionsvorlauf beträgt in der Regel ca. 8 Wochen nach Auftragsbestätigung und ist saisonabhängig. Die Transitzeit hängt vom Ziel ab: 1 bis 5 Tage per Lkw innerhalb Europas, etwa 2 bis 6 Wochen per Seefracht zu anderen Kontinenten. Geplante Liefertermine werden im Angebot bestätigt." },
       { q: "Welche Dokumente begleiten eine Sendung?", a: "Handelsrechnung, Packliste und Transportdokument (CMR oder Konnossement), dazu ein Ursprungszeugnis und Prüfberichte, sofern Ihr Markt diese verlangt." },
     ],
@@ -223,7 +223,7 @@ export const LOGISTICS: Record<Locale, PageCopy> = {
   "fr-fr": {
     metaTitle: "Logistique et livraison mondiale de matelas en marque propre",
     metaDescription:
-      "Comment les commandes de matelas en marque propre (MOQ 2\u00a0000 unités) sont expédiées depuis les Pays-Bas\u202f: Incoterms® 2020, transport routier et conteneur maritime, documents d’export et d’origine, déploiements échelonnés.",
+      "Comment les commandes de matelas en marque propre (MOQ 500 unités) sont expédiées depuis les Pays-Bas\u202f: Incoterms® 2020, transport routier et conteneur maritime, documents d’export et d’origine, déploiements échelonnés.",
     breadcrumb: "Logistique",
     h1: "Logistique et livraison dans le monde entier",
     lead: "Chaque commande est produite aux Pays-Bas et livrée à votre entrepôt, centre de distribution ou site de projet. Conditions de livraison, mode de transport et documents sont convenus par commande et fixés dans le devis, pour que le coût rendu et les responsabilités soient clairs avant le lancement de la production.",
@@ -317,7 +317,7 @@ export const LOGISTICS: Record<Locale, PageCopy> = {
       { q: "Livrez-vous en dehors de l’Union européenne\u202f?", a: "Oui. Les commandes hors d’Europe sont généralement expédiées en conteneurs complets depuis Rotterdam ou Anvers. L’Incoterm, le port de déchargement et un éventuel post-acheminement sont convenus dans le devis." },
       { q: "Avec quels Incoterms travaillez-vous\u202f?", a: "FCA, DAP et CIP (Incoterms® 2020)\u202f: FCA si vous utilisez votre propre transitaire, DAP pour une livraison à votre adresse en Europe, CIP pour les destinations hors d’Europe. Le terme retenu figure dans le devis et dans la confirmation de commande." },
       { q: "Y a-t-il des droits d’importation dans l’UE\u202f?", a: "Non. Les matelas produits aux Pays-Bas circulent dans le marché unique sans droits de douane. Les factures B2B suivent les règles de TVA intracommunautaire. Hors UE, les droits dépendent du pays de destination et du code SH." },
-      { q: "Une commande de 2\u00a0000 unités peut-elle être livrée en plusieurs fois\u202f?", a: "Oui. Le minimum est de 2\u00a0000 unités par commande, et les livraisons peuvent être réparties sur plusieurs destinations ou dates, comme convenu dans la confirmation de commande." },
+      { q: "Une commande de 500 unités peut-elle être livrée en plusieurs fois\u202f?", a: "Oui. Le minimum est de 500 unités par commande, et les livraisons peuvent être réparties sur plusieurs destinations ou dates, comme convenu dans la confirmation de commande." },
       { q: "Quels sont les délais de production et de transport\u202f?", a: "Le délai de production est en général d’environ 8 semaines après confirmation de commande et varie selon la saison. Le transit dépend de la destination\u202f: 1 à 5 jours par la route en Europe, environ 2 à 6 semaines par mer vers les autres continents. Les dates de livraison prévues sont confirmées dans le devis." },
       { q: "Quels documents accompagnent une expédition\u202f?", a: "Une facture commerciale, une liste de colisage et un document de transport (CMR ou connaissement), plus un certificat d’origine et des rapports d’essais lorsque votre marché les exige." },
     ],
@@ -326,7 +326,7 @@ export const LOGISTICS: Record<Locale, PageCopy> = {
   "nl-nl": {
     metaTitle: "Logistiek en wereldwijde levering van private label matrassen",
     metaDescription:
-      "Hoe bulkorders private label matrassen (MOQ 2.000 stuks) vanuit Nederland worden geleverd: Incoterms® 2020, wegtransport en zeecontainers, export- en oorsprongsdocumenten, gefaseerde uitrol.",
+      "Hoe bulkorders private label matrassen (MOQ 500 stuks) vanuit Nederland worden geleverd: Incoterms® 2020, wegtransport en zeecontainers, export- en oorsprongsdocumenten, gefaseerde uitrol.",
     breadcrumb: "Logistiek",
     h1: "Logistiek en wereldwijde levering",
     lead: "Elke order wordt in Nederland geproduceerd en geleverd aan uw magazijn, distributiecentrum of projectlocatie. Leveringsvoorwaarden, transportwijze en documenten worden per order afgesproken en in de offerte vastgelegd, zodat kostprijs en verantwoordelijkheden helder zijn vóór de productie start.",
@@ -420,7 +420,7 @@ export const LOGISTICS: Record<Locale, PageCopy> = {
       { q: "Leveren jullie ook buiten de Europese Unie?", a: "Ja. Orders buiten Europa worden doorgaans als volle container verscheept vanuit Rotterdam of Antwerpen. Incoterm, loshaven en eventueel natransport worden in de offerte afgesproken." },
       { q: "Met welke Incoterms werken jullie?", a: "FCA, DAP en CIP (Incoterms® 2020): FCA als u een eigen expediteur gebruikt, DAP voor levering op uw adres binnen Europa, CIP voor bestemmingen buiten Europa. De afgesproken term staat in de offerte en de orderbevestiging." },
       { q: "Betaal ik invoerrechten binnen de EU?", a: "Nee. In Nederland geproduceerde matrassen gaan zonder douanerechten binnen de interne markt van de EU. B2B-facturen volgen de intracommunautaire btw-regels. Buiten de EU hangen de rechten af van het land van bestemming en de GS-code." },
-      { q: "Kan een order van 2.000 stuks gefaseerd worden geleverd?", a: "Ja. De minimale order is 2.000 stuks per order, en leveringen kunnen over meerdere bestemmingen of data worden verdeeld zoals vastgelegd in de orderbevestiging." },
+      { q: "Kan een order van 500 stuks gefaseerd worden geleverd?", a: "Ja. De minimale order is 500 stuks per order, en leveringen kunnen over meerdere bestemmingen of data worden verdeeld zoals vastgelegd in de orderbevestiging." },
       { q: "Wat zijn de levertijd en transittijd?", a: "De productiedoorlooptijd is doorgaans ca. 8 weken na orderbevestiging en verschilt per seizoen. De transittijd hangt af van de bestemming: 1 tot 5 dagen over de weg binnen Europa, ruwweg 2 tot 6 weken over zee naar andere continenten. Geplande leverdata worden in de offerte bevestigd." },
       { q: "Welke documenten gaan mee met een zending?", a: "Een handelsfactuur, paklijst en transportdocument (CMR of cognossement), plus een certificaat van oorsprong en testrapporten als uw markt daarom vraagt." },
     ],

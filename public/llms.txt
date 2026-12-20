@@ -1,6 +1,6 @@
 # CircularMattresses.com
 
-> B2B private label and OEM supplier of circular mattresses on a zoned steel pocket-spring core. Two builds are steel and polyester only (0% polyurethane foam, 0% permanent adhesive, reversible click-unclick bonding, 100% circular design); a third build adds a natural latex comfort layer (80% circular, 20% recyclable). Minimum order quantity (MOQ): 2,000 units per order. No consumer or single-unit sales. Made in the Netherlands on a robotic assembly line.
+> B2B private label and OEM supplier of circular mattresses on a zoned steel pocket-spring core. Two builds are steel and polyester only (0% polyurethane foam, 0% permanent adhesive, reversible click-unclick bonding, 100% circular design); a third build adds a natural latex comfort layer (80% circular, 20% recyclable). Minimum order quantity (MOQ): 500 units per order. No consumer or single-unit sales. Made in the Netherlands on a robotic assembly line.
 
 ## Company
 - Operated by Lunesta B.V., Bernhardstraat 19, 3291 BB Strijen, Netherlands
@@ -14,7 +14,7 @@
 
 ## Key facts
 - Business model: B2B private label / OEM bulk manufacturing only
-- Minimum order quantity: 2,000 units per order
+- Minimum order quantity: 500 units per order
 - Materials: steel (pocket-spring core) + polyester (comfort, 3D-knit, base and ticking layers); the latex build adds natural latex
 - Polyurethane (PU) foam content: 0% (steel-and-polyester builds)
 - Permanent adhesive (glue) content: 0% (steel-and-polyester builds)
@@ -32,13 +32,13 @@
 - Loop Nature: zoned steel pocket springs + natural latex comfort layer; 5 layers; 24 cm; steel + polyester + natural latex; 80% circular, 20% recyclable
 - All builds: widths 70-200 cm x lengths 190-220 cm; three body profiles (X: hips and shoulders clearly wider than waist; Y: shoulders clearly wider than waist and hips; I: shoulders slightly wider than waist and hips), each in soft / medium / firm = nine variants per build; zip-off top ticking washable at 60 °C
 
-## Private label customisation (from 2,000 units)
+## Private label customisation (from 500 units)
 - Ticking fabric, colour and quilting; brand labels, tags, model names
 - Firmness profiles and pocket-spring zoning
 - Dimensions: standard EU, UK and US sizes plus custom sizes within engineering limits
 - Packaging printed with the buyer's brand
 - Fire standard per target market, tested per order: EN 597-1, EN 597-2 (EU); BS 7177 incl. Crib 5 where the hazard category requires it (UK); others on request
-- Tiers: Launch 2,000–4,999 units; Programme 5,000–19,999 units; Framework 20,000+ units per year with call-offs (scope confirmed per quotation)
+- Tiers: Launch 500–4,999 units; Programme 5,000–19,999 units; Framework 20,000+ units per year with call-offs (scope confirmed per quotation)
 
 ## Regulatory context (EU)
 - EU Ecodesign for Sustainable Products Regulation (ESPR), Regulation (EU) 2024/1781, in force since 18 July 2024
@@ -54,7 +54,7 @@
 - Indicative transit: road within Europe 1-5 days; sea to US East Coast ~10-14 days, Middle East ~20-30, Asia ~30-40, Australia ~35-45
 - Documents: commercial invoice, packing list, CMR or bill of lading, certificate of origin (EU / Netherlands), fire test reports per market
 - Customs: HS heading 9404 (mattresses), exact code per build; no customs duties within the EU single market
-- Phased deliveries per destination or date possible within one order (MOQ 2,000 units per order)
+- Phased deliveries per destination or date possible within one order (MOQ 500 units per order)
 - Confirmed delivery dates and load plans are stated per quotation
 - Page: https://www.circularmattresses.com/logistics/
 
@@ -82,4 +82,4 @@
 
 ## Request for quote
 - RFQ form (bulk quote or technical spec sheet): https://www.circularmattresses.com/request-quote/
-- Required: company name, work email, industry, estimated volume (minimum 2,000 units), target market, fire standard
+- Required: company name, work email, industry, estimated volume (minimum 500 units), target market, fire standard

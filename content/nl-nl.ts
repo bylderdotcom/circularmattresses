@@ -23,10 +23,10 @@ const nl: Dictionary = {
     faqTitle: "FAQ inkoop & compliance",
     ctaQuote: "Volumeofferte aanvragen",
     ctaSpecSheet: "Technisch specificatieblad",
-    moqBadge: "MOQ 2.000 stuks",
+    moqBadge: "MOQ 500 stuks",
     learnMore: "Meer informatie",
     footerTagline:
-      "Private label- en OEM-levering van circulaire matrassen: uitvoeringen in staal en polyester plus een natuurlatex-uitvoering. Uitsluitend B2B, minimale bestelhoeveelheid 2.000 stuks. Geproduceerd in Nederland.",
+      "Private label- en OEM-levering van circulaire matrassen: uitvoeringen in staal en polyester plus een natuurlatex-uitvoering. Uitsluitend B2B, minimale bestelhoeveelheid 500 stuks. Geproduceerd in Nederland.",
     footerDisclaimer:
       "Specificaties zijn indicatief en worden per order bevestigd in de technische specificatie en offerte. Brandveiligheid wordt getest volgens de norm die per order is gespecificeerd.",
     crossSectionTitle: "Opbouw in dwarsdoorsnede",
@@ -66,7 +66,7 @@ const nl: Dictionary = {
     caption: "Niveaus van het private label-programma naar ordervolume",
     headers: ["", "Start", "Programma", "Raamovereenkomst"],
     rows: [
-      ["Volume", "2.000–4.999 stuks", "5.000–19.999 stuks", "20.000+ stuks / jaar (afroepen)"],
+      ["Volume", "500–4.999 stuks", "5.000–19.999 stuks", "20.000+ stuks / jaar (afroepen)"],
       ["Merklabels, hangtags & verpakkingsprint", "Inbegrepen", "Inbegrepen", "Inbegrepen"],
       ["Tijkstof", "Samengesteld assortiment, uw kleur & label", "Stofkeuze op maat", "Volledig maatwerk / samen ontwikkeld"],
       ["Stevigheid & zonering", "Standaard comfortprofielen", "Zonering op maat per model", "Engineering van meermodellenlijnen"],
@@ -78,7 +78,7 @@ const nl: Dictionary = {
   },
   cta: {
     title: "Klaar om uw circulaire private label-lijn te specificeren?",
-    body: "Stuur uw volume, doelmarkt en brandveiligheidsnorm. Wij reageren met een technische specificatie en volumeofferte. Minimale bestelhoeveelheid 2.000 stuks.",
+    body: "Stuur uw volume, doelmarkt en brandveiligheidsnorm. Wij reageren met een technische specificatie en volumeofferte. Minimale bestelhoeveelheid 500 stuks.",
   },
   industriesTitle: "Voor wie wij leveren",
   industryCards: [
@@ -91,13 +91,13 @@ const nl: Dictionary = {
     home: {
       metaTitle: "Circulaire matrassen, private label | CircularMattresses.com",
       metaDescription:
-        "B2B private label & OEM: circulaire matrassen van staal en polyester, 0% PU-schuim, 0% permanente lijm, click-unclick. ESPR- & DPP-ready. MOQ 2.000 stuks.",
+        "B2B private label & OEM: circulaire matrassen van staal en polyester, 0% PU-schuim, 0% permanente lijm, click-unclick. ESPR- & DPP-ready. MOQ 500 stuks.",
       breadcrumb: "Home",
       h1: "Circulaire private label-matrassen voor volume-inkopers",
       lead:
-        "Een circulaire range op een gezoneerde stalen pocketveringkern: twee uitvoeringen uitsluitend van staal en polyester, zonder PU-schuim en zonder permanente lijm, plus een uitvoering met natuurlatex. Lagen klikken in elkaar en aan het einde van de levensduur weer los. Geleverd onder uw merk, vanaf 2.000 stuks.",
+        "Een circulaire range op een gezoneerde stalen pocketveringkern: twee uitvoeringen uitsluitend van staal en polyester, zonder PU-schuim en zonder permanente lijm, plus een uitvoering met natuurlatex. Lagen klikken in elkaar en aan het einde van de levensduur weer los. Geleverd onder uw merk, vanaf 500 stuks.",
       facts: [
-        { label: "Minimale bestelling", value: "2.000 stuks" },
+        { label: "Minimale bestelling", value: "500 stuks" },
         { label: "Materialen", value: "Staal + polyester (latexuitvoering optioneel)" },
         { label: "PU-schuim / permanente lijm", value: "0% / 0%" },
         { label: "Verbinding", value: "Omkeerbaar click-unclick" },
@@ -122,7 +122,7 @@ const nl: Dictionary = {
           ],
           bullets: [
             "Uitsluitend private label en OEM — geen verkoop aan consumenten",
-            "Minimale bestelhoeveelheid (MOQ) 2.000 stuks per order",
+            "Minimale bestelhoeveelheid (MOQ) 500 stuks per order",
             "Technische specificatie en materiaaldata per order geleverd",
           ],
         },
@@ -140,7 +140,7 @@ const nl: Dictionary = {
         },
       ],
       faq: [
-        { q: "Wat is de minimale bestelhoeveelheid?", a: "2.000 stuks per order. Wij verkopen geen losse stuks en niet aan consumenten." },
+        { q: "Wat is de minimale bestelhoeveelheid?", a: "500 stuks per order. Wij verkopen geen losse stuks en niet aan consumenten." },
         { q: "Bevat de matras PU-schuim of lijm?", a: "De twee uitvoeringen van staal en polyester bevatten 0% polyurethaanschuim en 0% permanente lijm; hun lagen zijn verbonden met omkeerbare click-unclick-verbindingen. De latexuitvoering heeft daarnaast een comfortlaag van natuurlatex; de volledige samenstelling staat in het technische specificatieblad." },
         { q: "Van welke materialen is de matras gemaakt?", a: "Stalen pocketveren en polyester comfort-, 3D-brei-, basis- en tijklagen. De latexuitvoering heeft daarnaast een comfortlaag van natuurlatex." },
         { q: "Kan de matras ons eigen merk dragen?", a: "Ja. Het product wordt ongebrand geleverd en afgewerkt met uw labels, tijk, verpakking en modelnamen." },
@@ -216,15 +216,15 @@ const nl: Dictionary = {
       ],
     },
     privateLabel: {
-      metaTitle: "Private label circulaire matrassen — OEM, MOQ 2.000 stuks",
+      metaTitle: "Private label circulaire matrassen — OEM, MOQ 500 stuks",
       metaDescription:
-        "Zo werkt ons private label-programma: tijk, labels, zones, maten, verpakking en brandnormen op maat, op een circulaire opbouw van staal en polyester. MOQ 2.000.",
+        "Zo werkt ons private label-programma: tijk, labels, zones, maten, verpakking en brandnormen op maat, op een circulaire opbouw van staal en polyester. MOQ 500.",
       breadcrumb: "Private label",
-      h1: "Private label-programma (MOQ 2.000+)",
+      h1: "Private label-programma (MOQ 500+)",
       lead:
         "Lanceer een circulaire matrassenlijn onder uw eigen merk zonder de constructie zelf te ontwikkelen. U bepaalt merk, markt en comfort; wij engineeren en produceren de circulaire opbouw.",
       facts: [
-        { label: "Minimale bestelling", value: "2.000 stuks per order" },
+        { label: "Minimale bestelling", value: "500 stuks per order" },
         { label: "Aanpasbaar", value: "Tijk, labels, zones, maten, verpakking" },
         { label: "Brandveiligheidsnorm", value: "Per doelmarkt" },
         { label: "Geleverde data", value: "Stuklijst & recyclinginstructies" },
@@ -255,7 +255,7 @@ const nl: Dictionary = {
         },
       ],
       faq: [
-        { q: "Kan de MOQ van 2.000 stuks over meerdere maten worden verdeeld?", a: "Ja, een order kan meerdere maten binnen één constructie combineren. De verdeelregels worden in de offerte bevestigd." },
+        { q: "Kan de MOQ van 500 stuks over meerdere maten worden verdeeld?", a: "Ja, een order kan meerdere maten binnen één constructie combineren. De verdeelregels worden in de offerte bevestigd." },
         { q: "Zien onze klanten uw merk?", a: "Nee. Het product wordt volledig ongebrand geleverd en uitsluitend met uw merk afgewerkt." },
         { q: "Zijn de modelnamen en ontwerpen van ons?", a: "Uw merkuitingen, namen en tijkontwerpen blijven van u. De onderliggende circulaire constructie wordt geleverd onder de leveringsovereenkomst." },
         { q: "Kunnen we samples bestellen voordat we ons committeren?", a: "Ja. Prototypes in uw configuratie maken deel uit van het programma, vóór de serieproductie." },
@@ -265,13 +265,13 @@ const nl: Dictionary = {
     hospitality: {
       metaTitle: "Circulaire hotelmatrassen — volumelevering hospitality",
       metaDescription:
-        "Circulaire matrassen in volume voor hotelgroepen en projectinkopers: staal & polyester, 0% PU-schuim, afneembare wasbare tijk, projectbrandnormen, MOQ 2.000.",
+        "Circulaire matrassen in volume voor hotelgroepen en projectinkopers: staal & polyester, 0% PU-schuim, afneembare wasbare tijk, projectbrandnormen, MOQ 500.",
       breadcrumb: "Hospitality",
       h1: "Volumelevering voor hospitality & projectinrichting",
       lead:
         "Circulaire matrassen voor hotelgroepen, serviced apartments en projectinrichting: onderhoudbaar tijdens gebruik, scheidbaar aan het einde van de levensduur en gespecificeerd volgens brandveiligheidsnormen voor projectgebruik.",
       facts: [
-        { label: "Minimale bestelling", value: "2.000 stuks" },
+        { label: "Minimale bestelling", value: "500 stuks" },
         { label: "Brandveiligheidsnormen projectgebruik", value: "EN 597-1/-2, BS 7177 (per order)" },
         { label: "Tijk", value: "Afneembaar; opties met wasbare toptijk" },
         { label: "Einde levensduur", value: "Losklikken → staal- + polyesterstromen" },
@@ -296,7 +296,7 @@ const nl: Dictionary = {
         },
       ],
       faq: [
-        { q: "Kunt u gefaseerd leveren voor een renovatieprogramma?", a: "Ja. Raamorders ondersteunen geplande afroepen; het minimum van 2.000 stuks geldt per order of raamovereenkomst, zoals vastgelegd in de offerte." },
+        { q: "Kunt u gefaseerd leveren voor een renovatieprogramma?", a: "Ja. Raamorders ondersteunen geplande afroepen; het minimum van 500 stuks geldt per order of raamovereenkomst, zoals vastgelegd in de offerte." },
         { q: "Welke brandveiligheidsnorm geldt voor hotels?", a: "Dat hangt af van het land. In het VK BS 7177, met de risicocategorie bepaald door de locatie; in de EU doorgaans EN 597-1/-2 plus nationale regels. Wij testen volgens de norm die u specificeert." },
         { q: "Is de matras compatibel met onze bestaande bedbodems?", a: "Afmetingen en hoogtes worden per order geconfigureerd zodat ze passen op uw bodems en toppers." },
         { q: "Wat gebeurt er met de matrassen aan het einde van de levensduur?", a: "Ze zijn ontworpen om los te klikken en te scheiden in staal en polyester. Logistiek voor terugname aan het einde van de levensduur kan per contract worden besproken." },
@@ -305,13 +305,13 @@ const nl: Dictionary = {
     retail: {
       metaTitle: "Private label circulaire matrassenlijn voor retail & beddenmerken",
       metaDescription:
-        "Circulaire matrassenlijn onder eigen merk: staal & polyester, 0% PU-schuim, 0% lijm, click-unclick. Private label vanaf 2.000 stuks, ESPR- & DPP-ready data.",
+        "Circulaire matrassenlijn onder eigen merk: staal & polyester, 0% PU-schuim, 0% lijm, click-unclick. Private label vanaf 500 stuks, ESPR- & DPP-ready data.",
       breadcrumb: "Retailmerken",
       h1: "Retail- & beddenmerken die circulaire lijnen lanceren",
       lead:
         "Voeg een geloofwaardige circulaire matras toe aan uw assortiment, met een constructie die controleerbaar is op materiaalsamenstelling — staal en polyester, geen schuim, geen lijm — en een datapakket ter onderbouwing van uw productclaims.",
       facts: [
-        { label: "Minimale bestelling", value: "2.000 stuks" },
+        { label: "Minimale bestelling", value: "500 stuks" },
         { label: "Merk", value: "Uitsluitend het uwe (volledig ongebrande levering)" },
         { label: "Onderbouwing claims", value: "Stuklijst per model" },
         { label: "Assortiment", value: "Van één model tot lijnen met meerdere modellen" },
@@ -336,7 +336,7 @@ const nl: Dictionary = {
         },
       ],
       faq: [
-        { q: "Kunnen we de matras onder ons merk online rechtstreeks aan consumenten verkopen?", a: "Ja, uw merk kan aan consumenten verkopen. Wij leveren aan u uitsluitend in volume (B2B, vanaf 2.000 stuks)." },
+        { q: "Kunnen we de matras onder ons merk online rechtstreeks aan consumenten verkopen?", a: "Ja, uw merk kan aan consumenten verkopen. Wij leveren aan u uitsluitend in volume (B2B, vanaf 500 stuks)." },
         { q: "Kan de matras opgerold worden verpakt voor e-commerce?", a: "Het verpakkingsformaat hangt af van de definitieve opbouw en wordt bevestigd in de technische specificatie." },
         { q: "Welke documentatie ontvangen we voor marketingclaims?", a: "Een stuklijst per model en, afhankelijk van het niveau, recyclinginstructies en gestructureerde data die geschikt is voor een Digitaal Productpaspoort." },
         { q: "Kunnen we meerdere comfortniveaus aanbieden?", a: "Ja. Stevigheidsniveaus worden gerealiseerd via zonering van de veren en de opbouw van de polyester comfortlaag." },
@@ -404,21 +404,21 @@ const nl: Dictionary = {
     logistics: LOGISTICS["nl-nl"],
     about: ABOUT["nl-nl"],
     rfq: {
-      metaTitle: "Volumeofferte aanvragen — circulaire private label (MOQ 2.000)",
+      metaTitle: "Volumeofferte aanvragen — circulaire private label (MOQ 500)",
       metaDescription:
-        "Vraag een volumeofferte of technisch specificatieblad aan voor circulaire private label-matrassen. Uitsluitend B2B, minimale bestelling 2.000 stuks.",
+        "Vraag een volumeofferte of technisch specificatieblad aan voor circulaire private label-matrassen. Uitsluitend B2B, minimale bestelling 500 stuks.",
       breadcrumb: "Offerte aanvragen",
       h1: "Vraag een volumeofferte of technisch specificatieblad aan",
       lead:
-        "Laat ons uw volume, doelmarkt en brandveiligheidsnorm weten. Wij antwoorden met een technische specificatie en offerte. Uitsluitend B2B — minimale bestelling 2.000 stuks.",
+        "Laat ons uw volume, doelmarkt en brandveiligheidsnorm weten. Wij antwoorden met een technische specificatie en offerte. Uitsluitend B2B — minimale bestelling 500 stuks.",
       facts: [
-        { label: "Minimale bestelling", value: "2.000 stuks" },
+        { label: "Minimale bestelling", value: "500 stuks" },
         { label: "Wie kan aanvragen", value: "Uitsluitend bedrijven" },
         { label: "U ontvangt", value: "Specificatieblad + offerte" },
       ],
       sections: [],
       faq: [
-        { q: "Kunnen we minder dan 2.000 stuks bestellen?", a: "Nee. De minimale bestelhoeveelheid is 2.000 stuks per order." },
+        { q: "Kunnen we minder dan 500 stuks bestellen?", a: "Nee. De minimale bestelhoeveelheid is 500 stuks per order." },
         { q: "Welke informatie versnelt de offerte?", a: "Volume per maat, doelmarkt(en), vereiste brandveiligheidsnorm, comfortprofiel en voorkeur voor verpakking." },
       ],
     },
@@ -444,8 +444,8 @@ const nl: Dictionary = {
       { value: "other", label: "Anders" },
     ],
     volume: "Geschat ordervolume (stuks)",
-    volumeHint: "Minimale bestelhoeveelheid: 2.000 stuks.",
-    volumeError: "De minimale bestelhoeveelheid is 2.000 stuks.",
+    volumeHint: "Minimale bestelhoeveelheid: 500 stuks.",
+    volumeError: "De minimale bestelhoeveelheid is 500 stuks.",
     market: "Doelmarkt",
     markets: [
       { value: "eu", label: "Europese Unie" },
