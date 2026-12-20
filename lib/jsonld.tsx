@@ -77,7 +77,8 @@ export function productLd(locale: Locale, name: string, description: string): Th
     countryOfAssembly: "NL",
     inLanguage: hreflang[locale],
     additionalProperty: [
-      prop("Minimum order quantity", SPECS.moq, "units"),
+      prop("Minimum order quantity (our Loop label)", SPECS.moq, "units"),
+      prop("Minimum order quantity (private label)", SPECS.privateLabelMoq, "units"),
       prop("Polyurethane foam content", SPECS.puFoamPercent, "percent"),
       prop("Permanent adhesive content", SPECS.permanentAdhesivePercent, "percent"),
       prop("Layer bonding", SPECS.bonding),
@@ -148,6 +149,7 @@ export function breadcrumbLd(locale: Locale, trail: { name: string; path: string
 
 /** Private label tiers expressed as data for the OfferCatalog. Keep aligned with the tiers table copy. */
 export const TIER_RANGES = [
+  { key: "loop", minValue: 20, maxValue: 499 },
   { key: "launch", minValue: 500, maxValue: 4999 },
   { key: "programme", minValue: 5000, maxValue: 19999 },
   { key: "framework", minValue: 20000 },

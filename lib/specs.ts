@@ -3,7 +3,10 @@
  * Change a value here → update public/llms.txt as well.
  */
 export const SPECS = {
-  moq: 500,
+  /** Minimum order: our own Loop label. */
+  moq: 20,
+  /** Private label (customer brand, labels, packaging) starts here. */
+  privateLabelMoq: 500,
   materials: ["Steel (pocket springs)", "Polyester (comfort, 3D-knit and ticking layers)"],
   puFoamPercent: 0,
   permanentAdhesivePercent: 0,
@@ -14,8 +17,8 @@ export const SPECS = {
 } as const;
 
 export const MOQ_FORMATTED: Record<string, string> = {
-  en: "500",
-  "de-de": "500",
-  "fr-fr": "500",
-  "nl-nl": "500",
+  en: "20",
+  "de-de": "20",
+  "fr-fr": "20",
+  "nl-nl": "20",
 };

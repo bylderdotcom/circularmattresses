@@ -1,3 +1,4 @@
+import { SPECS } from "@/lib/specs";
 import nodemailer from "nodemailer";
 
 export type Rfq = {
@@ -32,7 +33,8 @@ export async function sendRfqMail(rfq: Rfq): Promise<void> {
 
   const volume = rfq.volume.toLocaleString("en-US");
   const kind = rfq.requestType === "spec-sheet" ? "Spec sheet request" : "Bulk quote request";
-  const subject = oneLine(`[RFQ] ${kind}: ${rfq.company} (${volume} units, ${rfq.market.toUpperCase()})`).slice(0, 200);
+  const label = rfq.volume >= SPECS.privateLabelMoq ? "private label" : "Loop label";
+  const subject = oneLine(`[RFQ] ${kind}: ${rfq.company} (${volume} units, ${label}, ${rfq.market.toUpperCase()})`).slice(0, 200);
   const rows = LABELS.map(([k, label]) => [label, String(rfq[k] ?? "") || "—"] as const);
 
   await transport.sendMail({
