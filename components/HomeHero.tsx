@@ -1,17 +1,18 @@
 import Image from "next/image";
 import type { Locale } from "@/lib/i18n";
 import type { Dictionary, PageCopy } from "@/content/types";
-import { MEDIA, MEDIA_ALT } from "@/lib/media";
+import { MEDIA_ALT } from "@/lib/media";
 import { KeyFacts } from "./KeyFacts";
 import { Ctas } from "./PageHero";
+import { HeroVideo } from "./HeroVideo";
 
 export function HomeHero({ locale, dict, page }: { locale: Locale; dict: Dictionary; page: PageCopy }) {
-  const m = MEDIA.heroBedroom;
   return (
     <header className="relative isolate overflow-hidden">
       {/* Mobile: image on top. Desktop: full-bleed image behind a soft cream fade. */}
       <div className="relative aspect-[4/3] md:absolute md:inset-0 md:-z-10 md:aspect-auto">
-        <Image src={m.src} alt={MEDIA_ALT[locale].heroBedroom} fill priority sizes="100vw" className="object-cover object-[70%_50%]" />
+        <Image src="/images/mood/hero-video-poster.jpg" alt={MEDIA_ALT[locale].heroBedroom} fill priority sizes="100vw" className="object-cover object-[70%_50%]" />
+        <HeroVideo />
         <div className="absolute inset-0 hidden bg-gradient-to-r from-cream via-cream/85 to-cream/0 md:block lg:via-cream/75" />
         <div className="absolute inset-x-0 bottom-0 h-24 bg-gradient-to-t from-cream to-transparent md:hidden" />
       </div>
