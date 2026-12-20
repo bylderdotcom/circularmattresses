@@ -28,6 +28,7 @@ export function SiteFooter({ locale, dict }: { locale: Locale; dict: Dictionary 
     [routes.hospitality, n.hospitality],
     [routes.retail, n.retail],
     [routes.logistics, n.logistics],
+    [routes.about, n.about],
     [routes.espr, n.espr],
     [routes.rfq, n.rfq],
   ];
@@ -59,7 +60,9 @@ export function SiteFooter({ locale, dict }: { locale: Locale; dict: Dictionary 
           <p className="mt-2 font-semibold text-ink">{COMPANY.legalName}</p>
           <p className="text-muted">{COMPANY.street}<br />{COMPANY.postalCode} {COMPANY.city}<br />{COMPANY_TEXT[locale].country}</p>
           <p className="mt-3 text-muted">{COMPANY_TEXT[locale].kvk} {COMPANY.kvk}<br />{COMPANY_TEXT[locale].vat} {COMPANY.vatId}</p>
-          <p className="mt-3"><span className="text-muted">{COMPANY_LABEL[locale].contact}: </span><Link href={localePath(locale, routes.rfq)} className="font-semibold text-moss underline-offset-4 hover:underline">{n.rfq}</Link></p>
+          <p className="mt-3 text-muted">{COMPANY_LABEL[locale].contact}</p>
+          <p><a href={`mailto:${COMPANY.email}`} className="font-semibold text-moss underline-offset-4 hover:underline">{COMPANY.email}</a></p>
+          <p><a href={COMPANY.whatsappUrl} rel="noopener" className="font-semibold text-moss underline-offset-4 hover:underline">WhatsApp {COMPANY.whatsappDisplay}</a></p>
         </address>
         <ul className="grid h-fit grid-cols-1 gap-2 text-sm sm:grid-cols-2 md:grid-cols-1">
           {links.map(([href, label]) => (

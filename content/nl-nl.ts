@@ -1,5 +1,6 @@
 import type { Dictionary } from "./types";
 import { LOGISTICS, LOGISTICS_NAV } from "./logistics";
+import { ABOUT, ABOUT_NAV } from "./about";
 
 const nl: Dictionary = {
   nav: {
@@ -11,6 +12,7 @@ const nl: Dictionary = {
     retail: "Retailmerken",
     espr: "EU ESPR & DPP",
     logistics: LOGISTICS_NAV["nl-nl"],
+    about: ABOUT_NAV["nl-nl"],
     rfq: "Offerte aanvragen",
     menu: "Menu",
     language: "Taal",
@@ -400,6 +402,7 @@ const nl: Dictionary = {
       ],
     },
     logistics: LOGISTICS["nl-nl"],
+    about: ABOUT["nl-nl"],
     rfq: {
       metaTitle: "Volumeofferte aanvragen — circulaire private label (MOQ 2.000)",
       metaDescription:

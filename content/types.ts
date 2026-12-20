@@ -25,6 +25,7 @@ export type Dictionary = {
     retail: string;
     espr: string;
     logistics: string;
+    about: string;
     rfq: string;
     menu: string;
     language: string;
@@ -71,6 +72,7 @@ export type Dictionary = {
     retail: PageCopy;
     espr: PageCopy;
     logistics: PageCopy;
+    about: PageCopy;
     rfq: PageCopy;
   };
   form: {

@@ -9,6 +9,10 @@ export const COMPANY = {
   postalCode: "3291 BB",
   city: "Strijen",
   countryCode: "NL",
+  email: "hello@circularmattresses.com",
+  /** WhatsApp only (no voice calls). */
+  whatsappDisplay: "+31 6 3911 6037",
+  whatsappUrl: "https://wa.me/31639116037",
 } as const;
 
 export const COMPANY_TEXT: Record<Locale, { operatedBy: string; country: string; kvk: string; vat: string }> = {

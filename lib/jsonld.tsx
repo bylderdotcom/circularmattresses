@@ -49,6 +49,7 @@ export function organizationLd(locale: Locale, description: string): Thing {
       "@type": "ContactPoint",
       contactType: "sales",
       url: absoluteUrl(locale, routes.rfq),
+      email: COMPANY.email,
       availableLanguage: ["English", "German", "French", "Dutch"],
     },
     hasOfferCatalog: { "@id": `${SITE_URL}/#private-label-catalog` },

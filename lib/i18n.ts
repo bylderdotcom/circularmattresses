@@ -33,6 +33,7 @@ export const routes = {
   retail: "/industries/retail-brands/",
   espr: "/eu-espr-compliance/",
   logistics: "/logistics/",
+  about: "/about/",
   rfq: "/request-quote/",
 } as const;
 export type RouteKey = keyof typeof routes;

@@ -1,5 +1,6 @@
 import type { Dictionary } from "./types";
 import { LOGISTICS, LOGISTICS_NAV } from "./logistics";
+import { ABOUT, ABOUT_NAV } from "./about";
 
 const fr: Dictionary = {
   nav: {
@@ -11,6 +12,7 @@ const fr: Dictionary = {
     retail: "Marques de distribution",
     espr: "ESPR & DPP (UE)",
     logistics: LOGISTICS_NAV["fr-fr"],
+    about: ABOUT_NAV["fr-fr"],
     rfq: "Demander un devis",
     menu: "Menu",
     language: "Langue",
@@ -400,6 +402,7 @@ const fr: Dictionary = {
       ],
     },
     logistics: LOGISTICS["fr-fr"],
+    about: ABOUT["fr-fr"],
     rfq: {
       metaTitle: "Devis volume — Matelas circulaires en marque blanche (MOQ 2 000)",
       metaDescription:

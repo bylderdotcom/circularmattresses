@@ -1,5 +1,6 @@
 import type { Dictionary } from "./types";
 import { LOGISTICS, LOGISTICS_NAV } from "./logistics";
+import { ABOUT, ABOUT_NAV } from "./about";
 
 const en: Dictionary = {
   nav: {
@@ -11,6 +12,7 @@ const en: Dictionary = {
     retail: "Retail Brands",
     espr: "EU ESPR & DPP",
     logistics: LOGISTICS_NAV["en"],
+    about: ABOUT_NAV["en"],
     rfq: "Request Quote",
     menu: "Menu",
     language: "Language",
@@ -400,6 +402,7 @@ const en: Dictionary = {
       ],
     },
     logistics: LOGISTICS["en"],
+    about: ABOUT["en"],
     rfq: {
       metaTitle: "Request a Bulk Quote — Circular Private Label Mattresses (MOQ 2,000)",
       metaDescription:
