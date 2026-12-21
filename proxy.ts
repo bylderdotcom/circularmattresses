@@ -15,7 +15,7 @@ export function proxy(request: NextRequest) {
     return NextResponse.redirect(url, 308);
   }
 
-  if (PREFIXED.includes(first)) return NextResponse.next();
+  if (PREFIXED.includes(first) || first === "werkplek") return NextResponse.next();
 
   const url = request.nextUrl.clone();
   url.pathname = `/en${pathname}`;
