@@ -7,6 +7,8 @@ export const SPECS = {
   moq: 20,
   /** Private label (customer brand, labels, packaging) starts here. */
   privateLabelMoq: 500,
+  /** Production lead time after order confirmation, "typically about", varies by season (see content/logistics.ts). */
+  leadTimeWeeks: 8,
   materials: ["Steel (pocket springs)", "Polyester (comfort, 3D-knit and ticking layers)"],
   puFoamPercent: 0,
   permanentAdhesivePercent: 0,
