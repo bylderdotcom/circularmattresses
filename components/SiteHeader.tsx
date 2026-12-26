@@ -3,6 +3,7 @@ import Link from "next/link";
 import { localePath, routes, type Locale } from "@/lib/i18n";
 import type { Dictionary } from "@/content/types";
 import { LocaleSwitcher } from "./LocaleSwitcher";
+import { landingSwitchMap } from "@/lib/landing";
 
 export function SiteHeader({ locale, dict }: { locale: Locale; dict: Dictionary }) {
   const n = dict.nav;
@@ -27,7 +28,7 @@ export function SiteHeader({ locale, dict }: { locale: Locale; dict: Dictionary 
           ))}
         </nav>
         <div className="flex items-center gap-3">
-          <LocaleSwitcher current={locale} label={n.language} compact />
+          <LocaleSwitcher current={locale} label={n.language} compact landings={landingSwitchMap()} />
           <Link href={localePath(locale, routes.rfq)} className="btn btn-primary hidden whitespace-nowrap !px-4 !py-2 text-sm sm:inline-flex">{n.rfq}</Link>
           <details className="relative xl:hidden">
             <summary className="cursor-pointer list-none rounded-full border border-line bg-white px-4 py-2 text-sm font-semibold">{n.menu}</summary>

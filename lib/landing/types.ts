@@ -39,6 +39,8 @@ export type Landing = {
   sections: LandingSection[];
   /** Show the range table (names/materials from lib/range.ts) after this section id. */
   rangeAfter?: string;
+  /** Show the order-tier table (from the locale dictionary) after this section id. */
+  tiersAfter?: string;
   faq: Faq[];
   sourcesTitle?: string;
   sources?: { label: string; href: string; note?: string }[];

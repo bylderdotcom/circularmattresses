@@ -12,6 +12,7 @@ import { PageHero, Ctas } from "@/components/PageHero";
 import { FaqList } from "@/components/FaqList";
 import { Figure } from "@/components/Figure";
 import { RichText, plain } from "@/components/RichText";
+import { TiersTable } from "@/components/Tables";
 
 type Params = { params: Promise<{ locale: string; slug: string }> };
 
@@ -139,6 +140,7 @@ export default async function LandingPage({ params }: Params) {
     );
     if (m) flip = !flip;
     if (l.rangeAfter === s.id) blocks.push(<RangeOverview key="range" locale={locale} />);
+    if (l.tiersAfter === s.id) blocks.push(<TiersTable key="tiers" dict={dict} />);
   }
 
   return (
