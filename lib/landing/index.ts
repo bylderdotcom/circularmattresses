@@ -10,12 +10,15 @@ import { plEn } from "./pl-en";
 import { plFr } from "./pl-fr";
 import { deObjektmatratzen } from "./de-objektmatratzen";
 import { frHotellerie } from "./fr-hotellerie";
+import { guideNl } from "./guide-nl";
+import { guideEn } from "./guide-en";
 
 /** All landing pages. Order = order in footer/related lists. */
 export const LANDINGS: Landing[] = [
   nlZakelijkeMatrassen, nlHotelmatrassen, nlVakantiepark, nlArbeidsmigranten,
   plNl, plDe, plEn, plFr,
   deObjektmatratzen, frHotellerie,
+  guideNl, guideEn,
 ];
 
 export const landingPath = (l: Landing) => `/${l.slug}/`;
