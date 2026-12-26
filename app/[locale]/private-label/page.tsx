@@ -7,6 +7,7 @@ import { Sections } from "@/components/Sections";
 import { RangeSection } from "@/components/RangeSection";
 import { FaqList } from "@/components/FaqList";
 import { CtaBand } from "@/components/CtaBand";
+import { LandingLinks } from "@/components/LandingLinks";
 import { CapacityRunway } from "@/components/CapacityRunway";
 import { ComparisonTable, TiersTable } from "@/components/Tables";
 
@@ -28,6 +29,7 @@ export default async function Page({ params }: LocaleParams) {
       <ComparisonTable dict={dict} />
       <CapacityRunway locale={locale} />
       <FaqList title={dict.common.faqTitle} items={p.faq} />
+      <LandingLinks locale={locale} />
       <CtaBand locale={locale} dict={dict} />
     </>
   );

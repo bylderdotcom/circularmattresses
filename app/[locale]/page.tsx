@@ -10,6 +10,7 @@ import { CrossSection } from "@/components/CrossSection";
 import { RangeSection } from "@/components/RangeSection";
 import { FaqList } from "@/components/FaqList";
 import { CtaBand } from "@/components/CtaBand";
+import { LandingLinks } from "@/components/LandingLinks";
 import { CapacityRunway } from "@/components/CapacityRunway";
 
 export const generateMetadata = metadataFor("home");
@@ -40,6 +41,7 @@ export default async function HomePage({ params }: LocaleParams) {
       </section>
       <CapacityRunway locale={locale} />
       <FaqList title={dict.common.faqTitle} items={p.faq} />
+      <LandingLinks locale={locale} />
       <CtaBand locale={locale} dict={dict} />
     </>
   );

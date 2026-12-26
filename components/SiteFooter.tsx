@@ -4,6 +4,7 @@ import { localePath, routes, type Locale } from "@/lib/i18n";
 import type { Dictionary } from "@/content/types";
 import { COMPANY, COMPANY_TEXT } from "@/lib/company";
 import { TRUST } from "@/lib/trust";
+import { landingPath, landingsFor } from "@/lib/landing";
 
 const COMPANY_LABEL: Record<Locale, { title: string; contact: string }> = {
   en: { title: "Dutch company", contact: "Contact" },
@@ -68,6 +69,9 @@ export function SiteFooter({ locale, dict }: { locale: Locale; dict: Dictionary 
         <ul className="grid h-fit grid-cols-1 gap-2 text-sm sm:grid-cols-2 md:grid-cols-1">
           {links.map(([href, label]) => (
             <li key={href}><Link href={localePath(locale, href)} className="text-muted hover:text-ink">{label}</Link></li>
+          ))}
+          {landingsFor(locale).map((l) => (
+            <li key={l.key}><Link href={localePath(locale, landingPath(l))} className="text-muted hover:text-ink">{l.breadcrumb}</Link></li>
           ))}
         </ul>
       </div>

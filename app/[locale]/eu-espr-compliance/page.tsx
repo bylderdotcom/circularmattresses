@@ -6,6 +6,7 @@ import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { Sections } from "@/components/Sections";
 import { FaqList } from "@/components/FaqList";
 import { CtaBand } from "@/components/CtaBand";
+import { LandingLinks } from "@/components/LandingLinks";
 import { ComparisonTable } from "@/components/Tables";
 
 export const generateMetadata = metadataFor("espr");
@@ -23,6 +24,7 @@ export default async function Page({ params }: LocaleParams) {
       <Sections sections={p.sections} locale={locale} media={{ design: "layers" }} />
       <ComparisonTable dict={dict} />
       <FaqList title={dict.common.faqTitle} items={p.faq} />
+      <LandingLinks locale={locale} />
       <CtaBand locale={locale} dict={dict} />
     </>
   );
