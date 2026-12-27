@@ -6,7 +6,8 @@ import type { Drafts, Lang, Lead, Msg, Track } from "./types";
 export function agentAuthorized(headers: Headers): boolean {
   const token = process.env.WERKPLEK_AGENT_TOKEN ?? "";
   const auth = headers.get("authorization") ?? "";
-  const given = headers.get("x-werkplek-token") ?? (auth.startsWith("Bearer ") ? auth.slice(7) : "");
+  const raw = headers.get("x-werkplek-token") ?? auth;
+  const given = raw.replace(/^\s*(Bearer|Token)\s+/i, "");
   if (token.length < 32 || !given) return false;
   const a = Buffer.from(given.trim());
   const b = Buffer.from(token);
