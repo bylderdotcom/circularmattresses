@@ -2,11 +2,13 @@ import "server-only";
 import { timingSafeEqual } from "node:crypto";
 import type { Drafts, Lang, Lead, Msg, Track } from "./types";
 
-/** Bearer token for the outreach agent (env WERKPLEK_AGENT_TOKEN, at least 32 characters). */
-export function agentAuthorized(header: string | null): boolean {
+/** Token for the outreach agent (env WERKPLEK_AGENT_TOKEN, at least 32 characters), sent as x-werkplek-token or Bearer. */
+export function agentAuthorized(headers: Headers): boolean {
   const token = process.env.WERKPLEK_AGENT_TOKEN ?? "";
-  if (token.length < 32 || !header?.startsWith("Bearer ")) return false;
-  const a = Buffer.from(header.slice(7).trim());
+  const auth = headers.get("authorization") ?? "";
+  const given = headers.get("x-werkplek-token") ?? (auth.startsWith("Bearer ") ? auth.slice(7) : "");
+  if (token.length < 32 || !given) return false;
+  const a = Buffer.from(given.trim());
   const b = Buffer.from(token);
   return a.length === b.length && timingSafeEqual(a, b);
 }

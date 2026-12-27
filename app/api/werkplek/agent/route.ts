@@ -11,7 +11,7 @@ const unauthorized = () => NextResponse.json({ error: "unauthorized" }, { status
 
 /** Known organisations (for de-duplication) and how many proposals still wait for review. */
 export async function GET(req: NextRequest) {
-  if (!agentAuthorized(req.headers.get("authorization"))) return unauthorized();
+  if (!agentAuthorized(req.headers)) return unauthorized();
   const data = await load();
   return NextResponse.json({
     pendingReview: data.leads.filter((l) => l.approved === false).length,
@@ -22,7 +22,7 @@ export async function GET(req: NextRequest) {
 
 /** Add proposals: { leads: [...] }. Each is checked; duplicates and invalid ones are returned as rejected. */
 export async function POST(req: NextRequest) {
-  if (!agentAuthorized(req.headers.get("authorization"))) return unauthorized();
+  if (!agentAuthorized(req.headers)) return unauthorized();
   let body: unknown;
   try { body = await req.json(); } catch { return NextResponse.json({ error: "invalid json" }, { status: 400 }); }
   const items = (body as { leads?: unknown[] })?.leads;
