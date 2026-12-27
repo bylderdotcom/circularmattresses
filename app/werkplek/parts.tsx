@@ -1,11 +1,11 @@
 import Link from "next/link";
 import type { Lead } from "@/lib/werkplek/types";
-import { STATUS_LABEL, STEP_LABEL } from "@/lib/werkplek/types";
+import { STATUS_LABEL, stepLabel } from "@/lib/werkplek/types";
 import { nice } from "@/lib/werkplek/dates";
 
 export const SEGMENT: Record<string, string> = {
   "boutique-hotel": "Hotel", hotelketen: "Hotelketen", vakantiepark: "Vakantiepark", glamping: "Glamping",
-  studentenhuisvesting: "Studentenhuisvesting", hostel: "Hostel", matrasmerk: "Matrassenmerk",
+  studentenhuisvesting: "Studentenhuisvesting", hostel: "Hostel", huisvester: "Huisvesting arbeidsmigranten", matrasmerk: "Matrassenmerk",
   retailer: "Winkel / webshop", contractinrichter: "Projectinrichter", bnb: "B&B", overig: "Overig",
 };
 
@@ -30,8 +30,8 @@ export function LeadRow({ l, action }: { l: Lead; action?: string }) {
           <span className="block font-semibold">{l.org}</span>
           <span className="block text-sm text-muted">{segmentLabel(l.segment)} · {l.city ? `${l.city}, ` : ""}{l.country}{l.nextDate ? ` · volgende stap ${nice(l.nextDate)}` : ""}</span>
         </span>
-        <StatusPill l={l} />
-        <span className="text-sm font-semibold text-moss">{action ?? STEP_LABEL[Math.min(l.step, 4)]} →</span>
+        {l.approved === false ? <span className="inline-block rounded-full bg-[#e3d9f2] px-2.5 py-0.5 text-xs font-semibold">Voorstel agent</span> : <StatusPill l={l} />}
+        <span className="text-sm font-semibold text-moss">{action ?? stepLabel(l, l.step)} →</span>
       </Link>
     </li>
   );

@@ -1,21 +1,58 @@
-import type { Lead } from "./types";
+import type { Lead, Msg } from "./types";
+import { channelOf } from "./types";
+export type { Msg };
 
 export const SENDER = "Karst";
-const SIG_NL = `${SENDER}\nCircularMattresses.com · Lunesta B.V.\nhello@circularmattresses.com · www.circularmattresses.com`;
+const SIG_NL = `${SENDER}\nCircularMattresses.com · Lunesta B.V. · KvK 98367250\nhello@circularmattresses.com · www.circularmattresses.com`;
 const SIG_EN = SIG_NL;
 
 const EPR_SEGMENTS = ["boutique-hotel", "bnb", "glamping", "vakantiepark", "hotelketen", "hostel", "studentenhuisvesting"];
 
-export interface Msg { subject: string; body: string }
 export interface MessageSet { mail1: Msg; linkedin: string; mail2: Msg; mail3: Msg }
 
 function specUrl(l: Lead) {
   return l.language === "nl" ? "https://www.circularmattresses.com/nl-nl/specifications/" : "https://www.circularmattresses.com/specifications/";
 }
 
+const OPT_OUT: Record<string, string> = {
+  nl: "Liever geen berichten meer van ons? Antwoord dan met 'afmelden'.",
+  en: "Prefer not to hear from us again? Just reply 'unsubscribe'.",
+  fr: "Vous ne souhaitez plus recevoir nos messages ? Répondez simplement « désinscription ».",
+  de: "Keine weiteren Nachrichten gewünscht? Antworten Sie einfach mit „Abmelden“.",
+};
+
+/** Every outreach mail ends with a simple way to opt out. */
+export function withOptOut(m: Msg, lang: string): Msg {
+  const line = OPT_OUT[lang] ?? OPT_OUT.en;
+  let body = m.body.trimEnd();
+  // Sender identification is always present (company name, KvK, contact).
+  if (!body.includes("KvK 98367250")) body = `${body}\n${SIG_NL.split("\n").slice(1).join("\n")}`;
+  return body.includes(line) ? { ...m, body } : { ...m, body: `${body}\n\n${line}` };
+}
+
+/** Messages for a lead: the agent's drafts where present, otherwise the standard texts. */
 export function messages(l: Lead): MessageSet {
+  const base = standardMessages(l);
+  const d = l.drafts ?? {};
+  const mail1 = d.mail1 ?? base.mail1;
+  const re = (m: Msg) => (d.mail1 ? { ...m, subject: `Re: ${mail1.subject}` } : m);
+  const set: MessageSet = {
+    mail1,
+    linkedin: (d.linkedin ?? base.linkedin).slice(0, 300),
+    mail2: d.mail2 ?? re(base.mail2),
+    mail3: d.mail3 ?? re(base.mail3),
+  };
+  if (channelOf(l) === "mail") {
+    set.mail1 = withOptOut(set.mail1, l.language);
+    set.mail2 = withOptOut(set.mail2, l.language);
+    set.mail3 = withOptOut(set.mail3, l.language);
+  }
+  return set;
+}
+
+function standardMessages(l: Lead): MessageSet {
   const first = l.contactName.trim().split(" ")[0];
-  if (l.language === "en") {
+  if (l.language !== "nl") {
     const hi = first ? `Hi ${first},` : "Hello,";
     const hook = l.hook ? `${l.hook}\n\n` : "";
     const offer =

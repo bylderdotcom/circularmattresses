@@ -62,6 +62,9 @@ export default async function Uitleg() {
         <p>Zoek op Google, bijv. <em>"boutique hotel Utrecht"</em>, <em>"vakantiepark Zeeland"</em> of <em>"studentenhuisvesting Groningen"</em>. Kies organisaties met minstens zo'n 20 bedden. Ga dan naar <Link className="underline" href="/werkplek/leads/#toevoegen">Alle organisaties → Nieuwe organisatie toevoegen</Link>.</p>
         <p>Schrijf bij <strong>Eerste zin</strong> iets echts wat je op hun website las, zoals: <em>"Ik las dat jullie dit voorjaar alle kamers vernieuwen."</em> Dat maakt het verschil tussen een spam-mail en een mail die gelezen wordt.</p>
         <p>Gebruik alleen algemene zakelijke adressen van de website (info@, sales@, inkoop@). Geen privé-adressen.</p>
+        <p><strong>De outreach-agent helpt hierbij.</strong> Elke maandag zoekt hij nieuwe organisaties en schrijft hij de berichten al. Je ziet ze op Vandaag onder <em>Voorstellen van de agent</em>. Open er een, controleer of het klopt, pas de tekst aan als dat nodig is en klik <strong>Goedkeuren</strong> of <strong>Afwijzen</strong>. De agent verstuurt zelf niets.</p>
+        <p><strong>Duitsland gaat anders.</strong> Daar mag je geen ongevraagde mail sturen, ook niet naar info@. Bij Duitse organisaties staat daarom een brief om te printen, een belscript en een LinkedIn-briefje. Mailen mag pas als iemand aan de telefoon of op LinkedIn om informatie vraagt.</p>
+        <p>Onder elke mail naar Nederland, België en Frankrijk staat automatisch een afmeldzin. Antwoordt iemand met &lsquo;afmelden&rsquo;, zet de status dan meteen op <strong>Geen interesse / afmelden</strong>. Die organisatie krijgt dan nooit meer iets.</p>
       </Step>
 
       <Step n={7} title="Dinsdag en donderdag: LinkedIn-post">

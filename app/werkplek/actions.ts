@@ -121,3 +121,38 @@ export async function togglePost(form: FormData) {
   });
   revalidatePath("/werkplek/posts/");
 }
+
+/** Review of a proposal from the outreach agent. */
+export async function reviewLead(form: FormData) {
+  const who = await requireSession();
+  const id = String(form.get("id"));
+  const ok = form.get("decision") === "ok";
+  await mutate((data) => {
+    const l = find(data.leads, id);
+    l.approved = true;
+    if (!ok) { l.status = "nee"; l.nextDate = null; }
+    log(l, who, ok ? "Voorstel goedgekeurd" : "Voorstel afgewezen");
+  });
+  revalidatePath("/werkplek", "layout");
+  if (!ok) redirect("/werkplek/");
+}
+
+/** Edit the agent's drafts before sending. */
+export async function saveDrafts(form: FormData) {
+  const who = await requireSession();
+  const id = String(form.get("id"));
+  const val = (k: string) => String(form.get(k) ?? "").trim();
+  await mutate((data) => {
+    const l = find(data.leads, id);
+    const d = (l.drafts ??= {});
+    for (const k of ["mail1", "mail2", "mail3"] as const) {
+      if (form.has(`${k}Subject`)) d[k] = { subject: val(`${k}Subject`), body: val(`${k}Body`) };
+    }
+    for (const k of ["linkedin", "letter", "callScript"] as const) {
+      if (form.has(k)) d[k] = val(k) || undefined;
+    }
+    if (form.has("address")) l.address = val("address");
+    log(l, who, "Concepten aangepast");
+  });
+  revalidatePath("/werkplek", "layout");
+}
