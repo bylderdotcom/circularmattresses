@@ -19,7 +19,8 @@ export default async function Vandaag() {
   const followUps = leads
     .filter((l) => l.step > 0 && l.step < 4 && ["bezig"].includes(l.status) && l.nextDate && l.nextDate <= t)
     .sort((a, b) => (a.nextDate! < b.nextDate! ? -1 : 1));
-  const fresh = leads.filter((l) => l.status === "nieuw" && l.step === 0).sort((a, b) => priority(a) - priority(b));
+  const proposals = leads.filter((l) => l.approved === false);
+  const fresh = leads.filter((l) => l.status === "nieuw" && l.step === 0 && l.approved !== false).sort((a, b) => priority(a) - priority(b));
   const sentToday = leads.filter((l) => l.history.some((h) => h.d === t && h.t.startsWith("Eerste mail verstuurd"))).length;
   const newToday = fresh.slice(0, Math.max(0, NEW_PER_DAY - sentToday));
 
@@ -30,7 +31,7 @@ export default async function Vandaag() {
   const newReplies = thisWeek((x) => x.startsWith("Status: reactie") || x.startsWith("Status: gesprek"));
   const requests = thisWeek((x) => x.startsWith("Status: aanvraag"));
   const pct = Math.min(100, Math.round((firstMails / WEEK_GOAL) * 100));
-  const allDone = replies.length === 0 && followUps.length === 0 && newToday.length === 0;
+  const allDone = replies.length === 0 && followUps.length === 0 && newToday.length === 0 && proposals.length === 0;
 
   const report = `Weekverslag outreach (week van ${nice(ws)})
 - Nieuwe organisaties gemaild: ${firstMails} (doel ${WEEK_GOAL})
@@ -69,8 +70,14 @@ Groet, ${who}`;
         </Section>
       )}
 
+      {proposals.length > 0 && (
+        <Section title={`Voorstellen van de agent (${proposals.length})`} hint="De outreach-agent heeft deze organisaties gevonden en de berichten al geschreven. Open er een, lees mee en klik 'Goedkeuren' of 'Afwijzen'. Pas na goedkeuring komen ze in je lijstje om te versturen.">
+          <ul className="space-y-2">{proposals.map((l) => <LeadRow key={l.id} l={l} action="Beoordelen" />)}</ul>
+        </Section>
+      )}
+
       {newToday.length > 0 && (
-        <Section title={`Nieuw: ${newToday.length} organisaties mailen`} hint={`Elke werkdag ${NEW_PER_DAY} nieuwe. Begin bovenaan.${sentToday ? ` Vandaag al ${sentToday} gedaan.` : ""}`}>
+        <Section title={`Nieuw: ${newToday.length} organisaties benaderen`} hint={`Elke werkdag ${NEW_PER_DAY} nieuwe. Begin bovenaan.${sentToday ? ` Vandaag al ${sentToday} gedaan.` : ""}`}>
           <ul className="space-y-2">{newToday.map((l) => <LeadRow key={l.id} l={l} />)}</ul>
         </Section>
       )}

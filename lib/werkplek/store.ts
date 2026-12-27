@@ -25,7 +25,8 @@ export function priority(l: Lead): number {
 }
 
 // Local development without a Blob token: keep the data in a temp file.
-const LOCAL = !process.env.BLOB_READ_WRITE_TOKEN && process.env.NODE_ENV !== "production" ? join(tmpdir(), "werkplek-data.json") : null;
+// WERKPLEK_LOCAL_FILE forces a local file (for testing a production build locally).
+const LOCAL = process.env.WERKPLEK_LOCAL_FILE || (!process.env.BLOB_READ_WRITE_TOKEN && process.env.NODE_ENV !== "production" ? join(tmpdir(), "werkplek-data.json") : null);
 
 export async function load(): Promise<Data> {
   if (LOCAL) {
