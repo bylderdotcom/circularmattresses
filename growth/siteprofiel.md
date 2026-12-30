@@ -133,4 +133,4 @@ Openstaande toetsingen (bron: landingspagina-oplevering 26-12-2026; **zeker**):
 | Offerteformulier | README en `.env.example`: RFQ-formulier met SMTP, `app/api/rfq/route.ts`, MOQ ≥ 500 | Formulier en API verwijderd; aanvraag via e-mail/WhatsApp; MOQ 20 | code en live site |
 | Illustratielabel | `DEBRANDING.md` §5 en `lib/media.ts`-commentaar: zichtbaar "Illustratie"-bijschrift | Label verwijderd (commit 20-12-2026); beelden zijn nu inktschetsen | live site; documentatie bijwerken |
 | Ongebrand leveren | `llms.txt` en FAQ: "supplied unbranded and finished under the buyer's brand" | Onder 500 stuks dragen matrassen ons Loop-label | code (`lib/specs.ts`, staffel); `llms.txt`-zin aanscherpen |
-| Wie de site runt | `llms.txt`: "Run by two brothers from the bedding trade" | Niet elders in code bevestigd | aanname, zie rapport |
+| Wie de site runt | `llms.txt` en About-pagina: "two brothers from the bedding trade" | Bron is de publieke site lunesta.one (`content/about.ts`) | consistent; geen tegenstrijdigheid |
